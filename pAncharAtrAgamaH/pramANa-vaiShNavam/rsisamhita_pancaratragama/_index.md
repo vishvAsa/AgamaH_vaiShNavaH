@@ -1,0 +1,4 @@
++++
+title = "+पाञ्चरात्रागम"
+unicode_script = "devanagari"
++++
