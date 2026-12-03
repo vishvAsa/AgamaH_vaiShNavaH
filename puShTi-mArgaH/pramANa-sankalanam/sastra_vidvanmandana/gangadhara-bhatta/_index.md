@@ -1,0 +1,10 @@
++++
+title = "+गङ्गाधरभत्ती"
+unicode_script = "devanagari"
++++
+
+
+<details><summary>गङ्गाधरभत्ती - विस्तारः (द्रष्टुं नोद्यम्)</summary>
+
+Vidvan Mandanam ( Sanskrit) Of Sri Vittal Natha Charan Goswami Sri Vallabha Vidyapeeth Sri Vittlesh Prabhu Charan A. H. Trust, Kolhapur; ed. Jagannātha Kṛṣṇalāla Śāstrī; Śrī Vallabha Vidyāpīṭha - Śrī Viṭṭhaleśa Prabhu Caraṇa A. H. Trust; 2002 ([Pramāṇa (`in.darsana.suddhadvaita.vitthala.sastra.vidvanmandana!gangadhara-bhatta`)](https://indike.org/pramana/in.darsana.suddhadvaita.vitthala.sastra.vidvanmandana!gangadhara-bhatta), Scan of a printed edition hosted by the Internet Archive (archive.org); the ancient text is in the public domain; the edition's own matter (introduction, notes) may be under copyright — shown with attribution).
+</details>
