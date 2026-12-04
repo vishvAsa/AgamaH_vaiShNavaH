@@ -911,88 +911,359 @@ w
 नोत्फुल्लं दृश्यते स्वल्पं कारणं वद नारद! | सदा मन्मानसः शुद्धः सात्वतः सत्वसंश्रयः ॥१२॥ 
 सर्वज्ञः सर्वदर्शी त्वं जिज्ञासुरिव दृश्यसे । 
 प्रणिपातपुरस्कारमब्रवीत् 
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+SANKARSHANA SAMHITA - JNANARATRA Complete English Translation of the Supplied Sanskrit Transcript Context:
+</details>
+
+<details><summary>मूलम्</summary>
+
 नारद: 
-प्रभुम् ॥१३॥ 
+प्रभुम् ॥१३॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+Sankarshana Samhita of the Pancharatra tradition Translator's note: This is a complete translation of the supplied transcript, arranged by its chapter and verse numbering.
+</details>
+
+<details><summary>मूलम्</summary>
+
 नारद उवाच 
 भगवन् ! 
 धर्ममर्मज्ञ ! 
 भवसागरतारक ! । 
-संसारार्णवमग्ना ये जीवात्मानस्ते किङ्कराः ॥ १४ ॥ 
+संसारार्णवमग्ना ये जीवात्मानस्ते किङ्कराः ॥ १४ ॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+The Sanskrit transcript contains occasional apparent scribal/transcriptional irregularities; where wording is uncertain, the translation gives the most contextually defensible sense without omitting the passage.
+</details>
+
+<details><summary>मूलम्</summary>
+
 यतन्ते श्रेयसे भूमौ 
 यज्ञदानाध्ययनादिभिः । 
 व्रतैस्तीर्थै: प्रयत्नेन 
 कल 
-साङ्ख्ययोगादिसाधनैः ॥ १५ ॥ 
+साङ्ख्ययोगादिसाधनैः ॥ १५ ॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+CHAPTER ONE The Descent of the Scripture 1. Once the learned Narada, a celibate sage devoted to austerity, wandered among holy places and sacred fields in the interior of the Himalaya.
+</details>
+
+<details><summary>मूलम्</summary>
+
 6 
-केचित् मध्ये प्रयत्नाद्धि विरमन्ति भयान्नराः । स्वर्गादि ब्रह्मलोकादि ध्येयं मत्वा यतन्ति वा ॥ १६ ॥ 
-क्षीणे पुण्ये पतन्त्येव संसारेऽस्मिन् महार्णवे । तस्मादात्यन्तिकं श्रेयो ह्यपुनर्भवशब्दितम् ॥१७॥ 
-प्राप्य पुनर्नयन्त्यत्र' येन तद् देव ! ब्रूहि मे । ऋषयः सिद्धगान्धर्वाः पृच्छन्ति मां पुनः पुनः ॥ १८ ॥ 
+केचित् मध्ये प्रयत्नाद्धि विरमन्ति भयान्नराः । स्वर्गादि ब्रह्मलोकादि ध्येयं मत्वा यतन्ति वा ॥ १६ ॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+2. He came to the auspicious hermitage of the divine pair known as Nara and Narayana, covered with dark-green turf and frequented by gods and gandharvas.
+</details>
+
+<details><summary>मूलम्</summary>
+
+क्षीणे पुण्ये पतन्त्येव संसारेऽस्मिन् महार्णवे । तस्मादात्यन्तिकं श्रेयो ह्यपुनर्भवशब्दितम् ॥१७॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+3. That divine place was rich in fruits and adorned by the forest of badari trees.
+</details>
+
+<details><summary>मूलम्</summary>
+
+प्राप्य पुनर्नयन्त्यत्र' येन तद् देव ! ब्रूहि मे । ऋषयः सिद्धगान्धर्वाः पृच्छन्ति मां पुनः पुनः ॥ १८ ॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+Narada arrived there, desiring to see the foremost sage of Badari. 4. Having bathed on the bank of the Bhagirathi, charming with spotless lotuses and expanses like jewels and coral, a place that increased the delight of the mind, 5.
+</details>
+
+<details><summary>मूलम्</summary>
+
 बदरीश उवाच 
 श्रुत्वा सर्वेश्वरः प्राह विहस्य पङ्कजाननः । नैतद् रहस्यं वक्ष्यामि गच्छ 
-विज्ञानहेतवे ॥ १९ ॥ 
+विज्ञानहेतवे ॥ १९ ॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+the sage, his face filled with joy and the hairs of his body standing erect in rapture, beheld the divine pair, Nara and Narayana. 6. Self-controlled, he worshiped them properly, bowing down with all eight limbs. Immersed in an ocean of bliss, he then joyfully praised the Lord. 7. "Homage to the giver of every auspicious good, the source of immortality, the cause of raising up those who have sunk into the ocean of sense-objects. 8. Homage to the all-pervading One, known through the Vedas, whose form is the culmination of the three Vedas; homage to the creator beginning with Hiranyagarbha, whose form is the sacred syllable Om. 9. Homage to the supreme Hamsa; homage to the possessor of every excellent quality, to the One of limitless power, the guide, the supreme Person - homage to You." 10. Having praised Narayana with hymns and bowed again and again, Narada sat in the presence of the Lord with folded hands. 11. Then the divine Narayana addressed that foremost of sages: "O sage, your face, usually the abode of serenity, seems altered by some question.
+</details>
+
+<details><summary>मूलम्</summary>
+
 १. 
 पुर्ननयनयत्र इति क । 
 ज्ञानरात्रे प्रथमोऽध्यायः 
 श्वेतद्वीपे महाधाम्नि यत्र वासुदेवो हरिः । मेरोरुत्तरतस्तीरे निकटे 
 यत्रैकान्तिनो मुक्ता निर्द्वन्द्वा 
-क्षीरसागरम् ॥२०॥ 
+क्षीरसागरम् ॥२०॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+Why is that?" 12. "It does not appear fully blossoming as before. Tell me the cause, Narada.
+</details>
+
+<details><summary>मूलम्</summary>
+
 निष्परिग्रहाः । 
 ३ 
 परिपक्वकषायाश्च सर्वदा 
-ध्यानतत्पराः ॥२१॥ 
+ध्यानतत्पराः ॥२१॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+Your mind is always fixed on Me; you are pure, a Sattvata, established in sattva. 13. You are all-knowing and all-seeing, yet you appear like one who seeks to know something."
+</details>
+
+<details><summary>मूलम्</summary>
+
 शङ्खचक्रगदापद्यैरङ्किताः स्वेषु 
 पाणिषु । 
 वासुदेवमेवैकं ध्यायन्तः 
-तन्मनोऽन्विताः ॥२२॥ 
+तन्मनोऽन्विताः ॥२२॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+Honoring Him first with prostration, Narada spoke to the Lord. Narada said: 14. "Lord, knower of the heart of dharma, deliverer across the ocean of becoming!
+</details>
+
+<details><summary>मूलम्</summary>
+
 वन्दमानाः परं देवं निवसन्ति भजन्ति तम् । 
-तत्र गत्वा महाप्राज्ञ वासुदेवं चतुर्भुजम् ॥ २३ ॥ 
+तत्र गत्वा महाप्राज्ञ वासुदेवं चतुर्भुजम् ॥ २३ ॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+The individual selves who are sunk in the ocean of samsara are Your servants. 15.
+</details>
+
+<details><summary>मूलम्</summary>
+
 श्रिया 'चरणया जुष्टं श्यामलं पीतवाससम् । 
-॥२३॥ 
+॥२३॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+They strive on earth for the highest good through sacrifices, gifts, study, vows, pilgrimages, strenuous observances, and disciplines such as Sankhya and Yoga.
+</details>
+
+<details><summary>मूलम्</summary>
+
 सङ्कर्षणादिभिर्युक्तं 
 अनन्तभोगशय्यायां 
-कौस्तुभोज्ज्वलवक्षसम् ॥२४॥ 
+कौस्तुभोज्ज्वलवक्षसम् ॥२४॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+16. Some men cease their effort midway; others strive while taking heaven, Brahma's world, and similar realms to be the goal. 17.
+</details>
+
+<details><summary>मूलम्</summary>
+
 शयितं 
 पङ्कजेक्षणम्। 
-श्रीवत्साङ्कं प्रसन्नाभमुपास्य विधिपूर्वकम् ॥ २५ ॥ 
-॥ 
+श्रीवत्साङ्कं प्रसन्नाभमुपास्य विधिपूर्वकम् ॥ २५ ॥
+</details>
+
+</details>
+
+॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+But when their merit is exhausted, they fall again into this vast ocean of samsara. Therefore tell me of that ultimate good called 'non-return,' 18.
+</details>
+
+<details><summary>मूलम्</summary>
+
 ज्ञानं साधय देवर्षे! 
 अपुनर्भवलक्षणम् । 
-अविच्छिन्ना च देशेषु गतिस्तव भविष्यति ॥ २६ ॥ 
-॥ 
-आयुष्यं दीर्घकालञ्च मत्प्रसादेन नारद! | इत्युक्त्वा करुणानेत्रो विरराम तपोनिधिः ॥२७॥ 
-प्राप्स्यसि त्वं मुनिश्रेष्ठ हिताय पुण्यकर्मणाम् । ततो विस्मयमापन्नो नारदः प्रस्थितो मुनिः ॥ २८ ॥ विलोक्य गिरिशृङ्गानि न कैश्चित्प्रतिवारितः । क्षीरोदधेरुत्तरतः मेरोश्च निकटे द्वीपम् ॥२९॥ 
-नाम्ना श्वेतं सुविख्यातं सुदीप्तं ज्ञानवह्निना । ज्योतिषा दिव्यतां यातं देवगन्धर्वसेवितम् ॥३०॥ 
+अविच्छिन्ना च देशेषु गतिस्तव भविष्यति ॥ २६ ॥
+</details>
+
+</details>
+
+॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+by attaining which they do not come back here again, O God. Sages, siddhas, and gandharvas ask me about it repeatedly." The Lord of Badari said: 19.
+</details>
+
+<details><summary>मूलम्</summary>
+
+आयुष्यं दीर्घकालञ्च मत्प्रसादेन नारद! | इत्युक्त्वा करुणानेत्रो विरराम तपोनिधिः ॥२७॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+Hearing this, the lotus-faced Lord of all smiled and said: "I shall not explain this secret here. Go, in order to obtain the highest knowledge, 20. to the great divine realm of Shvetadvipa, where Hari as Vasudeva dwells, north of Meru and near the Ocean of Milk. 21. There dwell liberated single-minded devotees, free from pairs of opposites and possessions, their impurities fully ripened away, always intent on meditation.
+</details>
+
+<details><summary>मूलम्</summary>
+
+प्राप्स्यसि त्वं मुनिश्रेष्ठ हिताय पुण्यकर्मणाम् । ततो विस्मयमापन्नो नारदः प्रस्थितो मुनिः ॥ २८ ॥ विलोक्य गिरिशृङ्गानि न कैश्चित्प्रतिवारितः । क्षीरोदधेरुत्तरतः मेरोश्च निकटे द्वीपम् ॥२९॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+22. Bearing conch, discus, mace, and lotus in their hands, they meditate on Vasudeva alone, their minds wholly absorbed in Him. 23. Bowing to the Supreme God, they live there worshiping Him.
+</details>
+
+<details><summary>मूलम्</summary>
+
+नाम्ना श्वेतं सुविख्यातं सुदीप्तं ज्ञानवह्निना । ज्योतिषा दिव्यतां यातं देवगन्धर्वसेवितम् ॥३०॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+Go there, O greatly wise one, and approach four- armed Vasudeva, 24. attended by Shri at His feet, dark in complexion, clad in yellow garments, accompanied by Sankarshana and the other Vyuhas, His chest radiant with the Kaustubha jewel. 25. He reclines upon the couch formed by Ananta's coils, lotus-eyed, marked with Shrivatsa, and gracious in splendor. Worship Him according to rule, 26.
+</details>
+
+<details><summary>मूलम्</summary>
+
 १. चरणयोर्जुष्टम् इति ख । 
 २. रेखाङ्कितभाग: ख-मातृकायामेव प्राप्यते । 
 सङ्कर्षणसंहिता 
 पुण्यगन्धवहोपेतं 
 पुरुहूतादिवन्दितम् । 
-फल- पुष्प-भरानम्र- वृक्षवृन्द- समाकुलम् ॥३१ ॥ 
+फल- पुष्प-भरानम्र- वृक्षवृन्द- समाकुलम् ॥३१ ॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+and obtain, O divine sage, the knowledge whose characteristic is freedom from rebirth. Your passage through all regions will thereafter be unobstructed, 27.
+</details>
+
+<details><summary>मूलम्</summary>
+
 कमलोत्पलसंकीर्णैः 
 शोभितं कमलाकरैः । 
 भगवद्धर्मजिज्ञासापरैः 
-शान्तैरमत्सरैः ॥ ३२ ॥ 
-मुनिमुख्यैः समाकीर्ण मुक्तैर्निगतकल्मषैः । अतीन्द्रियैः निरातङ्गैरनिष्यन्दैः सुगन्धिभिः ॥३३॥ 
+शान्तैरमत्सरैः ॥ ३२ ॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+and by My grace, Narada, your life will be of long duration." Having said this, the treasure of austerity, whose eyes were full of compassion, became silent. 28. "You will obtain it, best of sages, for the welfare of those who perform meritorious deeds." Then Narada, filled with wonder, set forth. 29. Beholding the mountain peaks and hindered by none, he reached an island north of the Ocean of Milk and near Mount Meru, 30. famous by the name Shveta, brilliantly shining with the fire of knowledge, made divine by its radiance and frequented by gods and gandharvas. 31. It was filled with sacred fragrance, honored by Indra and others, and crowded with groves of trees bending low under their loads of fruits and flowers. 32. It was adorned with lotus lakes thick with lotuses and blue water-lilies, and populated by tranquil, unenvious seekers intent on understanding the dharma of the Lord. 33.
+</details>
+
+<details><summary>मूलम्</summary>
+
+मुनिमुख्यैः समाकीर्ण मुक्तैर्निगतकल्मषैः । अतीन्द्रियैः निरातङ्गैरनिष्यन्दैः सुगन्धिभिः ॥३३॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+It abounded in foremost sages and liberated beings whose impurities were gone, transcending the senses, free from distress, untainted, and fragrant. 34. There were youthful four-armed beings devoted to meditation and kindred practices.
+</details>
+
+<details><summary>मूलम्</summary>
+
 चतुर्भुजैः किशोरैश्च युक्तं ध्यानादितत्परैः । 
 ददर्श नारदो दिव्यं तद्विष्णोः 
-परमं पदम् ॥ ३४ ॥ 
-अथापश्यत् परं देवं वासुदेवं जगत्पतिम् । विष्वक्सेनादिभिर्नित्यं स्तूयमानं ( न ?) पदाम्बुजम् ॥ ३५ ॥ 
-वेदवेदान्ततत्त्वज्ञं वेदैर्वेद्यं विशारदम् । परागतिञ्च सर्वेषामच्युतं वनमालिनम् ॥३६ ॥ 
-सङ्कर्षणानिरुद्धादिव्यूहयुक्तं महाप्रभुम् ॥३७॥ 
+परमं पदम् ॥ ३४ ॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+Narada beheld that divine supreme abode of Vishnu. 35. Then he saw the Supreme God Vasudeva, Lord of the universe, whose lotus feet are eternally praised by Vishvaksena and others. 36.
+</details>
+
+<details><summary>मूलम्</summary>
+
+अथापश्यत् परं देवं वासुदेवं जगत्पतिम् । विष्वक्सेनादिभिर्नित्यं स्तूयमानं ( न ?) पदाम्बुजम् ॥ ३५ ॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+He is the knower of the truth of Veda and Vedanta, the One to be known through the Vedas, all-skilled, knowing the supreme destination of all, Acyuta, adorned with the forest garland.
+</details>
+
+<details><summary>मूलम्</summary>
+
+वेदवेदान्ततत्त्वज्ञं वेदैर्वेद्यं विशारदम् । परागतिञ्च सर्वेषामच्युतं वनमालिनम् ॥३६ ॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+37. Vishnu bears conch and discus and is filled to overflowing with bliss.
+</details>
+
+<details><summary>मूलम्</summary>
+
+सङ्कर्षणानिरुद्धादिव्यूहयुक्तं महाप्रभुम् ॥३७॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+The great Lord is accompanied by the Vyuhas Sankarshana, Aniruddha, and the others. 38. Narada saw that Vasudeva, Hari, beautiful in every limb. Filled with supreme joy, he repeatedly bowed his head.
+</details>
+
+<details><summary>मूलम्</summary>
+
 शङ्खचक्रधरं 
 विष्णुमानन्दस्यन्दनिर्भरम् । 
 वासुदेवं ददर्शासौ हरिं 
 सर्वाङ्गसुन्दरम् । 
 । 
 मुदा परमयोपेत: १ शिरसा 
-प्रणमन्मुहुः ॥ ३८ ॥ 
+प्रणमन्मुहुः ॥ ३८ ॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+39. Like a felled tree he fell full-length upon the ground, his body touching the two feet of the God with great devotion. 40.
+</details>
+
+<details><summary>मूलम्</summary>
+
 कृतो वनस्पतिरिव पतित: 
 धरणीतले 
-विग्रहस्तस्य देवस्य चरणाब्जौ स्पृशन् भृशम् ॥३९॥ 
+विग्रहस्तस्य देवस्य चरणाब्जौ स्पृशन् भृशम् ॥३९॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+Given permission, he rose and delighted the Lord. As Narada praised Him in a loud voice, Vasudeva, the Supreme beyond the supreme, 41.
+</details>
+
+<details><summary>मूलम्</summary>
+
 अनुज्ञातः समुत्थाय तोषयामास तं 
 उच्चैः स्वरं स्तुवन्तं तं वासुदेवः 
 प्रभुम् । 
-परात्परः ॥ ४० ॥ 
+परात्परः ॥ ४० ॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+said: "Narada, knower of dharma, sage whose movement is unobstructed, what do you desire in coming here? You appear as one eager to inquire." 42. Narada related the whole earlier episode and what the Lord of Badari had told him concerning the auspicious good of beings, 43.
+</details>
+
+<details><summary>मूलम्</summary>
+
 १. 
 परमयापेतः इति क । 
 ज्ञानरात्रे प्रथमोऽध्यायः 
@@ -1000,19 +1271,91 @@ w
 २. 
 نده شدم 
 ३. 
-प्राह नारद! धर्मज्ञ ! मुने! अव्याहतगते ! । किमिच्छन् आगतो ह्यत्र जिज्ञासुरिव दृश्यते ॥ ४१ ॥ नारद: कथयन् सर्वं वृत्तान्तं पूर्वकालीनम् । बदरीशं कथितं यत् जनश्रेयस्करं शुभम् ॥४२ ॥ 
+प्राह नारद! धर्मज्ञ ! मुने! अव्याहतगते ! । किमिच्छन् आगतो ह्यत्र जिज्ञासुरिव दृश्यते ॥ ४१ ॥ नारद: कथयन् सर्वं वृत्तान्तं पूर्वकालीनम् । बदरीशं कथितं यत् जनश्रेयस्करं शुभम् ॥४२ ॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+namely, the state of non-return for those who strive for attainment in the world.
+</details>
+
+<details><summary>मूलम्</summary>
+
 भुवि सिद्ध्यै 
 प्रवृत्तानामपुनर्भवलक्षणम् । 
-॥ 
-विहस्य वासुदेवोऽसौ परात्परो जगत्पतिः १ ॥४३॥ 
-वेदानां सर्वशास्त्राणां सांख्ययोगादीनामपि । प्राप्तेऽप्यर्थस्य विज्ञाने नैतत् प्राप्स्यसि कर्हिचित् ॥ ४४ ॥ तीर्थानां सेवनाद्वाऽपि व्रतानामाचरणादपि । सुदुष्करं तपस्तप्त्वा नैतत् प्राप्नोति कश्चन ॥४५ ॥ सहस्रेणाश्वमेधानां राजसूयशतेन शरीरपातनेनाऽपि नैतत् प्राप्नोति कश्चन ॥४६ ॥ 
+॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+Vasudeva, Supreme beyond the supreme and Lord of the universe, smiled. 44.
+</details>
+
+<details><summary>मूलम्</summary>
+
+विहस्य वासुदेवोऽसौ परात्परो जगत्पतिः १ ॥४३॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+"Even after understanding the meaning of all the Vedas, all the shastras, Sankhya, Yoga, and the rest, you will never obtain this merely through them. 45. Neither by visiting holy places, nor by observing vows, nor even by undertaking exceedingly difficult austerities does anyone obtain it. 46. Neither by a thousand Ashvamedha sacrifices, nor by a hundred Rajasuya sacrifices, nor even by giving up the body does anyone obtain it. 47. This highest secret is difficult to obtain even for the gods, siddhas, and those who hear of it, and likewise for sages and human beings. 48.
+</details>
+
+<details><summary>मूलम्</summary>
+
+वेदानां सर्वशास्त्राणां सांख्ययोगादीनामपि । प्राप्तेऽप्यर्थस्य विज्ञाने नैतत् प्राप्स्यसि कर्हिचित् ॥ ४४ ॥ तीर्थानां सेवनाद्वाऽपि व्रतानामाचरणादपि । सुदुष्करं तपस्तप्त्वा नैतत् प्राप्नोति कश्चन ॥४५ ॥ सहस्रेणाश्वमेधानां राजसूयशतेन शरीरपातनेनाऽपि नैतत् प्राप्नोति कश्चन ॥४६ ॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+It is difficult for kinnaras, daityas, and Vasus as well. It is Sattvata, Vaishnava knowledge together with pure Sattvata devotion, 49.
+</details>
+
+<details><summary>मूलम्</summary>
+
 दुर्लभं देवतानाञ्च सिद्धानां 
 वा। 
-शृण्वतामपि । ऋषीणाञ्च नरादि ( दी ?) नां रहस्यमेतदुत्तमम् ॥४७॥ 
-किन्नराणाञ्च दैत्यानां वसूनां दुर्लभं तथा । सात्वतं वैष्णवं ज्ञानं भक्तिः शुद्धा च सात्वती ॥४८ ॥ 
+शृण्वतामपि । ऋषीणाञ्च नरादि ( दी ?) नां रहस्यमेतदुत्तमम् ॥४७॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+auspicious devotion established therein, which destroys the seed of birth. That knowledge is the Tantra called Pancharatra, intended precisely for liberation. 50.
+</details>
+
+<details><summary>मूलम्</summary>
+
+किन्नराणाञ्च दैत्यानां वसूनां दुर्लभं तथा । सात्वतं वैष्णवं ज्ञानं भक्तिः शुद्धा च सात्वती ॥४८ ॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+By directing the activity of the mind toward the Supreme Self it is attained. I caused it to circulate on earth in a measure of one and a half crores of verses, for establishment in the single-minded dharma characterized by non- return.
+</details>
+
+<details><summary>मूलम्</summary>
+
 जन्मबीजक्षयकर्त्री यत्र प्रतिष्ठिता 
-यत्र प्रतिष्ठिता शुभा । तज्ज्ञानं पाञ्चरात्राख्यं तन्त्रं मोक्षार्थमेव हि ॥ ४९ ॥ 
-परात्मनि मनोवृत्तिं विधाय प्राप्यते पुनः । मया प्रवर्तितं भूमौ सार्धकोटिप्रमाणकम् । एकान्त-धर्म-स्थित्यर्थमपुनर्भव-लक्षणम् ॥५०॥ 
+यत्र प्रतिष्ठिता शुभा । तज्ज्ञानं पाञ्चरात्राख्यं तन्त्रं मोक्षार्थमेव हि ॥ ४९ ॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+51. Through the influence of delusive teachings it has now become obscured and does not shine openly. In it Narayana the God, and Vasudeva, are described, 52. the Supreme beyond the supreme, abiding in the highest abode and granting fearlessness to devotees.
+</details>
+
+<details><summary>मूलम्</summary>
+
+परात्मनि मनोवृत्तिं विधाय प्राप्यते पुनः । मया प्रवर्तितं भूमौ सार्धकोटिप्रमाणकम् । एकान्त-धर्म-स्थित्यर्थमपुनर्भव-लक्षणम् ॥५०॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+His embodied form is described, and devotion to Me is revealed. 53. Through that very path of ritual practice, integrated with all scripture, I am described there as the supreme destination, O sage of excellent vows. 54. Those subtle contemplatives of the Self who take refuge in Me with devotion will reach the divine state, free from old age and death. 55. O sages immersed in Brahman, propagate that knowledge which I formerly taught to the plough-bearing, conch- handed Lord. 56. No other path to liberation is seen apart from it. Therefore it was revealed by Me under the name Ekayana, the Single Way. 57. It is the root of all and the nourishment of the Vedas and the rest; it rests solely upon the supreme truth called true Brahman and Vasudeva. 58. Obtain it from the plough-bearing One, whose nature is knowledge, and make it known in the world. O knower of Tantra, it will become famous under the name 'Vasudeva' together with your own name. 59.
+</details>
+
+<details><summary>मूलम्</summary>
+
 वक्ष्यामि पञ्चरात्राख्यं मदीयमुखसम्भवम् । 
 । 
 एकायनाभिधं शास्त्रं सारं नारद! सत्तम! ॥ ४४ ॥ इत्यधिकः ख । सांख्ययोगादिनामपि इति क । 
@@ -1021,21 +1364,84 @@ w
 ६ 
 मोहशास्त्रप्रभावेन लीनं नाऽद्य प्रकाश्यते । 
 सङ्कर्षणसंहिता 
-यत्र नारायणो देवः वासुदेवश्च वर्णितः ॥ ५१ ॥ 
+यत्र नारायणो देवः वासुदेवश्च वर्णितः ॥ ५१ ॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+In it not only liberation characterized by non-return is described; dharma, kama, and artha are also treated in detail. 60. It indicates the source of the dharma-shastras, Yoga, and other disciplines.
+</details>
+
+<details><summary>मूलम्</summary>
+
 परात्परः परे धाम्नि स्थितः भक्ताभयप्रदः । 
-मूर्तिमान् वर्णितस्तस्य मम भक्ति: प्रकाशिता ॥५२ ॥ 
+मूर्तिमान् वर्णितस्तस्य मम भक्ति: प्रकाशिता ॥५२ ॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+This secret, the complete essence of what is to be known, was formerly revealed by Me. 61. But because no suitable recipient was known, I did not teach it again. You, however, are indeed fit to set forth the scripture of liberation.
+</details>
+
+<details><summary>मूलम्</summary>
+
 क्रियामार्गेण तेनैव सर्वशास्त्रान्वितेन 
 अहं 
 परागतिस्तत्र वर्णितः 
 च। 
-मुनिसुव्रत ! ॥५३ ॥ 
+मुनिसुव्रत ! ॥५३ ॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+62. Learn it joyfully from the mouth of Sankarshana and spread it throughout the world. Make what is difficult to understand easy to understand and cause it to circulate on earth.
+</details>
+
+<details><summary>मूलम्</summary>
+
 ! 
-ये संश्रयन्ति मां भक्त्या सूक्ष्ममध्यात्मचिन्तकाः । ते यास्यन्ति पदं दिव्यं जरामरणवर्जिताः ॥ ५४ ॥ 
-मुनयो ब्रह्मनिष्णाताः तज्ज्ञानं त्वं प्रवर्तय । यच्चोदितं मया पूर्वं हलिनं शङ्खपाणिनम् ॥५५ ॥ 
+ये संश्रयन्ति मां भक्त्या सूक्ष्ममध्यात्मचिन्तकाः । ते यास्यन्ति पदं दिव्यं जरामरणवर्जिताः ॥ ५४ ॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+By My own will, O Brahman, you have come here today." Thus ends Chapter One, entitled "The Descent of the Scripture," in the Jnanaratra of the Sankarshana Samhita of the Shri Narada Pancharatra.
+</details>
+
+<details><summary>मूलम्</summary>
+
+मुनयो ब्रह्मनिष्णाताः तज्ज्ञानं त्वं प्रवर्तय । यच्चोदितं मया पूर्वं हलिनं शङ्खपाणिनम् ॥५५ ॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+CHAPTER TWO Description of the Supreme Form 1. Narada, knower of the inner meaning of dharma, approached Sankarshana. Having reached the plough-bearing Lord, he related the entire course of events.
+</details>
+
+<details><summary>मूलम्</summary>
+
 मोक्षायनाय वै मार्गस्ततोऽन्यो नैव दृश्यते । 
 तस्मादेकायनं नाम मयैव 
-संप्रकाशितम् ॥५६ ॥ 
-मूलभूतस्तु सर्वेषां वेदादीनाञ्च पोषकम् । सद्ब्रह्म-वासुदेवाख्य- परतत्त्वैक-संश्रयम् ॥५७ ॥ ज्ञानरूपाद्धलिनस्त्वं प्राप्य लोके प्रकाशय । तन्त्रञ्च वासुदेवाख्यं तव नाम्ना प्रथिष्यति ॥ ५८ ॥ अस्मिन् न केवलो मोक्षोऽनागमनलक्षणः । वर्णितः खलु धर्मस्तु कामोऽर्थश्च सविस्तरम् ॥५९ ॥ सूचितो धर्मशास्त्राणां योगादीनाञ्च कारणम् । रहस्यं वेद्यसर्वस्वं मयैव प्राक् प्रकाशितम् ॥ ६० ॥ 
+संप्रकाशितम् ॥५६ ॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+2. "You yourself are the embodiment of knowledge, and you have crossed to the far shore of the meaning of scripture. You alone know the Agamas and the secrets of the Vedas. 3. O bearer of the plough, you know in truth the secret spoken by Vasudeva. Tell me the wisdom that you heard from the mouth of Vasudeva. 4. The knowledge called Pancharatra has been declared to bring about non-return. It is the one path for human beings, the one path upon earth. 5. Those who know the Single Way know it as the sole path to liberation. How is this Ekayana-dharma, which takes sole refuge in Vasudeva, 6. attained? Tell me, O God. You are the supreme goal of devotees.
+</details>
+
+<details><summary>मूलम्</summary>
+
+मूलभूतस्तु सर्वेषां वेदादीनाञ्च पोषकम् । सद्ब्रह्म-वासुदेवाख्य- परतत्त्वैक-संश्रयम् ॥५७ ॥ ज्ञानरूपाद्धलिनस्त्वं प्राप्य लोके प्रकाशय । तन्त्रञ्च वासुदेवाख्यं तव नाम्ना प्रथिष्यति ॥ ५८ ॥ अस्मिन् न केवलो मोक्षोऽनागमनलक्षणः । वर्णितः खलु धर्मस्तु कामोऽर्थश्च सविस्तरम् ॥५९ ॥ सूचितो धर्मशास्त्राणां योगादीनाञ्च कारणम् । रहस्यं वेद्यसर्वस्वं मयैव प्राक् प्रकाशितम् ॥ ६० ॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+How is the Lord, the giver of fearlessness to one who seeks liberation, to be known? 7. How may His favor arise immediately and remain forever? Explain this to me particularly, out of your desire for the welfare of people. 8. Tell me, O Lord, everything I have asked and everything I have not asked. Though ignorant, I am Yours; I desire to know, O bearer of the plough." Sankarshana said: 9. "Divine sage, I am fully pleased.
+</details>
+
+<details><summary>मूलम्</summary>
+
 १. 
 २. 
 2020 20 
@@ -1043,9 +1449,27 @@ w
 स्थितः शङ्खादिधारकः इति ख । यत्कथितम् इति ख । 
 धर्मश्च कामोऽर्थः च सविस्तम् इति क । 
 ज्ञानरात्रे प्रथमोऽध्यायः 
-पुनः योग्यमविज्ञाय न मया प्रतिपादितम् । परं त्वं खलु योग्योऽसि मोक्षशास्त्रप्रवर्तकः ॥ ६१ ॥ 
+पुनः योग्यमविज्ञाय न मया प्रतिपादितम् । परं त्वं खलु योग्योऽसि मोक्षशास्त्रप्रवर्तकः ॥ ६१ ॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+O sage who acts for the welfare of the worlds, within you there is an inquiry that showers the nectar of the highest good. 10. Vasudeva has impelled Me to the dharma of showing grace to the world. Joyfully I shall cut away doubts concerning things unknown or difficult to know.
+</details>
+
+<details><summary>मूलम्</summary>
+
 । 
-लोके विस्तारय ज्ञात्वा सङ्कर्षणमुखान्मुदा । दुर्विज्ञेयं सुविज्ञेयं कृत्वा भुवि प्रवर्तय । ममैवेच्छया ब्रह्मन् आगतस्त्वमिहाद्य हि ॥६२॥ 
+लोके विस्तारय ज्ञात्वा सङ्कर्षणमुखान्मुदा । दुर्विज्ञेयं सुविज्ञेयं कृत्वा भुवि प्रवर्तय । ममैवेच्छया ब्रह्मन् आगतस्त्वमिहाद्य हि ॥६२॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+11. I shall declare what ought to be known, knowing which one becomes immortal. On earth this is difficult to obtain for yakshas, gandharvas, and rakshasas. 12. Even sages who live upon roots and fruits obtain it with difficulty. If this knowledge is rare even for the gods, how much more for mortals, O excellent votary! 13. It is the secret of secrets, truly more hidden than what is most hidden. By the will of Vasudeva, O best one, for the sake of showing grace to the worlds, 14. and because of your inquiry, I shall teach it, foremost of sages. In it you will certainly attain dharma, knowledge, and dispassion. 15. First I shall explain the Supreme Brahman: eternal, fixed, faultless, dependent upon nothing, blameless, and beginningless. 16.
+</details>
+
+<details><summary>मूलम्</summary>
+
 इति श्रीनारदपञ्चरात्रे सङ्कर्षणसंहितायां 
 ज्ञानरात्रे शास्त्रावतरणनामा 
 प्रथमोऽध्यायः । 
@@ -1053,160 +1477,651 @@ w
 नारदो 
 ज्ञानरात्रे द्वितीयोऽध्यायः 
 धर्ममर्मज्ञ (ज्ञ: ?) सङ्कर्षणमुपाविशत् । 
-सम्प्रार्थ्य हलिनं सर्वं वृत्तान्तं व्यनिवेदयत् ॥ १ ॥ ज्ञानरूपस्त्वमेवाऽसि त्वञ्च शास्त्रार्थपारग (ग: ? ) । त्वमेवागमवेत्ताऽसि वेदानाञ्च रहस्यविद् ॥ २ ॥ 
-गुह्यं यद् वासुदेवोक्तं जानासि तत्त्वतो हलिन् ! । विज्ञानं कथय मह्यं वासुदेवमुखाच्छ्रुतम्॥ ३ ॥ 
+सम्प्रार्थ्य हलिनं सर्वं वृत्तान्तं व्यनिवेदयत् ॥ १ ॥ ज्ञानरूपस्त्वमेवाऽसि त्वञ्च शास्त्रार्थपारग (ग: ? ) । त्वमेवागमवेत्ताऽसि वेदानाञ्च रहस्यविद् ॥ २ ॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+It has as its embodiment the six divine qualities; it is subtle, the knower of the field, and the cause of all. It is the gracious primordial Vasudeva, Vishnu, the Supreme Narayana. 17.
+</details>
+
+<details><summary>मूलम्</summary>
+
+गुह्यं यद् वासुदेवोक्तं जानासि तत्त्वतो हलिन् ! । विज्ञानं कथय मह्यं वासुदेवमुखाच्छ्रुतम्॥ ३ ॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+It possesses every form yet is called formless; it is imperishable and beyond darkness. It is two-armed and one- faced, free from beginning, middle, and end.
+</details>
+
+<details><summary>मूलम्</summary>
+
 पाञ्चरात्राभिधं 
 एकमेवायनं 
 ज्ञानमाख्यातमपुनर्भवम् । 
-पुंसामेकमेवायनं भुवि ॥ ४ ॥ 
+पुंसामेकमेवायनं भुवि ॥ ४ ॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+18. That Reality is of the nature of light, eternally fulfilled and stainless. With hands and feet everywhere, it stands enveloping all things. 19.
+</details>
+
+<details><summary>मूलम्</summary>
+
 एकमेवायनं मोक्षे एकायनविदो विदुः । 
-कथमेकायनो धर्मो वासुदेवैकसंश्रयः ॥ ५ ॥ 
+कथमेकायनो धर्मो वासुदेवैकसंश्रयः ॥ ५ ॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+The God has a thousand heads, is the Self of all, and faces everywhere. He is all fragrance and all flavor, untouched, undecaying, and all-pervading. 20.
+</details>
+
+<details><summary>मूलम्</summary>
+
 प्राप्यते तद् ब्रूहि देव ! भक्तानां त्वं परं पदम् । 
 कथं ज्ञेयश्च' 
-भगवान् मुमुक्षोरभयप्रदः ॥ ६ ॥ 
-कथं प्रसन्नता तस्य भवेद् सद्यश्च शाश्वती । कथय मां विशेषेण जनानां हितकाम्यया ॥ ७ ॥ 
-पृष्टं यद् यच्च नापृष्टं तत्सर्वं वद मे विभो ! | अज्ञोऽपि नु त्वदीयोऽस्मि जिज्ञासुरस्मि लाङ्गलिन् ! ॥ ८ ॥ 
+भगवान् मुमुक्षोरभयप्रदः ॥ ६ ॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+He is the Supreme Lord, indescribable, beyond names; without material qualities and without alteration, characterized as being, consciousness, and bliss.
+</details>
+
+<details><summary>मूलम्</summary>
+
+कथं प्रसन्नता तस्य भवेद् सद्यश्च शाश्वती । कथय मां विशेषेण जनानां हितकाम्यया ॥ ७ ॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+21. The Supreme Brahman has human form and abides eternally in the supreme abode. It is endowed with auspicious divine qualities, the support of all while itself unsupported. 22.
+</details>
+
+<details><summary>मूलम्</summary>
+
+पृष्टं यद् यच्च नापृष्टं तत्सर्वं वद मे विभो ! | अज्ञोऽपि नु त्वदीयोऽस्मि जिज्ञासुरस्मि लाङ्गलिन् ! ॥ ८ ॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+It is the cause of Prakriti, Purusha, and the whole aggregate of effects. As fire, though united with a mass of iron, is seen to remain distinct from it, 23. so too the totality consisting of conscious and non-conscious existence abides by depending upon Him, yet He remains distinct from all and transcends it, 'by ten fingers' as it were.
+</details>
+
+<details><summary>मूलम्</summary>
+
 १. 
 इतः दशमश्लोकपर्यन्तं ख-मातृकायां नास्ति । 
 ज्ञानरात्रे द्वितीयोऽध्यायः 
 सङ्कर्षण उवाच 
 देवर्षे ! सम्प्रसन्नोऽस्मि लोकानां हितकृत् ! मुने ! | 
-अन्तरे तेऽस्ति जिज्ञासा परार्थामृतवर्षिणी ॥ ९ ॥ 
+अन्तरे तेऽस्ति जिज्ञासा परार्थामृतवर्षिणी ॥ ९ ॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+24. This eternal relation of cause and effect between the higher and the lower, between Him and the classes of conscious and unconscious realities, is to be understood. 25.
+</details>
+
+<details><summary>मूलम्</summary>
+
 लोकानुग्रहधर्मो 
-इधर्मो मे वासुदेवेन प्रेरितः । अविज्ञेयान् वाऽपि दुर्ज्ञेयान् छेत्स्यामि संशयान् मुदा ॥१० ॥ 
+इधर्मो मे वासुदेवेन प्रेरितः । अविज्ञेयान् वाऽपि दुर्ज्ञेयान् छेत्स्यामि संशयान् मुदा ॥१० ॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+The Supreme Brahman is one alone, yet through distinctions of primary manifestation and continuation it abides in the sphere of effects as the Vyuhas and the Vibhavas. 26.
+</details>
+
+<details><summary>मूलम्</summary>
+
 ज्ञेयं यत् तत् प्रवक्ष्यामि ज्ञात्वा यदमृतं भवेत् । 
 1 
 मन्त्र 
-दुर्लभं तत् पृथिव्यां तु यक्षगन्धर्वरक्षसाम् ॥११॥ 
+दुर्लभं तत् पृथिव्यां तु यक्षगन्धर्वरक्षसाम् ॥११॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+From Him appear the Vyuhas beginning with Vasudeva, and also the twenty-four forms beginning with Keshava and Padmanabha. 27. From Him, having assumed sovereign power, arise the Vibhavas, Narada:
+</details>
+
+<details><summary>मूलम्</summary>
+
 मुनीनामपि दुष्प्राप्यं कन्दमूलादिसेविनाम् । 
 देवानां दुर्लभं ज्ञानं 
-मर्त्यानां किमु सुव्रत ! ॥ १२ ॥ 
+मर्त्यानां किमु सुव्रत ! ॥ १२ ॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+Rama and Krishna, and likewise Matsya, Kurma, and the others." Narada asked: 28. "How can that which has every form and is formless have the form of a man?
+</details>
+
+<details><summary>मूलम्</summary>
+
 रहस्यानां रहस्यञ्च गुह्याद् गुह्यतरं ननु । 
 वासुदेवेच्छया 
 श्रेष्ठ ! 
-लोकानुग्रहहेतवे ॥१३॥ 
-तव जिज्ञासया चैवं वक्ष्येऽहं मुनिपुङ्गव ! । धर्मं ज्ञानञ्च वैराग्यं यत्र प्राप्स्यसि निश्चितम् ॥१४॥ 
+लोकानुग्रहहेतवे ॥१३॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+And how can it be called 'indescribable' and yet be described? This is my doubt. 29. How can the all-pervading be truly distinct from everything?
+</details>
+
+<details><summary>मूलम्</summary>
+
+तव जिज्ञासया चैवं वक्ष्येऽहं मुनिपुङ्गव ! । धर्मं ज्ञानञ्च वैराग्यं यत्र प्राप्स्यसि निश्चितम् ॥१४॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+And does the effect consisting of conscious and unconscious reality possess Brahman as its Self? 30. How can the same Being have hands and feet everywhere, eyes, heads, and faces everywhere, yet be two-armed and one-faced? 31. There are apparent contradictions regarding the form of the Supreme Brahman. Reassure me, O God; you alone have reached the far shore of knowledge."
+</details>
+
+<details><summary>मूलम्</summary>
+
 प्रवक्ष्ये प्रथमं ब्रह्म परमं शाश्वतं ध्रुवम् । 
 निर्दोषं निरधिष्ठेयं निरवद्यं 
 षाड्गुण्यविग्रहं सूक्ष्मं क्षेत्रज्ञं 
-सनातनम् ॥१५ ॥ 
+सनातनम् ॥१५ ॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+Sankarshana said: 32. "Narada, such is the majesty of the omniscient Supreme Lord, the Infinite One.
+</details>
+
+<details><summary>मूलम्</summary>
+
 सर्वकारणम् । 
-सौम्यमाद्यं वासुदेवं विष्णुं नारायणं परम् ॥१६॥ 
-सर्वाकारं निराकारं तमसः परमव्ययम् । द्विहस्तमेकवक्त्रं तद् आदिमध्यान्तवर्जितम् ॥१७॥ 
-तत्त्वं ज्योतिःस्वरूपं तद् नित्यतृप्तं निरञ्जनम् । सर्वतः पाणिपादादि सर्वमावृत्य तिष्ठति ॥१८॥ 
+सौम्यमाद्यं वासुदेवं विष्णुं नारायणं परम् ॥१६॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+All these statements are therefore consistent. 33. He is called 'formless' because He is devoid of a form made of Prakriti. He is not bounded by place, nor separated or delimited by time.
+</details>
+
+<details><summary>मूलम्</summary>
+
+सर्वाकारं निराकारं तमसः परमव्ययम् । द्विहस्तमेकवक्त्रं तद् आदिमध्यान्तवर्जितम् ॥१७॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+34. Therefore, because He pervades all, He is also praised as having every form; for that same reason the statement that He has hands and feet everywhere is fitting. 35.
+</details>
+
+<details><summary>मूलम्</summary>
+
+तत्त्वं ज्योतिःस्वरूपं तद् नित्यतृप्तं निरञ्जनम् । सर्वतः पाणिपादादि सर्वमावृत्य तिष्ठति ॥१८॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+Just as the sun illumines upward, across, and downward by its rays, so, because He is of the nature of light, the Unborn One is said to be the eye of all. 36. Just as the head is called chief among all bodily members, so because the Lord is supreme in this universe He is said to have all heads.
+</details>
+
+<details><summary>मूलम्</summary>
+
 ९ 
 १० 
 सङ्कर्षणसंहिता 
 सहस्रशीर्षकं देवं 
 सर्वात्म सर्वतोमुखम् । 
 सर्वगन्धं सर्वरसं निर्लेपमजरं 
-निर्लेपमजरं विभु ॥१९॥ 
+निर्लेपमजरं विभु ॥१९॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+37. But His own form, Supreme beyond the supreme, is two-armed and exceedingly beautiful. It cannot be reached by ordinary external senses bound up with egoity. 38.
+</details>
+
+<details><summary>मूलम्</summary>
+
 परमेश्वरमनाख्यातमाख्यातं बहुनामभि: । 
 निर्गुणं निर्विकारञ्च 
-सच्चिदानन्दलक्षणम् ॥२०॥ 
+सच्चिदानन्दलक्षणम् ॥२०॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+For the welfare of all worlds He assumes many forms. Out of compassion He comes into this world bearing a human form. 39. Whether by direct manifestation or by His presence, He is therefore remembered as human-shaped.
+</details>
+
+<details><summary>मूलम्</summary>
+
 नराकृति परंब्रह्म नित्यस्थं परमे पदे । 
 कल्याणादिगुणैर्युक्तं 
-सर्वाधारमनाश्रितम् ॥२१॥ 
+सर्वाधारमनाश्रितम् ॥२१॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+Yet even that form is difficult for men of poor understanding, whose sight is like that of owls, to comprehend. 40. Through the power of indwelling rulership He pervades all while remaining in reality distinct.
+</details>
+
+<details><summary>मूलम्</summary>
+
 प्रकृतिपुरुषादीनां 
 कार्यजातस्य कारणम् । 
-अयःपिण्डे यथा दृष्टः संयुक्तोऽप्यनलः पृथक् ॥ २२ ॥ 
-तथैवाश्रित्य तत् सर्वं स्थितं चिदचिदात्मकम् । तथाऽपि सर्वतो भिन्नमत्यतिष्ठद् दशाङ्गुलम् ॥२३ ॥ 
+अयःपिण्डे यथा दृष्टः संयुक्तोऽप्यनलः पृथक् ॥ २२ ॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+Though one, He becomes many-formed through His own power. 41. That Lord who is Supreme beyond the supreme is adorned with divine auspicious qualities and attended by the six excellences and by siddhis beginning with anima. 42. At His command the sun burns; at His command the wind blows.
+</details>
+
+<details><summary>मूलम्</summary>
+
+तथैवाश्रित्य तत् सर्वं स्थितं चिदचिदात्मकम् । तथाऽपि सर्वतो भिन्नमत्यतिष्ठद् दशाङ्गुलम् ॥२३ ॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+The earth stands firm, and the ocean is held within bounds by Him, O greatly wise one. 43. He is the God even of the gods, the Lord even of lords, the Time even of time, and the cause of causes.
+</details>
+
+<details><summary>मूलम्</summary>
+
 कार्यकारणभावोऽयं परस्यावरस्य 
 च। 
-चिदचिद्वस्तुवर्गस्य विज्ञेयो हि सनातनः ॥२४॥ 
+चिदचिद्वस्तुवर्गस्य विज्ञेयो हि सनातनः ॥२४॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+44. That Supreme Lord is served by manifold powers; His lotus feet are worshiped by Ananta, Rudra, Brahma, and others. 45. He is praised by the Vyuhas beginning with Vasudeva, by the residents of the Vaikuntha abode, by the Vedas, and by thousand-faced beings and others. 46. Narada, who here could ever reach the limit of that God? Since the Supreme Brahman is beyond both the near and the far shore, He is called 'indescribable.' 47.
+</details>
+
+<details><summary>मूलम्</summary>
+
 एकमेव परं ब्रह्म मुख्यानुवृत्तिभेदतः । 
 व्यूहविभवरूपेण स्थितं 
-कार्यात्मके पदे ॥ २५ ॥ 
+कार्यात्मके पदे ॥ २५ ॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+How indeed could external and internal instruments produced from Maya grasp Him, think Him, or arrive at a final determination concerning Him? 48. Because the God is beyond Maya, He is called indescribable. But when that God of gods, compassionate and the mine of mercy, 49. manifests, O righteous one, for the welfare of living beings, then, knowing Him in truth through Pancharatra and related revelation, O sage, 50. one should bring the mind to rest in that embodiment of the six divine qualities and dissolve both thought and understanding in this God day and night.
+</details>
+
+<details><summary>मूलम्</summary>
+
 J 
 वासुदेवादयो यस्माद् व्यूहा 
 प्रादुर्भवन्ति च । 
 केशवाद्या: चतुर्विंशः 
-पद्मनाभादयस्तथा ॥ २६ ॥ 
+पद्मनाभादयस्तथा ॥ २६ ॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+51. In the body, the divine house with four wheels and nine gates, O twice-born one, the practitioner should establish that form and thereby attain steadiness. 52.
+</details>
+
+<details><summary>मूलम्</summary>
+
 जायन्ते 
 विभवास्तस्मादैश्वर्यमाप्य नारद! | 
 रामकृष्णादयश्चैवं 
-मत्स्यकूर्मादयस्तथा ॥२७॥ 
+मत्स्यकूर्मादयस्तथा ॥२७॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+The heart-lotus, mounted beneath the hollow of the throat and ordinarily facing downward, then turns upward, and one obtains direct realization. 53. Thereafter all the external and internal faculties attain identification with Him; understand that this is how direct realization occurs.
+</details>
+
+<details><summary>मूलम्</summary>
+
 नारदः पप्रच्छ 
 १. 
 २. 
 सर्वाकारं निराकारं कथं नराकृतिर्भवेत् । 
-कथं वा स्यादनाख्यातमाख्यातमिति संशयः ॥ २८ ॥ 
+कथं वा स्यादनाख्यातमाख्यातमिति संशयः ॥ २८ ॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+54. At that time the Lord of all worlds becomes 'described' or made manifest through those faculties. For this reason the Vedas and the finest knowers of scripture call Him 'the Described One.' 55. The unity of Vishnu with the universe consisting of conscious and unconscious being is taught, for scripture declares: 'All this indeed is Brahman.' 56. He by whom this universe is seen, who is always the seer of the universe, and who is also the visible moving and unmoving universe - He is praised as Vishnu.
+</details>
+
+<details><summary>मूलम्</summary>
+
 ख्यातं माख्यातं इति क । 
 भिन्नमत्यष्ठद् इति क ।ज्ञानरात्रे द्वितीयोऽध्यायः 
-सर्वगं स्यात् कथं भिन्नं सर्वस्मात्खलु वस्तुतः | चिदचिद्रूपकार्यस्य ब्रह्मात्मकत्वमस्ति नु ॥२९॥ सर्वतः पाणिपादादि सर्वतोऽक्षिशिरोमुखम् । द्विहस्तमेकवक्त्रञ्च कथमेकं हि सम्भवेत् ॥ ३० ॥ 
+सर्वगं स्यात् कथं भिन्नं सर्वस्मात्खलु वस्तुतः | चिदचिद्रूपकार्यस्य ब्रह्मात्मकत्वमस्ति नु ॥२९॥ सर्वतः पाणिपादादि सर्वतोऽक्षिशिरोमुखम् । द्विहस्तमेकवक्त्रञ्च कथमेकं हि सम्भवेत् ॥ ३० ॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+57. Vishnu is in water; Vishnu is on land; He is in lights and in the worlds, in forests and in every direction. Everything is filled with Brahman, O twice-born one. 58.
+</details>
+
+<details><summary>मूलम्</summary>
+
 परस्य ब्रह्मणो रूपे सन्ति विप्रतिपत्तयः । समाश्वसिहि मां देव! त्वमेव 
 सङ्कर्षण: 
-ज्ञानपारग ! ॥३१ ॥ 
+ज्ञानपारग ! ॥३१ ॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+Both the field and the knower of the field are said to have Vasudeva as their Self. Yet discrimination between them must be understood. I shall explain it; listen, Narada.
+</details>
+
+<details><summary>मूलम्</summary>
+
 अयं हि परमेशस्य सर्वज्ञस्य च नारद! | 
 महिमाऽस्त्यनन्तस्य 
 सर्वं 
-तदुपपद्यते ॥ ३२ ॥ 
-प्राकृताकारवर्जं तद् निराकारं तु कथ्यते । नावच्छिन्नं हि देशेन न कालेनान्तरीकृतम् ॥३३॥ 
+तदुपपद्यते ॥ ३२ ॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+59. Fire, though hidden within wood, is in reality distinct from the wood. In the same way Vishnu, though present everywhere, is always distinct from the vessel in which He abides.
+</details>
+
+<details><summary>मूलम्</summary>
+
+प्राकृताकारवर्जं तद् निराकारं तु कथ्यते । नावच्छिन्नं हि देशेन न कालेनान्तरीकृतम् ॥३३॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+60. Without knowledge there can be no liberation into the Brahman whose nature is being, consciousness, and bliss. If there is anything further to ask, question Me, best of sages." Narada said: 61.
+</details>
+
+<details><summary>मूलम्</summary>
+
 अतः सर्वगतत्वाद्वै सर्वाकारञ्च गीयते । 
 तिर्यगधोयातैर्यथोच्चैर्भासयेद् रविः । 
 सर्वतः 
 पाणिपादादि 
-तस्मादेवोपपद्यते ॥ ३४ ॥ 
+तस्मादेवोपपद्यते ॥ ३४ ॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+"Having heard this majesty of Vasudeva, the Supreme Self, I am immersed in an ocean of bliss, yet I am not satisfied, O bearer of the plough.
+</details>
+
+<details><summary>मूलम्</summary>
+
 ऊर्ध्वं 
 । 
 तद्वत् प्रकाशरूपत्वात् सर्वचक्षुस्ततो 
-ह्यजः ॥ ३५ ॥ 
+ह्यजः ॥ ३५ ॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+62. The abode of the stainless Self has been called the Supreme Heaven. What is it like? How is it reached, and by whom is it reached, O greatly wise one? 63.
+</details>
+
+<details><summary>मूलम्</summary>
+
 यथा सर्वेषु गात्रेषु प्रधानं गीयते 
 शिरः । 
 ११ 
-प्रधानत्वात् जगत्यस्मिन् तथा सर्वशिराः प्रभुः ॥३६ ॥ 
+प्रधानत्वात् जगत्यस्मिन् तथा सर्वशिराः प्रभुः ॥३६ ॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+Cut away all these doubts. You are fit to do so, lover of knowledge. You yourself are Vasudeva; if I am a worthy recipient, show me grace." Sankarshana said: 64.
+</details>
+
+<details><summary>मूलम्</summary>
+
 परात्परस्वरूपं तु 
 तु द्विहस्तं 
 द्विहस्तं सुमनोहरम् । 
-अगम्यं लौकिकैर्बाह्यैः करणैः साभिमानिकैः ॥ ३७ ॥ 
+अगम्यं लौकिकैर्बाह्यैः करणैः साभिमानिकैः ॥ ३७ ॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+"It is free from duality, undecaying, peaceful, sinless, and devoid of fear; impossible to cross by darkness, it lies beyond darkness and is called divine. 65.
+</details>
+
+<details><summary>मूलम्</summary>
+
 श्रेयसे सर्वलोकानां धत्ते 
 रूपमनेकधा । 
-कारुण्याद्याति लोकेऽस्मिन् धृतमानुषविग्रहः ॥ ३८ ॥ 
+कारुण्याद्याति लोकेऽस्मिन् धृतमानुषविग्रहः ॥ ३८ ॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+It is free from ordinary elation and from conditioned pleasure, free from sorrow and fatigue, and untouched by tastes, smells, sounds, touches, and the other sensory qualities. 66. It cannot be grasped, is unmanifest to material perception, without material color, one, pure, and supramundane. Eternal, non-material, and divine, it is called the abode of Brahman. 67. Time has no power there over the One who is the Time of time.
+</details>
+
+<details><summary>मूलम्</summary>
+
 156 
 १२ 
 सङ्कर्षणसंहिता 
-साक्षाद्वा सन्निधानेन सोऽपि नराकृतिः स्मृतः । दुर्विज्ञेयं तदेवाऽपि दुर्धियामुलूकदृशाम् ॥३९॥ अन्तर्यमनशक्त्या तत् सर्वगं वस्तुतः पृथक् । एकोऽप्यनेकरूपोऽसौ स्वसामर्थ्येन जायते ॥ ४० ॥ 
-परात्परः प्रभुः योऽसौ दिव्यसद्गुणमण्डितः । सेवितश्च भगैः षड्भिः सिद्धिभिश्चाणिमादिभिः ॥ ४१ ॥ यदाज्ञया तपति सूर्योऽनिलो वाति यदाज्ञया । पृथ्वी स्थिरा समुद्रश्च नियम्योऽस्य' महामते ! ३ ॥४२ ॥ 
-देवानामपि यो देवः ईश्वराणामपीश्वरः । कालस्यापि हि कालोऽसौ कारणानाञ्च कारणम् ॥४३ ॥ 
-शक्तिभिः विविधाभिः सः सेवितः परमेश्वरः । अनन्तरुद्र ब्रह्माद्यैश्चिन्त्यमानपदाम्बुजः ॥ ४४ ॥ 
+साक्षाद्वा सन्निधानेन सोऽपि नराकृतिः स्मृतः । दुर्विज्ञेयं तदेवाऽपि दुर्धियामुलूकदृशाम् ॥३९॥ अन्तर्यमनशक्त्या तत् सर्वगं वस्तुतः पृथक् । एकोऽप्यनेकरूपोऽसौ स्वसामर्थ्येन जायते ॥ ४० ॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+The moon and sun do not shine there, nor do the stars. 68. Even the fire of cosmic time shines there only faintly. By the light of that realm all other luminous things themselves attain their luminosity. 69. Those who know their own Self go there, free from the six waves of embodied existence. There is neither day nor night, nor states such as waking. 70.
+</details>
+
+<details><summary>मूलम्</summary>
+
+परात्परः प्रभुः योऽसौ दिव्यसद्गुणमण्डितः । सेवितश्च भगैः षड्भिः सिद्धिभिश्चाणिमादिभिः ॥ ४१ ॥ यदाज्ञया तपति सूर्योऽनिलो वाति यदाज्ञया । पृथ्वी स्थिरा समुद्रश्च नियम्योऽस्य' महामते ! ३ ॥४२ ॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+There are no social distinctions or material colors there, no ego; how then could there be the notions of 'I' and 'mine'? The latent tendencies of the six waves are never seen there.
+</details>
+
+<details><summary>मूलम्</summary>
+
+देवानामपि यो देवः ईश्वराणामपीश्वरः । कालस्यापि हि कालोऽसौ कारणानाञ्च कारणम् ॥४३ ॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+71. There the bliss of the liberated is nothing other than the Supreme Self. In comparison, the other abodes of the gods are regarded almost as hell. 72. In that world abides the pure God Purushottama, radiant like crystal, standing evenly upon both feet, one-faced. 73. Two of His hands grant boons and fearlessness, while the other two are associated with His active functions. That world is without disturbance, and the liberated are free from every fever of suffering. 74. Having approached the Supreme Light, all take on the nature of Brahman and the Self. With Him as their sole refuge, they meditate only on the Supreme Self. 75. Their bliss is His bliss and their happiness is His happiness, through seeing, hearing, and all other modes of communion. For the liberated seers there, O sage, everything is filled with Brahman. 76. Free forever from residual impurity, they worship Purushottama.
+</details>
+
+<details><summary>मूलम्</summary>
+
+शक्तिभिः विविधाभिः सः सेवितः परमेश्वरः । अनन्तरुद्र ब्रह्माद्यैश्चिन्त्यमानपदाम्बुजः ॥ ४४ ॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+That abode cannot in truth be attained merely by various means such as austerities, wandering pilgrimages, vows, and the like; 77. it is attained by the grace of the Supreme Self.
+</details>
+
+<details><summary>मूलम्</summary>
+
 वासुदेवादिव्यूहैश्च 
 वैकुण्ठपदवासिभिः । कोह 
-संस्तूयते यो निगमैः सहस्रवदनादिभिः ॥४५ ॥ 
+संस्तूयते यो निगमैः सहस्रवदनादिभिः ॥४५ ॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+Having heard scriptures such as Pancharatra from a learned knower of them, 78. one should understand and meditate again and again under one who is deeply established in the Supreme Brahman. Having abandoned states belonging to Prakriti, that abode is attained - of this there is no doubt. 79. Thus, Narada, I have described to you the majesty of the Supreme Form and of its abode. If you wish to know anything else, say what it is." Thus ends Chapter Two, entitled "Description of the Supreme Form," in the Jnana section of the Sankarshana Samhita of the Shri Narada Pancharatra. CHAPTER THREE Description of the Expansion of the Vyuhas Narada asked: 1. "Brahman has been described in three ways: as the Supreme, as the Vyuhas, and as the Vibhavas. How can a relation of cause and effect exist among these? 2. Earlier, O God, you declared Brahman to be eternal.
+</details>
+
+<details><summary>मूलम्</summary>
+
 संलभेत् । 
-नारद! तस्य देवस्य पारं कस्कोऽत्र पारावारपरब्रह्म ततोऽनाख्यात उच्यते ॥ ४६ ॥ 
-॥ 
-मायिका: करणा: बाह्याः आन्तराश्च कथं खलु । स्वीकुर्युश्चिन्तयेयुश्च कथं निश्चयमाप्नुयुः ॥४७॥ 
-मायातीतस्य देवस्य ततोऽनाख्यात उच्यते । स यदा देवदेवोऽसौ कृपालुः करुणाकरः ॥ ४८ ॥ 
+नारद! तस्य देवस्य पारं कस्कोऽत्र पारावारपरब्रह्म ततोऽनाख्यात उच्यते ॥ ४६ ॥
+</details>
+
+</details>
+
+॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+If something is an effect, how can it be eternal? How can an effect itself be eternal? 3. The Supreme has been said to be the cause, while the Vibhavas and Vyuhas are spoken of as effects.
+</details>
+
+<details><summary>मूलम्</summary>
+
+मायिका: करणा: बाह्याः आन्तराश्च कथं खलु । स्वीकुर्युश्चिन्तयेयुश्च कथं निश्चयमाप्नुयुः ॥४७॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+If they stand as cause and effect, would that not imply a difference of nature? 4. How then can the unity of this threefold Brahman be established?
+</details>
+
+<details><summary>मूलम्</summary>
+
+मायातीतस्य देवस्य ततोऽनाख्यात उच्यते । स यदा देवदेवोऽसौ कृपालुः करुणाकरः ॥ ४८ ॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+And how is the supreme Brahman called the Vyuhas to be known? 5. How many divisions does it have? Explain them fully, O bearer of the plough." Sankarshana said: 5.
+</details>
+
+<details><summary>मूलम्</summary>
+
 ठात 
 प्रादुर्भवति धर्मात्मन्! 
 जीवकल्याणहेतवे । 
 तदा तं तत्त्वतो ज्ञात्वा 
-पाञ्चरात्रादिभिर्मुने! ॥ ४९ ॥ 
+पाञ्चरात्रादिभिर्मुने! ॥ ४९ ॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+"You have asked well, O twice-born one. This auspicious question yields liberation as its sole fruit. 6. It benefits people whose minds are beset by doubt. O good sage, the threefold character of Brahman in terms of cause and effect 7. is intelligible even in the case of eternal realities when properly explained. There is no universal rule that whatever is an effect must be non-eternal. 8. A cause-and-effect relation is recognized even in ordinary life in the senses of supporter and supported, and also of manifestation and what is manifested.
+</details>
+
+<details><summary>मूलम्</summary>
+
 نهم نهم نه 
 ३. 
 स्थिराः इति क । मर्यादामेति इति ख । 
 नारद इति ख । 
 ज्ञानरात्रे द्वितीयोऽध्यायः 
 मन उपरतं कुर्यात् तस्मिन् षाड्गुण्यविग्रहे । चित्तं बुद्धिञ्च देवेऽस्मिन् लीनं कुर्यादहर्निशम् ॥५०॥ चतुश्चक्रे नवद्वारे देहे देवगृहे द्विज ! | 
-तां मूर्तिं स्थापयित्वाऽसौ साधकः स्थिरतां व्रजेत् ॥ ५१ ॥ 
+तां मूर्तिं स्थापयित्वाऽसौ साधकः स्थिरतां व्रजेत् ॥ ५१ ॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+9. A king is the cause of his subjects, and the subjects reflect the king. The sun is the cause of the day because daily activity appears when he appears. 10.
+</details>
+
+<details><summary>मूलम्</summary>
+
 कण्ठकूपधरारूढं 
 हृत्पद्मं 
 यदधोमुखम् । 
-ततस्तदूर्ध्वमुखं स्यात् साक्षात्कारमथाप्नुयात् ॥५२ ॥ 
-ततो बाह्यान्तराणि च करणान्यखिलानि तु । तादात्म्यं प्राप्य तं साक्षात्करोतीत्यवगम्यताम् ॥५३॥ 
-तदाऽसौ सर्वलोकेश आख्यात' करणैर्भवेत् । इत्याख्यात इत्युक्तो निगमैः शास्त्रवित्तमैः ॥ ५४ ॥ 
-ए ( ऐ ?) कात्म्यं जगता विष्णोश्चेतनाचेतनात्मना । गदितं तत् सदेवाऽस्ति सर्वं ब्रह्मेति शासनात् ॥५५ ॥ येनेदं दृश्यते विश्वं द्रष्टा विश्वस्य यः सदा । दृश्यं चराचरत्वं यः स विष्णुरिति गीयते ॥ ५६ ॥ 
+ततस्तदूर्ध्वमुखं स्यात् साक्षात्कारमथाप्नुयात् ॥५२ ॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+Thus, because the Supreme Brahman illumines, governs, and supports, the mode called 'effect' is applied to the Vyuhas and the rest. 11. The Supreme Brahman, Supreme beyond the supreme, is the cause of all causes.
+</details>
+
+<details><summary>मूलम्</summary>
+
+ततो बाह्यान्तराणि च करणान्यखिलानि तु । तादात्म्यं प्राप्य तं साक्षात्करोतीत्यवगम्यताम् ॥५३॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+This entire universe of conscious and non-conscious realities is Vasudeva. 12. He enters conscious and non-conscious beings and rules them from within.
+</details>
+
+<details><summary>मूलम्</summary>
+
+तदाऽसौ सर्वलोकेश आख्यात' करणैर्भवेत् । इत्याख्यात इत्युक्तो निगमैः शास्त्रवित्तमैः ॥ ५४ ॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+When one says, 'the god moves,' the god is understood to move together with the body. 13. Yet the indwelling deity and the body are not perceived in the world as one single entity. Because the Self abides within, the deity is conventionally said to go when the body goes. 14. In the same way the Supreme Brahman is established within the universe. Therefore the conscious and unconscious universe is described as one with Him. 15. Because Brahman manifests in the Vyuhas, the Vibhavas, and the rest, their identity as forms of Brahman and their unity with Him are accepted. 16. Because the Supreme beyond the supreme abides in all, the entire universe is filled with Brahman. The rule is: where He is absent, that too would be absent. 17. The designation 'unity' is used because the Supreme Self is principal and because He pervades everything, O one approved by the gods. 18. The full moon shines and nourishes medicinal plants, O sage. Each receives radiance and efficacy according to the capacity present in itself.
+</details>
+
+<details><summary>मूलम्</summary>
+
+ए ( ऐ ?) कात्म्यं जगता विष्णोश्चेतनाचेतनात्मना । गदितं तत् सदेवाऽस्ति सर्वं ब्रह्मेति शासनात् ॥५५ ॥ येनेदं दृश्यते विश्वं द्रष्टा विश्वस्य यः सदा । दृश्यं चराचरत्वं यः स विष्णुरिति गीयते ॥ ५६ ॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+19. Thus the difference is due to differences among receptacles; there is no difference in the sky or in the moon itself. So too it is with Vasudeva, the Supreme Lord and teacher of the world.
+</details>
+
+<details><summary>मूलम्</summary>
+
 जले विष्णुः स्थले विष्णुः ज्योतिःसु भुवनेषु च । 
 वनेषु दिक्षु सर्वत्र सर्वं ब्रह्ममयं 
-द्विज ! ॥ ५७ ॥ 
+द्विज ! ॥ ५७ ॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+20. He is equal as the cause, illuminator, and impeller of all, yet appears different according to what He illumines. 21.
+</details>
+
+<details><summary>मूलम्</summary>
+
 वासुदेवात्मकं प्राहुः क्षेत्रं 
 क्षेत्रज्ञमेव च । 
-नारद! ॥ ५८ ॥ 
+नारद! ॥ ५८ ॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+His brilliance and power are most fully visible in the Vyuhas. Even among them they are present most fully in Vasudeva; that same degree is not manifest in Me and the others. 22. In the Vibhavas it is manifest to a lesser degree, and still less among individual souls and the rest.
+</details>
+
+<details><summary>मूलम्</summary>
+
 १३ 
 विवेकस्तत्र विज्ञेयो वक्ष्ये तच्छ्रुणु 
 अनलः काष्ठमग्नोऽपि काष्ठाद्भिन्नोऽस्ति वस्तुतः । 
-एवं सर्वत्रगो विष्णुः पात्रात् पृथक् च सर्वदा ॥५९ ॥ 
-ऋते ज्ञानान्न मुक्ति: स्यात् सच्चिदानन्दब्रह्मणः । प्रष्टव्यमस्ति चेत्किञ्चित् पृच्छान्यत् मुनिसत्तम ! ॥ ६० ॥ 
+एवं सर्वत्रगो विष्णुः पात्रात् पृथक् च सर्वदा ॥५९ ॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+Yet Vasudeva is the complete Brahman, full everywhere. 23. He is complete in Vyuhas and Vibhavas also; distinction follows the capacity of the receptacle. In this way one should contemplate both unity and diversity in the Supreme Brahman.
+</details>
+
+<details><summary>मूलम्</summary>
+
+ऋते ज्ञानान्न मुक्ति: स्यात् सच्चिदानन्दब्रह्मणः । प्रष्टव्यमस्ति चेत्किञ्चित् पृच्छान्यत् मुनिसत्तम ! ॥ ६० ॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+24. Narada, I shall now explain the pure creation, by which you will discern the gradation of power among the Vyuhas. 25. I shall tell you the abode of each Vyuha, its color and name, its goddess, world, state, and manner of worship, O Narada. 26. Formerly this whole universe was enveloped in darkness, devoid of name and form, unmanifest and profoundly obscure.
+</details>
+
+<details><summary>मूलम्</summary>
+
 आख्यातः इति ख । विष्णुमयं इति ख । 
 نه نه 
 २. 
@@ -1215,46 +2130,181 @@ J
 नारद उवाच 
 सङ्कर्षणसंहिता 
 श्रुत्वैतद् वासुदेवस्य वैभवं 
-वैभवं परमात्मनः । आनन्दार्णवमग्नोऽस्मि नास्ति तृप्तिश्च लाङ्गलिन् ! ॥६१ ॥ 
-परमव्योम इत्युक्तं धाम तदमलात्मनः । कीदृशं तत् कथं प्राप्यं केन प्राप्यं महामते ! ॥६२॥ तान् सर्वान् संशयान् छिन्धि योग्योऽसि ज्ञानवल्लभ ! वासुदेवस्त्वमेवासि योग्योऽस्मि चेत् कृपां कुरु ॥ ६३ ॥ 
+वैभवं परमात्मनः । आनन्दार्णवमग्नोऽस्मि नास्ति तृप्तिश्च लाङ्गलिन् ! ॥६१ ॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+27. The rays of sun and moon had disappeared within the cosmic egg. There was then no differentiation of gods, daityas, individual souls, lords, or the like. 28. At that time there existed the eternally manifest Brahman, beyond all principles and stainless, divine, called Vasudeva, independent and established in Himself. 29. He is the ultimate object of contemplation, hidden deep in the heart, pure, secret, unconfused, and the giver of accomplishment and liberation. 30.
+</details>
+
+<details><summary>मूलम्</summary>
+
+परमव्योम इत्युक्तं धाम तदमलात्मनः । कीदृशं तत् कथं प्राप्यं केन प्राप्यं महामते ! ॥६२॥ तान् सर्वान् संशयान् छिन्धि योग्योऽसि ज्ञानवल्लभ ! वासुदेवस्त्वमेवासि योग्योऽस्मि चेत् कृपां कुरु ॥ ६३ ॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+From that eternally manifest Reality there arose a great radiance of the nature of Vasudeva: one-faced, four- handed, and bearing the divine qualities within itself. 31. It bore conch, discus, mace, and lotus and shone like crystal.
+</details>
+
+<details><summary>मूलम्</summary>
+
 सङ्कर्षण उवाच 
 نها نه 
 २. 
 अद्वन्द्वमजरं शान्तमपाप्मं 
 भयवर्जितम् । 
-अपारणीयं तमसः परस्ताद् दिव्यसंज्ञितम् ॥ ६४ ॥ 
+अपारणीयं तमसः परस्ताद् दिव्यसंज्ञितम् ॥ ६४ ॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+For the sake of favoring worshipers, it became the cause of the fourfold manifestation. 32. There is no real difference between that manifestation and the eternally manifest One, O wise sage; it exists for the welfare of those who take refuge.
+</details>
+
+<details><summary>मूलम्</summary>
+
 अप्रहर्षमनानन्दमशोकं 
 विगतक्लमम् । 
-रसैर्विमुक्त (क्तं ? ) गन्धैश्च शब्दस्पर्शादिभिस्तथा ॥ ६५ ॥ 
+रसैर्विमुक्त (क्तं ? ) गन्धैश्च शब्दस्पर्शादिभिस्तथा ॥ ६५ ॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+Vasudeva, strength, and the other qualities are eternally present everywhere in it. 33. Through continuation from the Supreme, O Brahman and treasure of austerity, that Reality became disposed toward manifestation.
+</details>
+
+<details><summary>मूलम्</summary>
+
 अग्राह्यमव्यक्तमवर्णमेकं 
 शुद्धमलौकिकम् । 
-नित्यमप्राकृतं दिव्यं ब्रह्माख्यं धाम उच्यते ॥ ६६ ॥ 
-कालस्तत्र न सामर्थ्यमाप्नोति कालकालके । चन्द्रसूर्यादयस्तत्र न भान्ति नैव तारकाः ॥६७॥ कालाग्निरपि तत्स्थाने स्वल्पं दीपायते चिरम् । 15 तत्प्रकाशेन सर्वत्र प्राकाश्यं यन्ति भासकाः ॥ ६८ ॥ 
+नित्यमप्राकृतं दिव्यं ब्रह्माख्यं धाम उच्यते ॥ ६६ ॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+From it arose the fourfold form called the Vyuha, which grants fearlessness. 34. The first divine form there shines like snow, jasmine, and the moon. It is four-armed, gentle-faced, and lotus- eyed. 35. O Brahman, it wears yellow garments and bears the banner of Garuda. With its principal right hand it grants fearlessness to devotees. 36.
+</details>
+
+<details><summary>मूलम्</summary>
+
+कालस्तत्र न सामर्थ्यमाप्नोति कालकालके । चन्द्रसूर्यादयस्तत्र न भान्ति नैव तारकाः ॥६७॥ कालाग्निरपि तत्स्थाने स्वल्पं दीपायते चिरम् । 15 तत्प्रकाशेन सर्वत्र प्राकाश्यं यन्ति भासकाः ॥ ६८ ॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+In the corresponding left hand it holds the lordly conch; with the other right hand it bears the king of weapons, the discus, 37. and with the other left hand a massive mace resting upon the earth.
+</details>
+
+<details><summary>मूलम्</summary>
+
 षडूर्मिरहितं तत्र गच्छन्ति 
 स्वात्मज्ञानिनः । 
-न दिवा नैव रात्रिश्च नावस्था जाग्रदादिका ॥६९ ॥ 
+न दिवा नैव रात्रिश्च नावस्था जाग्रदादिका ॥६९ ॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+In this form the six qualities - knowledge, strength, and the rest - exist in perfect equality, O great sage. 38. His queen is Lakshmi, who grants liberation, the Goddess present in all states, inseparable because she is His own power.
+</details>
+
+<details><summary>मूलम्</summary>
+
 न वर्णाः न वाहङ्कार' नाहंता 
 ममता कुतः । 
 षडु र्मिवासना यत्र न दृश्यन्ते 
 वाहङ्करो इति ख । 
 षडूर्मि इति ख । 
-कदाचन ॥ ७० ॥ 
+कदाचन ॥ ७० ॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+39. Like the radiance of the sun or the moonlight of the moon, the divine Narayani Power appears distinct yet is in truth inseparable from Him. 40. She is the color of molten gold and wears garments like coral. Her form resembles the heart of a lotus; in two hands she bears noose and goad.
+</details>
+
+<details><summary>मूलम्</summary>
+
 ज्ञानरात्रे द्वितीयोऽध्यायः 
 १. 
 २. 
 نه نه 
 आनन्दं यत्र पर्यायो मुक्तानां परमात्मनः । स्थानानि नरकायैव कल्पन्तेऽन्ये 
-सुरात्मनः ॥ ७१ ॥ 
+सुरात्मनः ॥ ७१ ॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+41. She also bears a lotus, has gentle eyes, two arms, and beautiful earrings. Every limb is perfect, and she is adorned with divine jewels. 42. She wears white garlands and garments, necklaces and armlets, possesses every auspicious mark, and has full, high breasts. 43. This pair, famous as Lakshmi-Narayana, shines eternally in the supreme abode called Vaikuntha.
+</details>
+
+<details><summary>मूलम्</summary>
+
 पुरुषोत्तमस्य देवस्य शुद्धस्य स्फटिकत्विषः । 
 । 
-समपादस्य लोकेऽस्मिन् ह्येकवक्त्रस्य संस्थितिः ॥७२॥ वरदाभयहस्तौ द्वा ( द्वाव ? ) प्रवृत्ताख्यकर्मण: । लोकोऽयं क्षोभरहितो मुक्ताश्च विगतज्वराः ॥ ७३ ॥ 
+समपादस्य लोकेऽस्मिन् ह्येकवक्त्रस्य संस्थितिः ॥७२॥ वरदाभयहस्तौ द्वा ( द्वाव ? ) प्रवृत्ताख्यकर्मण: । लोकोऽयं क्षोभरहितो मुक्ताश्च विगतज्वराः ॥ ७३ ॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+44. From Vasudeva in the Vyuha manifestation I was then born, O treasure of austerity, and on earth I am renowned by the name Sankarshana. 45.
+</details>
+
+<details><summary>मूलम्</summary>
+
 । 
-परं ज्योतिरुपसन्नाः सर्वे ब्रह्मात्मरूपिणः । परमात्मानमेवैकं ध्यायन्ते तत्परायणाः ॥७४॥ 
-तदानन्दाश्च तत्सुखा दर्शनश्रवणादिभिः । सर्वं ब्रह्ममयं तत्र मुक्तानां सूरिणां मुने ! ॥ ७५ ॥ 
+परं ज्योतिरुपसन्नाः सर्वे ब्रह्मात्मरूपिणः । परमात्मानमेवैकं ध्यायन्ते तत्परायणाः ॥७४॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+I resemble a peak of vermilion, am one-faced and four-armed, wear garments the color of the flax flower, and bear the palm-tree emblem. 46. My principal pair of hands corresponds to that of the first Lord.
+</details>
+
+<details><summary>मूलम्</summary>
+
+तदानन्दाश्च तत्सुखा दर्शनश्रवणादिभिः । सर्वं ब्रह्ममयं तत्र मुक्तानां सूरिणां मुने ! ॥ ७५ ॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+In the hand where He bears the discus I bear the plough, and in the hand where He bears the mace I bear the pestle. 47. In Me knowledge shines fully united with strength.
+</details>
+
+<details><summary>मूलम्</summary>
+
 कषायरहिता नित्यं यजन्ते पुरुषोत्तमम् । उपायैर्विविधैः स्थानं 
-तपोदानव्रतादिभिः ॥७६॥ 
-प्राप्यते नैव प्राप्यं तत् कृपया परमात्मनः । पञ्चरात्रादिकान् शास्त्रान् श्रुत्वा श्रोत्रियतद्विदः ॥ ७७ ॥ परे ब्रह्मणि निष्णाताद् मत्वा ध्यात्वा मुहुर्मुहुः । हत त्यक्त्वा प्राकृतिकान् भावान् प्राप्यते तन्न संशयः ॥ ७८ ॥ 
-इति ते पररूपस्य तत्स्थानस्य च नारद! महिमानुवर्णितश्चान्यत् ज्ञातुमिच्छसि तद् वद ॥ ७९ ॥ 
+तपोदानव्रतादिभिः ॥७६॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+I establish in the world the path of exclusive devotion, O Narada. 48. Then the Goddess Kirti, giver of fame in the world, was manifested. She is lovely, with the radiance of a lotus- heart, adorned with a jeweled girdle. 49. She has one face, two eyes, two arms, and beautiful earrings; her broad eyes resemble fully opened blue lotuses, and she is adorned with a necklace. 50.
+</details>
+
+<details><summary>मूलम्</summary>
+
+प्राप्यते नैव प्राप्यं तत् कृपया परमात्मनः । पञ्चरात्रादिकान् शास्त्रान् श्रुत्वा श्रोत्रियतद्विदः ॥ ७७ ॥ परे ब्रह्मणि निष्णाताद् मत्वा ध्यात्वा मुहुर्मुहुः । हत त्यक्त्वा प्राकृतिकान् भावान् प्राप्यते तन्न संशयः ॥ ७८ ॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+As waves are inseparable from the ocean and rays from the sun, so she is eternally joined to the Vyuha and continually bestows power. 51. I establish devoted worshipers in My realm.
+</details>
+
+<details><summary>मूलम्</summary>
+
+इति ते पररूपस्य तत्स्थानस्य च नारद! महिमानुवर्णितश्चान्यत् ज्ञातुमिच्छसि तद् वद ॥ ७९ ॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+From Me thereafter Pradyumna became manifest, O Narada. 52. His brilliance is like a multitude of fireflies appearing in a rainy-season night. He wears red silk and bears the emblem of Makara. 53. One-faced and four-armed, he is the third Lord in the Vyuha. His two principal hands are to be understood as before, O greatly wise one. 54. In his other left hand he holds the Sharnga bow, and in the other right hand five arrows. Beautiful-browed and peaceful, he grants fearlessness to the afraid. 55. The Supreme Lord is adorned with sovereignty and heroic power.
+</details>
+
+<details><summary>मूलम्</summary>
+
 इति श्रीनारदपञ्चरात्रे सङ्कर्षणसंहितायां ज्ञानकाण्डे र पररूपवर्णननामा द्वितीयोऽध्यायः । 
 परमात्मनमेवैकं इति क । 
 ज्ञानरात्रे इति ख । 
@@ -1264,16 +2314,75 @@ J
 ज्ञानरात्रे तृतीयोऽध्यायः 
 त्रिविधं कथितं ब्रह्म परं व्यूहञ्च वैभवम् । 
 कार्यकारणभावस्तु तेषां सम्भवति 
-कथम् ॥ १ ॥ 
-नित्यत्वं खलु प्राग् देव ! ब्रह्मणो वर्णितं त्वया । कार्यञ्चेत् तत्कथं नित्यं नित्यं कार्यं कथं भवेत् ॥ २ ॥ 
-परञ्च कारणं प्रोक्तं कार्ये तु विभवव्यूहे । कार्यकारणरूपत्वाद् विरूपत्वं भवेदिह ॥ ३ ॥ 
+कथम् ॥ १ ॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+He abides as the meaning of scripture and as the means to attainment of the Lord. 56. From him arose the Goddess named Jaya, giver of victory, abiding as the pervasive power of the Lord of victory.
+</details>
+
+<details><summary>मूलम्</summary>
+
+नित्यत्वं खलु प्राग् देव ! ब्रह्मणो वर्णितं त्वया । कार्यञ्चेत् तत्कथं नित्यं नित्यं कार्यं कथं भवेत् ॥ २ ॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+57. Lovely as the interior of a lotus and adorned with necklaces and armlets, she is reddish in hue and has full, high breasts. 58.
+</details>
+
+<details><summary>मूलम्</summary>
+
+परञ्च कारणं प्रोक्तं कार्ये तु विभवव्यूहे । कार्यकारणरूपत्वाद् विरूपत्वं भवेदिह ॥ ३ ॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+She is the color of a blue lotus, with a gracious face and eyes, gazing upon the face of Pradyumna, O Narada. 59. That Pradyumna grants the eternal abode to his worshipers. From Pradyumna there then arose Aniruddha, O treasure of austerity. 60. He resembles a mountain of black collyrium, wears yellow silk, has large eyes and four arms, and is adorned with the deer emblem.
+</details>
+
+<details><summary>मूलम्</summary>
+
 तदैकात्म्यं कथं तस्य त्रिविधस्योपपद्यते । ज्ञातव्यञ्च कथं ब्रह्म व्यूहाख्यं परमं खलु ॥ ४ ॥ कति भेदास्तथा तस्य विस्तराद् ब्रूहि लाङ्गलिन् ! । सङ्कर्षण उवाच 
-साधु पृष्टं त्वया विप्र ! मोक्षैकफलदं शिवम् ॥ ५ ॥ 
-५॥ 
-संशयाविष्टचित्तानां जनानामुपकारकम् । त्रैविध्यं ब्रह्मणः साधो ! कार्यकारणलक्षणम् ॥६॥ 
+साधु पृष्टं त्वया विप्र ! मोक्षैकफलदं शिवम् ॥ ५ ॥
+</details>
+
+</details>
+
+५॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+61. His first pair of hands is adorned as in the primordial form; in the other two, beginning with the right, he bears sword and shield. 62.
+</details>
+
+<details><summary>मूलम्</summary>
+
+संशयाविष्टचित्तानां जनानामुपकारकम् । त्रैविध्यं ब्रह्मणः साधो ! कार्यकारणलक्षणम् ॥६॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+O greatly wise one, he gives the fruit of the meaning of scripture, namely attainment of the Lord, and abides as the embodiment of the powers of splendor and energy. 63. From him arose the Goddess Maya, producer of wondrous lordly power.
+</details>
+
+<details><summary>मूलम्</summary>
+
 नित्यानामपि तत्त्वानां 
 व्याख्यानादुपपद्यते । 
-कार्यञ्चेत्तदनित्यं स्यादिति व्याप्तिर्न विद्यते ॥ ७ ॥ 
+कार्यञ्चेत्तदनित्यं स्यादिति व्याप्तिर्न विद्यते ॥ ७ ॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+Whatever 'maya' is seen in this world among gods and other beings is associated with her activity. 64. Among deluded human beings her action produces worldly enjoyment; to devotees Maya gives happiness, while to transmigrating beings she gives renewed birth.
+</details>
+
+<details><summary>मूलम्</summary>
+
 र 
 १. 
 गृह्यते इति ख । 
@@ -1282,39 +2391,138 @@ J
 कार्यकारणभावोऽयं 
 आविर्भावात्मना तथा । 
 लोकेऽपि 
-प्रतिपद्यते ॥ ८ ॥ 
+प्रतिपद्यते ॥ ८ ॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+65. She is adorned with armlets and ornaments, splendid in yellow garments, four-armed, gentle-faced, majestic in body, and smiling. 66. White like powdered frost, she raises sword and noose; her wide eyes resemble opened blue lotuses, and her form is auspicious.
+</details>
+
+<details><summary>मूलम्</summary>
+
 प्रजायाः कारणं राजा यथा राजा तथा प्रजा । 
-सूर्योऽह्नः कारणं तस्याऽऽविर्भावाद् दैनिकी क्रिया ॥ ९ ॥ 
+सूर्योऽह्नः कारणं तस्याऽऽविर्भावाद् दैनिकी क्रिया ॥ ९ ॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+67. This Maya belongs to Aniruddha, and that great Lord is the wielder of Maya. The pair is proclaimed to stand at the source of creation and the other functions of the universe.
+</details>
+
+<details><summary>मूलम्</summary>
+
 प्रकाशनाच्च यन्तृत्वाद् आधारात् परब्रह्मणः । 
-व्यूहादौ कार्यभावाख्या प्रक्रिया प्रतिपद्यते ॥१०॥ 
+व्यूहादौ कार्यभावाख्या प्रक्रिया प्रतिपद्यते ॥१०॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+68. With these characteristics the forms of the Supreme Self beginning with Vasudeva have become manifest in the Vyuha state. 69.
+</details>
+
+<details><summary>मूलम्</summary>
+
 परात्परं 
 परंब्रह्म 
 वासुदेवमिदं 
 सर्वं 
 सर्वकारणकारणम् । 
-चेतनाऽचेतनात्मकम् ॥११॥ 
-ए (ऐ?) क्यं तस्य चिदचित्सु प्रविश्यान्तः प्रशासनात् । चलति देव इत्युक्ते देहेन सह गच्छति ॥१२ ॥ 
-नैकलौ देवदेहौ तु यातो लोके प्रतीयते । आत्मनोऽन्तः प्रतिष्ठानाद् देवो गच्छति कथ्यते ॥ १३ ॥ 
+चेतनाऽचेतनात्मकम् ॥११॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+The form called Supreme beyond the supreme, which is described as eternally manifest, continues in all of them to some degree; through that continuation they share one essential form. 70.
+</details>
+
+<details><summary>मूलम्</summary>
+
+ए (ऐ?) क्यं तस्य चिदचित्सु प्रविश्यान्तः प्रशासनात् । चलति देव इत्युक्ते देहेन सह गच्छति ॥१२ ॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+They are alike in the principle of the six divine qualities and especially in equality, peacefulness, and indivisibility; in these respects there is no difference among them.
+</details>
+
+<details><summary>मूलम्</summary>
+
+नैकलौ देवदेहौ तु यातो लोके प्रतीयते । आत्मनोऽन्तः प्रतिष्ठानाद् देवो गच्छति कथ्यते ॥ १३ ॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+71. Their distinctions, O sinless one, have been stated by Me only in terms of pairs of qualities. In each divine form one such pair stands in the primary mode. 72.
+</details>
+
+<details><summary>मूलम्</summary>
+
 तथैवाऽत्र परंब्रह्म 
 जगत्यन्त:प्रतिष्ठितम् । 
-तस्माच्चिदचितां तेन सहैक्यं तु निरूप्यते ॥ १४ ॥ 
+तस्माच्चिदचितां तेन सहैक्यं तु निरूप्यते ॥ १४ ॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+The remaining four qualities are also present, always continuing in each form in a secondary mode. 73. I have also described distinctions according to the arrangement of the weapons in their hands.
+</details>
+
+<details><summary>मूलम्</summary>
+
 व्यूहादौ वैभवादौ च ब्रह्मणः सम्प्रकाशनात्। 
 सर्वेषां ब्रह्मरूपत्वम् ऐक्यं 
-सम्प्रतिपद्यते ॥१५ ॥ 
+सम्प्रतिपद्यते ॥१५ ॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+Even there there is a certain common pattern; hear it now, O sage. 74. All bear the forest garland and the mark of Shrivatsa; all are adorned upon the chest by the Kaustubha, king of jewels.
+</details>
+
+<details><summary>मूलम्</summary>
+
 परात्परस्य संस्थानात् सर्वं 
 ब्रह्ममयं जगत् । 
 तदभावे तदभाव इति 
-व्याप्तिर्निरूप्यते ॥ १६ ॥ 
+व्याप्तिर्निरूप्यते ॥ १६ ॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+75. They are adorned with beautiful crowns and diadems, necklaces, armlets, anklets, varied forehead marks, and shining makara-shaped earrings. 76. All should be contemplated as beautifully adorned with garlands of many kinds and with fragrant unguents such as camphor. 77. Vasudeva is called the first Person of the Vyuha; Sankarshana, Pradyumna, and Aniruddha follow Him. 78. Each is celebrated by a particular name according to the function he performs.
+</details>
+
+<details><summary>मूलम्</summary>
+
 ऐक्याख्यो र व्यपदेशश्च प्राधान्यात् परमात्मनः । 
 सर्वत्र व्यापनाच्चैवम् कथ्यते 
 काशते चन्द्रमाः पूर्णः पुष्णाति 
-सामर्थ्यं यादृशं स्वस्मिन् तेजः प्राप्नोति तादृशम् ॥१८॥ 
+सामर्थ्यं यादृशं स्वस्मिन् तेजः प्राप्नोति तादृशम् ॥१८॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+I, Sankarshana, am associated with the individual self's sense of identity and am also remembered as Ahamkara.
+</details>
+
+<details><summary>मूलम्</summary>
+
 २. 
 20 20 
 १. 
 एक्यं इति क। 
 एक्याख्यो इति क । 
-देवसम्मत ! ॥ १७ ॥ 
+देवसम्मत ! ॥ १७ ॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+79. I perform the function of dissolution and operate through the form called Rudra. Pradyumna abides as mind and is the agent of maintenance. 80. Aniruddha, associated with the principle of intelligence, is called the creator.
+</details>
+
+<details><summary>मूलम्</summary>
+
 औषधीर्मुने! | 
 १७ 
 १८ 
@@ -1324,24 +2532,96 @@ J
 विधौ । 
 तथा परात्परो देवो 
 वासुदेवो 
-जगद्गुरुः ॥ १९ ॥ 
+जगद्गुरुः ॥ १९ ॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+These gods are not products of Prakriti; rather, they are of the nature of pure consciousness. 81. Through continuation of the Supreme, all of them are forms of the Supreme.
+</details>
+
+<details><summary>मूलम्</summary>
+
 सर्वेषां कारणत्वेन 
 प्रकाशकतया 
 तथा । 
-समानः प्रेरकत्वेऽपि प्रकाश्यमिव लक्ष्यते ॥२०॥ 
-व्यूहे सर्वाधिकं तेजः सामर्थ्यं तस्य दृश्यते । तत्राऽपि वासुदेवेऽस्ति नैतत् तेजो मदादिषु ॥ २१ ॥ विभवे च ततो न्यूनं ततो जीवादिषु तथा । पूर्णं ब्रह्म वासुदेवः सर्वत्र पूर्णतायुतः ॥२२॥ व्यूहे च विभवे पूर्णं भेद: पात्रानुरूपतः । एवमैक्यमनैक्यञ्च परब्रह्मणि भावयेत् ॥२३॥ 
-नारद ! सम्प्रवक्ष्यामि शुद्धसृष्टिमतः परम् । येन व्यूहस्य सामर्थ्यं तारतम्यमवेक्ष्यसि ॥२४॥ व्यूहस्य स्थानमाख्यास्ये वर्णनामादिकं मुने! | देव्यो लोका दशाश्चैवमुपास्यत्वञ्च नारद! ॥२५ ॥ 
-आसीदिदं जगत् सर्वं तमसा वेष्टितं पुरा । नाम-रूपादि-रहितम् अव्यक्तम् अतिगह्वरम् ॥२६॥ 
+समानः प्रेरकत्वेऽपि प्रकाश्यमिव लक्ष्यते ॥२०॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+Because they perform functions such as creation, they are sometimes described as 'qualified' or 'possessing attributes.' 82. Vasudeva, however, is spoken of as without such functional qualification, abiding merely as the witness. Yet from the standpoint of the Supreme there is absolutely no difference among them. 83. Now understand in order the forms arising from portions of the radiance of each. Beginning with Keshava, three arise from each, making twelve in all, O sage. 84. Hear from Me the names of the twelve and their distinguishing marks.
+</details>
+
+<details><summary>मूलम्</summary>
+
+व्यूहे सर्वाधिकं तेजः सामर्थ्यं तस्य दृश्यते । तत्राऽपि वासुदेवेऽस्ति नैतत् तेजो मदादिषु ॥ २१ ॥ विभवे च ततो न्यूनं ततो जीवादिषु तथा । पूर्णं ब्रह्म वासुदेवः सर्वत्र पूर्णतायुतः ॥२२॥ व्यूहे च विभवे पूर्णं भेद: पात्रानुरूपतः । एवमैक्यमनैक्यञ्च परब्रह्मणि भावयेत् ॥२३॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+Listen to the positions of the conch, discus, mace, and lotus. 85. First I shall describe the three belonging to Vasudeva. In the rear left hand know the discus to be placed, and in the rear right the lordly conch. 86. In the principal right hand is the lotus and in the other the Kaumodaki mace. Thus the Lord Keshava bears lotus and the other emblems. 87. The Lord named Narayana bears in the principal right and left hands the mace and lotus respectively, and in the two rear hands, beginning from the left, the conch and discus. 88.
+</details>
+
+<details><summary>मूलम्</summary>
+
+नारद ! सम्प्रवक्ष्यामि शुद्धसृष्टिमतः परम् । येन व्यूहस्य सामर्थ्यं तारतम्यमवेक्ष्यसि ॥२४॥ व्यूहस्य स्थानमाख्यास्ये वर्णनामादिकं मुने! | देव्यो लोका दशाश्चैवमुपास्यत्वञ्च नारद! ॥२५ ॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+Now the form named Madhava is described: in the principal right and left hands the Lord bears the conch and mace, 89. while in the rear hands are lotus and discus.
+</details>
+
+<details><summary>मूलम्</summary>
+
+आसीदिदं जगत् सर्वं तमसा वेष्टितं पुरा । नाम-रूपादि-रहितम् अव्यक्तम् अतिगह्वरम् ॥२६॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+These three divine forms shine like jasmine, moonlight, and crystal. 90. Together with the Lord Vasudeva they constitute a fourfold manifestation. Know that this triad bestows liberation and also the enjoyments of embodied existence. 91.
+</details>
+
+<details><summary>मूलम्</summary>
+
 नष्टार्कचन्द्रकिरणं ब्रह्माण्डान्तः स्थितं तदा । 
 देवदैत्यादिसम्भेदं 
-नासीज्जीवेश्वरादिकम् ॥२७॥ 
+नासीज्जीवेश्वरादिकम् ॥२७॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+Hear the marks of the three forms belonging to Sankarshana. Govinda, O twice-born one, has the lotus in the principal left hand and the mace in the principal right, 92. while discus and conch are in the rear hands.
+</details>
+
+<details><summary>मूलम्</summary>
+
 नित्योदितं तदा ब्रह्म तत्त्वातीतं निरञ्जनम् । 
-वासुदेवाह्वयं दिव्यं सर्वतन्त्रं स्वतः स्थितम् ॥२८ ॥ 
+वासुदेवाह्वयं दिव्यं सर्वतन्त्रं स्वतः स्थितम् ॥२८ ॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+Now the arrangement of the weapons of Vishnu is described: 93. in the principal right and left hands are conch and lotus, while in the rear right and left hands are the discus and the Kaumodaki mace.
+</details>
+
+<details><summary>मूलम्</summary>
+
 लक्ष्यभूतं यद् 
 आसृष्टेर्हृदिस्थमतिगह्वरम् । 
 सिद्धिमोक्षप्रदं 
 शुद्धं 
-सरहस्यमसंकुलम् ॥ २९ ॥ 
+सरहस्यमसंकुलम् ॥ २९ ॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+94. Hear the arrangement of the form called Madhusudana: the lotus is in the principal left hand and the lordly conch in the principal right; 95. the mace is in the rear right and the discus in the other rear hand. Thus this triad of gods, embodiments of knowledge, is to be understood. 96. This is the second fourfold manifestation, radiant like the padmaraga gem. Now the sequence of the three forms associated principally with Pradyumna is stated.
+</details>
+
+<details><summary>मूलम्</summary>
+
 १. 
 सङ्कर्षण- प्रद्युम्न-अनिरुद्धादिषु इत्यर्थः । 
 ज्ञानरात्रे तृतीयोऽध्यायः 
@@ -1349,37 +2629,132 @@ J
 एकवक्त्रं चतुर्हस्तं स्वात्मनि 
 शङ्खचक्रगदापद्मधारकं 
 महः । 
-गुणसंयुतम् ॥ ३० ॥ 
-॥३०॥ 
+गुणसंयुतम् ॥ ३० ॥
+</details>
+
+</details>
+
+॥३०॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+97. In the first of these forms the discus is in the front left hand and the mace in the other front hand;
+</details>
+
+<details><summary>मूलम्</summary>
+
 स्फटिकप्रभम् । 
-उपासकानुग्रहार्थं चातुरात्म्यस्य कारणम् ॥३१॥ 
-नास्ति भेदस्तयोर्धीमन् प्रपन्नानां हितावहम् । नित्यमेवास्ति सर्वत्र वासुदेवबलादिके ॥३२॥ परानुवृत्तितो ब्रह्मन् उद्युक्तं तत् तपोनिधे ! चातुरात्म्यं ततो जातं व्यूहाख्यमभयप्रदम् ॥३३॥ 
+उपासकानुग्रहार्थं चातुरात्म्यस्य कारणम् ॥३१॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+in the rear right is the lotus and in the remaining rear hand the conch. 98. For the Lord named Trivikrama, and then for Vamana, understand the following arrangement: Vamana has the mace in the front left hand and the discus in the principal right. 99. In his rear left is the lotus and in the other rear hand the conch. For Shridhara the mace is prescribed in the principal left hand, 100.
+</details>
+
+<details><summary>मूलम्</summary>
+
+नास्ति भेदस्तयोर्धीमन् प्रपन्नानां हितावहम् । नित्यमेवास्ति सर्वत्र वासुदेवबलादिके ॥३२॥ परानुवृत्तितो ब्रह्मन् उद्युक्तं तत् तपोनिधे ! चातुरात्म्यं ततो जातं व्यूहाख्यमभयप्रदम् ॥३३॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+the discus in the front right, the conch in the rear left, and in the other rear hand the lotus, while the discus itself is radiant like ten million suns. [The transcript in this weapon sequence is textually irregular; the translation follows its transmitted order.] 101.
+</details>
+
+<details><summary>मूलम्</summary>
+
 तत्राद्यं भगवद्रूपं 
 हिमकुन्देन्दुकान्तिमत् । 
 चतुर्भुजं 
 सौम्यवक्त्रं 
-पुण्डरीकनिभेक्षणम् ॥३४॥ 
+पुण्डरीकनिभेक्षणम् ॥३४॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+These three forms, together with Pradyumna, are to be known, O twice-born one, as a fourfold manifestation shining like gold. 102. Next determine the triad of Aniruddha's forms.
+</details>
+
+<details><summary>मूलम्</summary>
+
 पीताम्बरधरं ब्रह्मन् ! 
 ! 
 सुपर्णध्वजसंयुतम् । 
 । 
 मुख्यदक्षिणहस्तेन 
-भक्तानामभयप्रदम् ॥३५॥ 
+भक्तानामभयप्रदम् ॥३५॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+In the first, the lotus is in the front left hand and the king of weapons, the discus, in the right. 103. In the two rear hands, right and left respectively, are the conch and the terrible mace. This arrangement is stated for Padmanabha. 104. In the next arrangement, the discus is in front, the lotus in the other principal hand, the mace in the rear left, and the moon-bright lordly conch in the other rear hand. 105. Damodara bears the auspicious mace in the front right hand and the conch in the front left; in the rear left is the discus, 106.
+</details>
+
+<details><summary>मूलम्</summary>
+
 शङ्खराट् । 
 वामेन संगृहीतश्च 
 संगृहीतश्च तथाविधेन 
 अपरेण दधानञ्च दक्षिणेन तु 
 वामेन च गदां गुर्वीं निषण्णां 
-हेतिराट् ॥३६ ॥ 
+हेतिराट् ॥३६ ॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+and in the rear right the lotus, radiant like the sun. This group of forms is remembered as having the color of the flax flower.
+</details>
+
+<details><summary>मूलम्</summary>
+
 वसुधातले । 
-यत्र ज्ञानबलादीनां षण्णां साम्यं महामुने ! ॥ ३७ ॥ 
-महिषी तस्य लक्ष्मीश्च जाता मोक्षप्रदायिनी । सर्वावस्थागता देवी स्वात्मभूतानपायिनी ॥ ३८ ॥ 
-प्रभेव दिवसेशस्य ज्योत्स्नेव हिमदीधितेः । शक्तिर्नारायणी दिव्या भिन्नाऽप्यभिन्नेव लक्ष्यते ॥ ३९ ॥ 
+यत्र ज्ञानबलादीनां षण्णां साम्यं महामुने ! ॥ ३७ ॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+107. Together with the god Aniruddha it constitutes a fourfold manifestation. Shri, Vagishvari, Kanti, Kriya, Shakti, and Vibhuti, 108. Iccha, Priti, Rati, Maya, Dhi, and Mahima are traditionally known as the queens of these twelve forms.
+</details>
+
+<details><summary>मूलम्</summary>
+
+महिषी तस्य लक्ष्मीश्च जाता मोक्षप्रदायिनी । सर्वावस्थागता देवी स्वात्मभूतानपायिनी ॥ ३८ ॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+109. When they are worshiped together with Keshava and the others, the corresponding fruit is obtained. Thus, Narada, the auspicious expansion of the Vyuhas has been described."
+</details>
+
+<details><summary>मूलम्</summary>
+
+प्रभेव दिवसेशस्य ज्योत्स्नेव हिमदीधितेः । शक्तिर्नारायणी दिव्या भिन्नाऽप्यभिन्नेव लक्ष्यते ॥ ३९ ॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+Thus ends Chapter Three, entitled "Description of the Expansion of the Vyuhas," in the Jnanaratra of the Sankarshana Samhita of the Shri Narada Pancharatra.
+</details>
+
+<details><summary>मूलम्</summary>
+
 तप्तकाञ्चनवर्णाभा 
 की 
 प्रवालसदृशाम्बरा । 
 पद्मगर्भोपमाकारा 
-पाशाङ्कुशकरद्वयी ॥ ४० ॥ 
+पाशाङ्कुशकरद्वयी ॥ ४० ॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+CHAPTER FOUR Description of the Vibhavas Narada said: 1. "O bearer of the plough, through the division into the Supreme and the Vyuhas, and through their external and internal aspects, I have now properly understood the form of the Supreme Brahman. 2. Now I wish to hear the full expansion of the Vibhavas: their marks, their essential forms, and their diversity, O greatly wise one, 3.
+</details>
+
+<details><summary>मूलम्</summary>
+
 १. 
 बलपदेन सङ्कर्षणो ग्राह्यः । 
 २. 
@@ -1391,12 +2766,39 @@ J
 सङ्कर्षणसंहिता 
 पद्महस्ता सौम्यनेत्रा द्विभुजा चारुकुण्डला । 
 सर्वावयवसम्पन्ना 
-दिव्यरत्नविभूषिता ॥४१॥ 
+दिव्यरत्नविभूषिता ॥४१॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+as well as their roles in creation and maintenance, their goddesses, and what is beneficial for those engaged in action."
+</details>
+
+<details><summary>मूलम्</summary>
+
 श्वेतमाल्याम्बरधरा 
 सर्वलक्षणसम्पन्ना 
 हारकेयूरभूषिता । 
-पीनोन्नतपयोधरा ॥४२ ॥ 
-परे पदे ॥ ४३ ॥ 
+पीनोन्नतपयोधरा ॥४२ ॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+Sankarshana said: 3.
+</details>
+
+<details><summary>मूलम्</summary>
+
+परे पदे ॥ ४३ ॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+"The Supreme is to be understood in two ways: as peacefully manifest and as eternally manifest. 4. For the purpose of explaining the Vibhavas, the Vyuha is to be understood as fourfold, corresponding, Narada, to the states of turiya, deep sleep, dream, and waking. 5. The turiya is the Supreme, in which Sankarshana and the others are merged. In the state called deep sleep, O twice- born one, the Supreme is the Vyuha-self characterized by the divine qualities. 6. For the destruction of becoming in embodied beings, a form of that state is conventionally represented. It is to be known by marks upon the two auspicious palms. 7. There is a clear line-formed conch and a distinctly drawn great plough; the third is marked by a charming sugarcane-bow, and the fourth, O sage, by a sword. 8. In the state called dream are to be known these twelve forms that were previously described to you in detail in the Sattvata teaching, O Brahman. 9. In the state called waking stands this sacrificial post with spreading branches, excluding the fourfold branch of forms beginning with Vasudeva. 10.
+</details>
+
+<details><summary>मूलम्</summary>
+
 लक्ष्मीनारायणाख्येन प्रथितं युगलं त्विदम् । 
 राजते शाश्वतं द्वन्द्वं वैकुण्ठाख्ये 
 वासुदेवात् ततो व्यूहाज्जनिं लेभे 
@@ -1404,82 +2806,339 @@ J
 सिन्दूरशिखराकार 
 अतसीपुष्पसङ्काशवसनो 
 तपोनिधे ! | 
-वसुधातले ॥ ४४ ॥ 
+वसुधातले ॥ ४४ ॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+It stands as the lord of the sacrificial post of the Vibhavas, to give fruits to those
+</details>
+
+<details><summary>मूलम्</summary>
+
 एकवक्त्रश्चतुर्भुजः । 
-ताललाञ्छितः ॥४५ ॥ 
+ताललाञ्छितः ॥४५ ॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+who act and to bring an end to becoming for embodied beings. 11. The God whose body is the six divine qualities assumes forms upon earth.
+</details>
+
+<details><summary>मूलम्</summary>
+
 मुख्येन पाणियुग्मेन तुल्यमाद्यस्य वै 
 विभोः । 
-गदाकरे ॥ ४६ ॥ 
-॥ 
+गदाकरे ॥ ४६ ॥
+</details>
+
+</details>
+
+॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+As the sun by its own light fills the sphere it reaches, 12. so wherever the receptacle is purer, He shines there more fully; elsewhere His lordly power is concealed and He appears as a smaller flame. 13.
+</details>
+
+<details><summary>मूलम्</summary>
+
 सीरं तच्चक्रहस्तेऽस्य मुसलं तु 
 बलसंवलितं ज्ञानं मयि सम्यक् प्रकाशते । 
-मार्गमे ( मै ?) कान्तिकं लोके स्थापयामि च नारद! ॥ ४७ ॥ 
+मार्गमे ( मै ?) कान्तिकं लोके स्थापयामि च नारद! ॥ ४७ ॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+There are thirty-nine principal forms beginning with Padmanabha. Hear from Me, Narada, their forms and their consorts. 14. They are Padmanabha, Dhruva, Ananta, Shaktyatman, Madhusudana, the Lord of Knowledge, Kapila, Vishvarupa, and Vihangama; 15.
+</details>
+
+<details><summary>मूलम्</summary>
+
 ततः प्रकटिता देवी कीर्तिः कीर्तिप्रदा भुवि । 
 पद्मगर्भनिभा कान्ता 
 । 
-मेखलादाममण्डिता ॥ ४८ ॥ 
+मेखलादाममण्डिता ॥ ४८ ॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+Krodhatman, Vadavavaktra, Dharma, Vagishvara, the Lord reclining within the single cosmic ocean, and Lord Kamatha; 16. Varaha, Narasimha, the Retriever of Nectar, Shripati, Divyadeha, Kantatman, and the Bearer of Nectar; 17.
+</details>
+
+<details><summary>मूलम्</summary>
+
 एकवक्त्रा द्विनेत्रा च द्विभुजा चारुकुण्डला । 
 प्रबुद्धोत्पलविस्तीर्णलोचना 
-हारभूषिता ॥ ४९ ॥ 
+हारभूषिता ॥ ४९ ॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+the Conqueror of Rahu, the Slayer of Kalanemi, the Bringer of the Parijata, the auspicious Lokanatha, Shantatman, and the great Lord Dattatreya; 18.
+</details>
+
+<details><summary>मूलम्</summary>
+
 सागरे ऊर्मयो यद्वद् रश्मयश्च यथा रवेः । 
-तथा व्यूहेन सम्बद्धा नित्यं सामर्थ्यदायिनी ॥ ५० ॥ 
+तथा व्यूहेन सम्बद्धा नित्यं सामर्थ्यदायिनी ॥ ५० ॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+the Lord reclining beneath the banyan tree, the One-horned form, the God in dwarf form, and the all-pervading Trivikrama; 19. Nara, Narayana, Hari, Krishna, Rama bearing the blazing axe, and the other Rama bearing the bow; 20. the Lord who knows the Vedas, Kalki, and the Lord reclining in Patala. These are the principal Vibhavas described; learn the remainder from the Tantras. 21. For the welfare and protection of the world, for the sake of devotees who perform prescribed acts, and to bewilder the asuras, He takes birth upon the earth. 22.
+</details>
+
+<details><summary>मूलम्</summary>
+
 उपासकानां भक्तानां मल्लोके स्थापयाम्यहम् । प्रादुर्बभूव प्रद्युम्नस्ततो मत्तश्च नारद ! ॥५१॥ज्ञानरात्रे तृतीयोऽध्यायः 
 प्रावृनिशा - समुदित - खद्योत - निचयप्रभः । रक्तकौशेयवसनो 
-मकरध्वजलाञ्छितः ॥५२॥ 
+मकरध्वजलाञ्छितः ॥५२॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+O Brahman, manifestations of the Supreme Self arise in three ways: direct manifestations, secondary manifestations, and forms that are portions or partial manifestations. 23. Hear, Narada, their abodes, their goddesses, and their forms.
+</details>
+
+<details><summary>मूलम्</summary>
+
 । 
-एकवक्त्रश्चतुर्बाहुः व्यूहाख्ये तृतीयः प्रभुः । मुख्यहस्तद्वयं चास्य प्राग्वद् ज्ञेयं महामते ! ॥ ५३ ॥ 
+एकवक्त्रश्चतुर्बाहुः व्यूहाख्ये तृतीयः प्रभुः । मुख्यहस्तद्वयं चास्य प्राग्वद् ज्ञेयं महामते ! ॥ ५३ ॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+As Padmanabha, Janardana abides supported by His Power. 24. He is in a lotus whose root, stalk, and petals are constituted of earth, water, fire, and air - a four-principled lotus within the cosmic ocean of space. 25. Within it, upon an inner bed of mind, the Lord whose body is divine consciousness reclines playfully on His back, shining like a thousand times a thousand suns. 26.
+</details>
+
+<details><summary>मूलम्</summary>
+
 । 
-वामेऽपरस्मिन् शार्ङ्गं च दक्षिणे बाणपञ्चकम् । दधानः सुभ्रुवः शान्तो भीतानामभयप्रदः ॥ ५४ ॥ ऐश्वर्येण च वीर्येण शोभितः परमेश्वरः । स्थितः शास्त्रार्थभावेन भगवत्प्राप्तिहेतुना ॥५५ ॥ 
-तस्माज्जाता ततो देवी जयाख्या विजयप्रदा । जयेश्वरस्य देवस्य व्याप्तिभावेन संस्थिता ॥५६ ॥ 
+वामेऽपरस्मिन् शार्ङ्गं च दक्षिणे बाणपञ्चकम् । दधानः सुभ्रुवः शान्तो भीतानामभयप्रदः ॥ ५४ ॥ ऐश्वर्येण च वीर्येण शोभितः परमेश्वरः । स्थितः शास्त्रार्थभावेन भगवत्प्राप्तिहेतुना ॥५५ ॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+By His own power He bears Vidya, the embodiment of capacity, and His own intelligence as His queen; thus He remains, O Narada. 27. Hari, giver of enjoyment and liberation, reclines upon Shesha in the Ocean of Milk.
+</details>
+
+<details><summary>मूलम्</summary>
+
+तस्माज्जाता ततो देवी जयाख्या विजयप्रदा । जयेश्वरस्य देवस्य व्याप्तिभावेन संस्थिता ॥५६ ॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+O twice-born one, this Vibhava is called Padmanabha. 28. As Dhruva, the lotus-eyed Lord supports the wheel of the luminaries in heaven and illumines all directions.
+</details>
+
+<details><summary>मूलम्</summary>
+
 पद्मगर्भनिभा कान्ता 
 आरक्ताधररक्ता च 
-हारकेयूरभूषिता । पीनोन्नतपयोधरा ॥५७॥ 
+हारकेयूरभूषिता । पीनोन्नतपयोधरा ॥५७॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+29. He eternally bears the Power called Adhara together with the stars. O Brahman, Dhruva stands as the central pillar of all the heavenly lights. 30.
+</details>
+
+<details><summary>मूलम्</summary>
+
 नीलनीरजवर्णा च 
 प्रसन्नवदनेक्षणा । 
 । 
 निरीक्षमाणा वदनं प्रद्युम्नस्य च 
-नारद ! ॥ ५८ ॥ 
+नारद ! ॥ ५८ ॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+He is situated in the north, bringing stability, O best of sages. The Lord called Ananta has a face like the full moon. 31. White like a snowy mountain and adorned with a multitude of serpent hoods, He holds a plough made splendid by the radiance of His own jewels. 32.
+</details>
+
+<details><summary>मूलम्</summary>
+
 ददात्युपासकेभ्यः स प्रद्युम्नः शाश्वतं पदम् । 
 प्रद्युम्नादनिरुद्धश्च 
 अञ्जनाद्रिप्रतीकाशः 
 संबभूव 
-तपोनिधे ! ॥५९ ॥ 
+तपोनिधे ! ॥५९ ॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+In another hand He bears the discus, and in His two left hands the conch and pestle, O sage. He is the protecting Lord accompanied by Varuni.
+</details>
+
+<details><summary>मूलम्</summary>
+
 पीतकौशेयधारकः । 
-विशालाक्षश्चतुर्बाहु-र्मृगलाञ्छन - शोभित: ॥ ६०॥ 
-आदिवत् पाणियुगलम् आद्यमस्य विभूषितम् । दक्षिणादिक्रमेणाऽथ द्वाभ्यां वै खड्गखेटकौ ॥ ६१ ॥ 
-दधानश्च फलं दाता शास्त्रार्थस्य महामते ! । भगवत्प्राप्तिरूपं स तेजः शक्त्यात्मना स्थितः ॥६२॥ 
+विशालाक्षश्चतुर्बाहु-र्मृगलाञ्छन - शोभित: ॥ ६०॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+33. That Goddess is eternally present with Him in His abode in Patala. There He remains, worshiped by the immortals, fulfilling the desires of those who act. 34. Shaktyatman should next be contemplated, lotus-eyed.
+</details>
+
+<details><summary>मूलम्</summary>
+
+आदिवत् पाणियुगलम् आद्यमस्य विभूषितम् । दक्षिणादिक्रमेणाऽथ द्वाभ्यां वै खड्गखेटकौ ॥ ६१ ॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+He manifests to bestow upon devotees the fruits they desire. 35. Gentle and assuming the form of Will, with eyes like blossoming lotuses, His radiance changes in accordance with the age;
+</details>
+
+<details><summary>मूलम्</summary>
+
+दधानश्च फलं दाता शास्त्रार्थस्य महामते ! । भगवत्प्राप्तिरूपं स तेजः शक्त्यात्मना स्थितः ॥६२॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+He is four-faced and four-armed. 36. In manifest form He bears discus and mace, while line-marks of conch and lotus appear upon Him. For pure- hearted beings He reveals Vidya consisting of many mantras.
+</details>
+
+<details><summary>मूलम्</summary>
+
 २१ 
 २२ 
 ततो माया समुद्भूता देवी ह्याश्चर्यकारिणी । 
 सङ्कर्षणसंहिता 
-या काचिद् दृश्यते माया जगत्यस्मिन् सुरादिषु ॥ ६३ ॥ 
+या काचिद् दृश्यते माया जगत्यस्मिन् सुरादिषु ॥ ६३ ॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+37. Through His Power the Lord grants power here to one who desires a particular fruit. He appears at the junction of ages and removes the suffering of those transitions. 38.
+</details>
+
+<details><summary>मूलम्</summary>
+
 मानुषेषु च मुग्धेषु कार्यमस्याः 
 सुखप्रदा । 
 भक्तानां सुखदा माया संसारिणां 
-जनिप्रदा ॥ ६४ ॥ 
+जनिप्रदा ॥ ६४ ॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+With the Lord of Speech, with the conch-necked attendant, and with the pair of mace and discus standing ready for His command, 39. He quickly destroys those who cause suffering to the virtuous.
+</details>
+
+<details><summary>मूलम्</summary>
+
 केयूराभरणोपेता 
 पीतवसनशोभिता । 
-चतुर्भुजा सौम्यवक्त्रा महाकाया स्मितानना ॥ ६५ ॥ 
+चतुर्भुजा सौम्यवक्त्रा महाकाया स्मितानना ॥ ६५ ॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+For those devoted to faith and devotion, Narada, He responds even when merely remembered. 40. This Shaktisha is an incarnation of Narayana upon earth. Now I shall describe the manifestation in the form Madhusudana. 41.
+</details>
+
+<details><summary>मूलम्</summary>
+
 तुषार धूलिधवला 
 प्रबुद्धोत्पलविस्तीर्णलोचना 
 खड्गपाशसमुद्यता । 
-शुभविग्रहा ॥६६॥ 
+शुभविग्रहा ॥६६॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+He shines like the sun and the fire of dissolution, bears marks associated with the Agnishtoma sacrifice, and holds conch and discus together with arrows, bow, and other weapons.
+</details>
+
+<details><summary>मूलम्</summary>
+
 अनिरुद्धस्य मायैषा मायी चासौ महेश्वरः । 
 जगत्सृष्टावादिभूतं युगलं वै 
-प्रकीर्तितम् ॥६७ ॥ 
-एतावता लक्षणेन व्यक्तीभावं गता इमे । व्यूहस्था वासुदेवाद्या स्वरूपाः परमात्मनः ॥६८॥ 
+प्रकीर्तितम् ॥६७ ॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+42. Eight-armed and large-eyed, He abides upon earth in the sacred region by the Ocean of Milk, together with Padma, O Narada. 43.
+</details>
+
+<details><summary>मूलम्</summary>
+
+एतावता लक्षणेन व्यक्तीभावं गता इमे । व्यूहस्था वासुदेवाद्या स्वरूपाः परमात्मनः ॥६८॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+The Lord presiding over knowledge is four-faced, with four mouths, a long beard, matted hair, staff, water-pot, and sacred thread across His chest. 44.
+</details>
+
+<details><summary>मूलम्</summary>
+
 परात्परस्वरूपं यद् नित्योदितं यदुच्यते । 
 तस्यानुवृत्तिलेशेन' 
-सर्वेषामेकरूपता ॥६९ ॥ 
-सादृश्यं षड्गुणत्वञ्च समत्वञ्च विशेषतः । शान्तत्वं निष्कलत्वञ्च न भेदो तेषु विद्यते ॥ ७० ॥ 
+सर्वेषामेकरूपता ॥६९ ॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+He shines like a fully opened red lotus, bears a white lotus, and from His mouths sends forth the Shrutis beginning with the Rig Veda. 45. Seated together with Vidya, He eternally abides in Varanasi, granting happiness to students and destroying ignorance, O sage.
+</details>
+
+<details><summary>मूलम्</summary>
+
+सादृश्यं षड्गुणत्वञ्च समत्वञ्च विशेषतः । शान्तत्वं निष्कलत्वञ्च न भेदो तेषु विद्यते ॥ ७० ॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+46. Kapila, knower of the principles, has eyes like blossoming lotuses. In youthful form and associated with Sankhya, He supports the earth in Patala. 47. In the auspicious region formerly left exposed by the retreat of the eastern ocean, He abides as a partial incarnation, knower of reality and revealer of the Veda. 48. Vishveshvara as Vishvarupa stands as the witness, the Lord within devotees, causing them to attain the true state. 49.
+</details>
+
+<details><summary>मूलम्</summary>
+
 गुणद्वयद्वयेनैव भेद उक्तो 
 मयाऽनघ ! | 
 हस्तायुधक्रमेणाऽथ भेदो यः कथितो 
 एकैकं भगवद्रूपं मुख्यवृत्त्याऽत्र 
 चतुष्कमवशिष्टं यद् गुणानां समवस्थितम् । तद् भजेतानुवृत्तिं च नन्वेकैकस्य 
-तत्रापि समता काचित् तदिदमुच्यते मुने ! ॥ ७३ ॥ 
-तिष्ठति ॥ ७१ ॥ 
-सर्वदा ॥ ७२ ॥ 
+तत्रापि समता काचित् तदिदमुच्यते मुने ! ॥ ७३ ॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+He stands between heaven
+</details>
+
+<details><summary>मूलम्</summary>
+
+तिष्ठति ॥ ७१ ॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+and earth, furnished with many faces and with forty-four vast divine arms.
+</details>
+
+<details><summary>मूलम्</summary>
+
+सर्वदा ॥ ७२ ॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+50. In those arms are the great set of ten weapons beginning with the lotus and belonging to the fourfold manifestation, together with four elevated golden and other emblems. 51. He also bears the eight bodies of scripture, a book, rosary, ladle, water-pot, golden vessel, the gesture of fearlessness, and the gesture of boon-giving. 52. He holds darbha grass and antelope skin, a parasol, a white chowrie, the sacrificial ladles sruk and sruva, jars, the Vedas, and fire. 53. There are also the full discs of moon and sun, the king of serpents, a jeweled mirror, a flower garland, a fan, and an auspicious universal leaf-creeper, O twice-born one. 54. These stand in His arms, while the universe itself shines beautifully upon His lap.
+</details>
+
+<details><summary>मूलम्</summary>
+
 मया । 
 १. 
 तस्यैवान्तः प्रवेशेन इति ख । 
@@ -1491,33 +3150,123 @@ J
 ललाटतिलकैश्चित्रैः 
 स्रग्वरैर्विविधैर्माल्यैः 
 श्रीवत्सकृतलक्षणाः । 
-रत्नराजेन वक्षसि ॥ ७४ ॥ 
+रत्नराजेन वक्षसि ॥ ७४ ॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+Lord Vishvarupa abides in Shvetadvipa, in Kurukshetra, and upon the Himalayan mountain, 55.
+</details>
+
+<details><summary>मूलम्</summary>
+
 रम्यैर्हारकेयूरनूपुरैः । 
-स्फुरन्मकरकुण्डलैः ॥७५॥ 
+स्फुरन्मकरकुण्डलैः ॥७५॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+and also by the edge of the sacrificial altar. He also descends in the form of the Hamsa, sustaining the lordship of the sacrifice of knowledge.
+</details>
+
+<details><summary>मूलम्</summary>
+
 कर्पूराद्यैर्विलेपनैः। 
-रम्यैरलङ्कृताः सर्वे भावनीया विशेषतः ॥ ७६ ॥ 
+रम्यैरलङ्कृताः सर्वे भावनीया विशेषतः ॥ ७६ ॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+56. White as jasmine and moonlight, with a golden beak and a vast body, He is beyond rajas and tamas; His body is sattva, and He is the Great Lord. 57.
+</details>
+
+<details><summary>मूलम्</summary>
+
 वासुदेवः सव्यूहस्य आद्यः पुरुष उच्यते । 
-प्रद्युम्नोऽनिरुद्धस्तु तस्य वै ॥७७॥ 
+प्रद्युम्नोऽनिरुद्धस्तु तस्य वै ॥७७॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+His queen is named Khaga. The Lord resides in Shvetadvipa and became manifest in Hamsa form for the purpose of the sacrifice called Knowledge. 58. As the Boar, the Sacrificial Person, He bears the body called Varaha.
+</details>
+
+<details><summary>मूलम्</summary>
+
 २३ 
 सङ्कर्षणश्च 
 तत्तत्कार्यकरत्वेन तत्तन्नाम्ना 
 प्रकीर्त्यते । 
 जीवाभिमानरूपोऽहम् अहङ्कारश्च 
-संस्मृतः ॥७८॥ 
+संस्मृतः ॥७८॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+Bhuh, Bhuvah, and Svah are His body, and His mind is absorbed solely in the Word-Brahman. 59. The Vedas are at His feet, sacrifices are in His tusks, the altar is His mouth, the eater of oblations is His tongue, and darbha grass forms the hair of that Brahman.
+</details>
+
+<details><summary>मूलम्</summary>
+
 प्रलयकार्यकर्तास्मि रुद्राख्येन च 
 वर्त्मना । 
-मनोभूतः स्थितो देवः प्रद्युम्नः स्थितिकारकः ॥ ७९ ॥ 
-बुद्ध्यभिमानिरूपेण स्रष्टाऽनिरुद्ध उच्यते । नैवेते प्राकृता देवाः किन्तु शुद्धचिदात्मकाः ॥ ८० ॥ 
+मनोभूतः स्थितो देवः प्रद्युम्नः स्थितिकारकः ॥ ७९ ॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+60. He is the Lord of Earth, whose form is meditation born from austerity and yoga. The God abides at Kokamukha and grants final liberation to sacrificers.
+</details>
+
+<details><summary>मूलम्</summary>
+
+बुद्ध्यभिमानिरूपेण स्रष्टाऽनिरुद्ध उच्यते । नैवेते प्राकृता देवाः किन्तु शुद्धचिदात्मकाः ॥ ८० ॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+61. He destroys with ease the ignorance-mud of beings sunk in dreamlike delusion and brings peace from becoming to souls saturated with latent impressions. 62.
+</details>
+
+<details><summary>मूलम्</summary>
+
 अनुवृत्त्या परस्यात्र सर्वे परस्वरूपिणः । 
 सृष्ट्यादिकार्यकर्तृत्वात् कथ्यन्ते सगुणाः 
-क्वचित् ॥ ८१ ॥ 
+क्वचित् ॥ ८१ ॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+The Vibhava called Vadavavaktra is the full embodiment of the six divine qualities. Through connection with the Supreme Reality, He readily assumes lordly power.
+</details>
+
+<details><summary>मूलम्</summary>
+
 निर्गुणो वासुदेवश्च साक्षी ( क्षि ? ) रूपस्तु 
 केवलः । 
-कथञ्चन ॥८२ ॥ 
+कथञ्चन ॥८२ ॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+63. He dries up and destroys the faults and karmic consequences of worldly becoming, drawing with the tip of His snout the waters that serve as fuel throughout the three worlds. 64. His eyes shine like gold; He is like a mountain of smokeless fire, blazing and terrible.
+</details>
+
+<details><summary>मूलम्</summary>
+
 क्रमात् । 
 परन्तु परदृष्ट्या तु नास्ति भेदः 
 अथ प्रत्येकतेजोंशादुद्भूतं भावयेत् 
-केशवाद्यं त्र्यं चान्यद् द्वादशं जायते मुने ! ॥ ८३ ॥ 
+केशवाद्यं त्र्यं चान्यद् द्वादशं जायते मुने ! ॥ ८३ ॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+O good sage, He is established in the submarine-fire region. 65. As Dharma, the Lord Vishnu is pure like a Himalayan peak, gentle-faced and four-armed, setting in motion the path of the righteous. 66. The wise father of Nara and the others bears lotuses and is accompanied by His embodied consort.
+</details>
+
+<details><summary>मूलम्</summary>
+
 नामानि द्वादशानां तु लाञ्छनं मे निबोधत । 
 7 
 शङ्खचक्रगदाकञ्जलाञ्छनानां 
@@ -1527,7 +3276,16 @@ J
 ३. 
 परदृष्ट्यात्र इति ख । 
 स्थितिं 
-शृणु ॥ ८४ ॥ 
+शृणु ॥ ८४ ॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+He protects those who follow dharmas such as japa. 67. He holds a white rosary and extends a boon-giving hand. The righteous God is eternally present in Dharmaranya in the Himalaya. 68. Vagishvara is Hayagriva, resembling the fire of a sun-stone.
+</details>
+
+<details><summary>मूलम्</summary>
+
 २४ 
 वासुदेवाद्यदेवानां 
 त्रयाणां 
@@ -1535,22 +3293,67 @@ J
 दक्षिणे मुख्यहस्तेऽब्जं कौमोदकी' 
 सङ्कर्षणसंहिता 
 तावदुच्यते । 
-तु शङ्खराट् ॥८५ ॥ 
+तु शङ्खराट् ॥८५ ॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+He bears a lotus, rosary, and a sacrificial altar adorned with the three sacred fires. 69.
+</details>
+
+<details><summary>मूलम्</summary>
+
 तथाऽपरे । 
-एवं हि केशवो धत्ते भगवान् कमलादिकम् ॥ ८६ ॥ 
+एवं हि केशवो धत्ते भगवान् कमलादिकम् ॥ ८६ ॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+He carries the sruk and sruva dripping with ghee, a ritual seat with Soma, darbha grass, antelope skin, and girdle in His right hands. 70.
+</details>
+
+<details><summary>मूलम्</summary>
+
 दक्षिणवामहस्ताभ्यां मुख्याभ्यां तु गदाम्बुजे । 
 वामादौ शङ्खचक्रौ तु स धत्ते 
-पश्चिमद्वये ॥८७॥ 
+पश्चिमद्वये ॥८७॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+In the fifth hand is a vessel filled with cultivated and wild oblation-grains, roots, tubers, fruits, leaves, and sacrificial materials. 71. Another hand contains the implements of all the stages of life.
+</details>
+
+<details><summary>मूलम्</summary>
+
 नारायणाख्यो भगवान् माधवाख्यं 
 तु 
 कथ्यते । 
 मुख्ये सव्यापसव्ये तु शङ्खं धत्ते 
-प्रभुर्गदाम् ॥८८ ॥ 
+प्रभुर्गदाम् ॥८८ ॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+He is the husband of Vagishvari and abides in the sacred region called Krishna. 72. At the occasional dissolution the Lord reclines in the single cosmic ocean.
+</details>
+
+<details><summary>मूलम्</summary>
+
 पश्चिमे कञ्जचक्रे तु सर्वपूर्वे 
 भुजद्वये । 
 । 
 मूर्तित्रयमिदं दिव्यं 
-कुन्देन्दुस्फटिकप्रभम् ॥ ८९ ॥ 
+कुन्देन्दुस्फटिकप्रभम् ॥ ८९ ॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+When differentiated existence has dissolved, the earth-support is gone and only the mass of qualities remains, 73. He lies upon the serpent couch, overcome by sleep, fanned by Priti and praised in song by Vidya. 74. Lakshmi massages His body, and the personified discus and other weapons surround Him. As the Lord called Kurma He descends into the world and supports Mount Mandara.
+</details>
+
+<details><summary>मूलम्</summary>
+
 सव्यापसव्यहस्ताभ्यां मुख्यतः 
 भगवद्वासुदेवेन सहास्य चतुरात्मता । 
 त्रितयं तद्धि विज्ञेयं मोक्षदं 
@@ -1558,14 +3361,50 @@ J
 कञ्जं ६ मुख्यकरे वामे गदान्यस्मिन् तु 
 गोविन्दस्य प्रभोर्विप्र ! चक्रशङ्खौ तु विन्यासमायुधानां तु विष्णोरथ च 
 एवं पश्चिमहस्ताभ्यां चक्रं कौमोदकी 
-भवभोगदम् ॥९० ॥ 
+भवभोगदम् ॥९० ॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+75. His color is like molten gold;
+</details>
+
+<details><summary>मूलम्</summary>
+
 शृणु । 
-दक्षिणे ॥ ९१ ॥ 
+दक्षिणे ॥ ९१ ॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+by His own power He takes the waters as His support.
+</details>
+
+<details><summary>मूलम्</summary>
+
 पश्चिमे । 
-कथ्यते ॥ ९२ ॥ 
+कथ्यते ॥ ९२ ॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+He protects and sustains the earth and bears the energies beginning with Shakti.
+</details>
+
+<details><summary>मूलम्</summary>
+
 शङ्खपङ्कजे । 
 । 
-गदा ॥ ९३ ॥ 
+गदा ॥ ९३ ॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+76. In the region of the salt ocean, frequented by siddhas and gandharvas, the eternal Narayana abides bearing conch, discus, and the other emblems. 77. Nri-Varaha is the embodiment of compassion, bearing conch, discus, and mace; His color resembles the flax flower, and He is able to raise up what has sunk. 78.
+</details>
+
+<details><summary>मूलम्</summary>
+
 १. 
 कौमोदिकी इति क। 
 २. 
@@ -1583,30 +3422,120 @@ J
 सन्निवेशं 
 २५ 
 निबोधतु । 
-शङ्खराट् ॥९४ ॥ 
+शङ्खराट् ॥९४ ॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+Supported by the manifestations of His own Power and endowed with will, knowledge, and action, He stands in the Boar's sacred region, roaring with an indescribable sound. 79. His queen is named Chhaya, and He grants fearlessness to those who surrender.
+</details>
+
+<details><summary>मूलम्</summary>
+
 पद्मं मुख्यकरे वामे दक्षिणे चैव 
-गदा पश्चिमतः सव्ये चक्रं दक्षिणतः परे । त्रयमेवं हि देवानां बोध्यते ज्ञानरूपिणाम् ॥९५ ॥ 
-चातुरात्म्यं द्वितीयं तु पद्मरागोज्ज्वलद्युति' । अथ प्रद्युम्नमुख्यानां त्रयाणामुच्यते क्रमः ॥ ९६ ॥ 
+गदा पश्चिमतः सव्ये चक्रं दक्षिणतः परे । त्रयमेवं हि देवानां बोध्यते ज्ञानरूपिणाम् ॥९५ ॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+Nrihari, the Man-Lion, is a form of Brahman bearing discus and lotus. 80. He shines like heated gold and is marked by claws of pure sattva. Sparks of blazing fire arising from His body illumine Him.
+</details>
+
+<details><summary>मूलम्</summary>
+
+चातुरात्म्यं द्वितीयं तु पद्मरागोज्ज्वलद्युति' । अथ प्रद्युम्नमुख्यानां त्रयाणामुच्यते क्रमः ॥ ९६ ॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+81. The Narasimhi Power supports the earth; the Man-Lion holds her upon His lap. He rightly protects devotees, terrible in appearance yet the Lord who destroys their fear. 82. Hari who retrieved the nectar is dark like a rain-cloud churned over the nectar.
+</details>
+
+<details><summary>मूलम्</summary>
+
 अग्रतो वामपाणौ च चक्रमन्यत्र वै 
 सव्ये तु पश्चिमे पद्मं शङ्खं तदपरे 
 विभोस्त्रिविक्रमाख्यस्य वामनस्य गदाऽग्रवामहस्ते तु चक्रं मुख्ये तु 
 गदा । 
-स्मृतम् ॥९७॥ 
+स्मृतम् ॥९७॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+He wears yellow garments, O Brahman, and is one-faced and four-armed. 83. One hand rests upon His hip and He is adorned with conch and discus. Penetrated by pure knowledge,
+</details>
+
+<details><summary>मूलम्</summary>
+
 निबोधत । 
 वामे तु पश्चिमे कञ्जं ध्वनिस्तदपरे 
 श्रीधरस्य गदा वामे मुख्यहस्ते 
-दक्षिणे ॥ ९८ ॥ 
+दक्षिणे ॥ ९८ ॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+He destroys fear arising from karma.
+</details>
+
+<details><summary>मूलम्</summary>
+
 करे । 
-निरूपिता ॥ ९९ ॥ 
+निरूपिता ॥ ९९ ॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+84. Free from disease, He destroys hunger, thirst, and similar afflictions of devotees and lights the nectar of the Self for those sunk in the ocean of samsara.
+</details>
+
+<details><summary>मूलम्</summary>
+
 चक्र मग्रेऽपसव्याख्ये शङ्ख वामे तु पश्चिमे । 
-तदन्यस्मिन् परे पद्म' चक्रं कोटिरविप्रभम् ॥१०० ॥ 
+तदन्यस्मिन् परे पद्म' चक्रं कोटिरविप्रभम् ॥१०० ॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+85. That God, O Narada, bears the jar of nectar and has human form. He has the color of a lotus-heart, is the Self of the gods, and is the Lord of Shri. 86.
+</details>
+
+<details><summary>मूलम्</summary>
+
 मूर्तित्रितयमेते वै प्रद्युम्नेन समं 
 द्विज ! | 
-हेमधामप्रभं विद्धि चातुरात्म्यतया स्थितम् ॥१०१ ॥ 
+हेमधामप्रभं विद्धि चातुरात्म्यतया स्थितम् ॥१०१ ॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+Together with Shri He manifests the beginninglessness of His own nature. The Lakshmi Tantra teaches that the Goddess is the Lord's own inseparable power. 87.
+</details>
+
+<details><summary>मूलम्</summary>
+
 अतोऽनिरुद्धमूर्तीनां 
 त्रितयमवधारय । 
-कञ्जमग्रकरे वामे दक्षिणे चैव हेतिराट् ॥ १०२ ॥ 
-सव्यापसव्यहस्ताभ्यां पश्चिमाभ्यां क्रमेण तु । शब्दकोशं गदां भीमां पद्मनाभे निबोधतु ॥ १०३ ॥ 
+कञ्जमग्रकरे वामे दक्षिणे चैव हेतिराट् ॥ १०२ ॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+Known as Lakshmi-Narayana, this divine pair is to be meditated upon and grants boons. He bears lotus and conch in two hands, while His other two hands rest upon or extend toward Padma.
+</details>
+
+<details><summary>मूलम्</summary>
+
+सव्यापसव्यहस्ताभ्यां पश्चिमाभ्यां क्रमेण तु । शब्दकोशं गदां भीमां पद्मनाभे निबोधतु ॥ १०३ ॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+88. Kantatman assumes the form of Mohini, the God appearing in the freshness of full youth, with eyes unsteady from intoxicating beauty, capable of enchanting even the gods. 89.
+</details>
+
+<details><summary>मूलम्</summary>
+
 रक्तम् इत्यर्थः । 
 शङ्खं पद्ममिति इति ख । शङ्ख इति ख । 
 २. 
@@ -1619,19 +3548,73 @@ J
 ६. 
 पीतम् इत्यर्थः । 
 पद्मम् इति ख । 
-॥ 
+॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+The form shines like a blossoming red lotus and fills the three worlds with wonder. The God assumes both male and female aspects, glorious and free from egoity. 90. His face is adorned with beauty full of the nectar of bliss. With arrow-like playful glances He agitates the sons of Diti. 91. The Lord appears as Rahujit, with Sudarshana placed in His hand, dark like a blue lotus and with eyes like lotus petals. 92.
+</details>
+
+<details><summary>मूलम्</summary>
+
 २६ 
 सङ्कर्षणसंहिता 
-अग्रगे चक्रराड् वामे पद्मं मुख्यकरे परे । वामे गदां पश्चिमेऽन्यस्मिन् शङ्खराट् तु विधूज्वलः ॥ १०४॥ धत्ते दामोदरः सव्ये गदां चाग्रे स्थितां शुभाम् । अपसव्येऽग्रगे शब्दं वामे चक्रं तु पश्चिमे ॥ १०५ ॥ 
+अग्रगे चक्रराड् वामे पद्मं मुख्यकरे परे । वामे गदां पश्चिमेऽन्यस्मिन् शङ्खराट् तु विधूज्वलः ॥ १०४॥ धत्ते दामोदरः सव्ये गदां चाग्रे स्थितां शुभाम् । अपसव्येऽग्रगे शब्दं वामे चक्रं तु पश्चिमे ॥ १०५ ॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+He blazes like the midday sun, terrifying and a source of fear to daityas, while His left hand rests playfully upon His hip. 93. He holds a heavy mace standing upon the earth. The God, Lord of all desires of the universe, remains worshiped by the worlds.
+</details>
+
+<details><summary>मूलम्</summary>
+
 पश्चिमे दक्षिणे ज्ञेयं कमलं 
 'अतसीपुष्पसङ्काशमिदं मूर्तिगणं 
 सहानिरुद्धदेवेन ज्ञेयाऽस्य 
 सूर्यवर्चसम्। 
-स्मृतम् ॥१०६ ॥ 
+स्मृतम् ॥१०६ ॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+94. The form of Kanta also bears the jar of nectar; Rahujit likewise abides there for the benefit of the worlds. 95.
+</details>
+
+<details><summary>मूलम्</summary>
+
 चातुरात्मता । 
-श्रीश्च वागीश्वरी कान्तिः क्रिया शक्तिर्विभूतयः ॥ १०७॥ 
-इच्छा प्रीतिः रतिश्चैव माया धीर्महिमेति च । द्वादशानां च मूर्तीनां महीष्य इति संश्रुताः २ ॥ १०८ ॥ 
-केशवादिभिः सार्धं पूज्यते (न्ते ? ) प्राप्यते फलम् । नारद! व्यूहविस्तारस्तदित्थं वर्ण्यते शुभः ॥१०९॥ 
+श्रीश्च वागीश्वरी कान्तिः क्रिया शक्तिर्विभूतयः ॥ १०७॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+In the form called Kalanemighna He shakes apart hostile embodiments, blazing with rays of discriminative knowledge and shining like a royal sapphire. 96.
+</details>
+
+<details><summary>मूलम्</summary>
+
+इच्छा प्रीतिः रतिश्चैव माया धीर्महिमेति च । द्वादशानां च मूर्तीनां महीष्य इति संश्रुताः २ ॥ १०८ ॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+His own being takes the form of many weapons, and He is adorned with twelve arms: discus, lotus, mace, arrow, goad, and spear 97. in six right hands; in the left hands are a shakti-spear, noose, bow, pestle, terrible hammer, and shield.
+</details>
+
+<details><summary>मूलम्</summary>
+
+केशवादिभिः सार्धं पूज्यते (न्ते ? ) प्राप्यते फलम् । नारद! व्यूहविस्तारस्तदित्थं वर्ण्यते शुभः ॥१०९॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+98. Bearing these, united with the Goddess, and mounted upon Garuda formed of pure sattva, the God who brings the Parijata performs many wondrous heroic deeds. 99. In embodied devotees who have entered the ordered path, there grows upon the ground of cognition a bond characterized by ignorance, 100. like a spreading banyan tree - the vast tree of karma, pleasing only for a time and covered with the fruits of delusion and Maya. 101. To uproot it successfully, O sage, the grace-bestowing Lord appears with twelve arms, bearing sword, discus, and other weapons. 102. Embraced by the Goddess called Satya, the God rides Garuda and abides in the Boar's sacred region, worshiped by the hosts of gods."
+</details>
+
+<details><summary>मूलम्</summary>
+
 इति श्रीनारदपञ्चरात्रे सङ्कर्षणसंहितायां ज्ञानरात्रे व्यूहविस्तारवर्णननामा 
 तृतीयोऽध्यायः । 
 १. 
@@ -1643,14 +3626,41 @@ J
 परव्यूहविभागेन 
 बाह्यमाभ्यन्तरं 
 तथा । 
-परस्य ब्रह्मणो ज्ञातं रूपं सम्यङ्मया हलिन् ! ॥ १ ॥ 
+परस्य ब्रह्मणो ज्ञातं रूपं सम्यङ्मया हलिन् ! ॥ १ ॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+Thus ends Chapter Four, entitled "Description of the Vibhavas," in the Jnanaratra of the Sankarshana Samhita of the Shri Narada Pancharatra. CHAPTER FIVE Further Description of the Vibhavas 1. "Narada, no one reaches the end of the manifestations called Vibhavas.
+</details>
+
+<details><summary>मूलम्</summary>
+
 इदानीं श्रोतुमिच्छामि विस्तारो विभवस्य वै । 
 लक्षणं तत्स्वरूपञ्च वैविध्यञ्च 
-महामते ! ॥ २ ॥ 
+महामते ! ॥ २ ॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+By the compassion of Vasudeva I shall continue to describe them to you, O self-controlled one. 2. Lokanatha, whose nature is peace, sits in lotus posture with eyes closed in meditation, shining like the interior of a lotus. 3. His lotus-eyes are filled with compassion; His hands bear conch and lotus. He points out the three excellent paths of knowledge, dispassion, and true dharma. 4. Endowed with beauty, He teaches heterodox doctrines among the asuras for their bewilderment. O twice-born one, He abides in the region of Magadha beneath the great Bodhi banyan. 5. The Lord Dattatreya is the embodiment of knowledge and a great sage.
+</details>
+
+<details><summary>मूलम्</summary>
+
 सृष्टिं स्थितिञ्च देव्यादि कर्मिणामुपकारकम् । 
 सङ्घर्षणः 
 । 
-परंतु द्विविधं ज्ञातं शान्तोदितं सदोदितम् ॥ 3 ॥ चातुर्विध्यं व्यूहे ज्ञेयं वैभवाख्यानहेतवे । तुर्यसुषुप्त्यवस्थाख्यं स्वप्नं जाग्रच्च नारद! ॥ ४ ॥ तुर्यं ज्ञेयं परं तत्र `लीनं सङ्कर्षणादिकम् । सुषुप्त्याख्ये परे विप्र ! व्यूहात्मा गुणलक्षणः४॥ ५ ॥ भविनां भवनाशाय रूपमस्योपचर्यते लाञ्छनेन स विज्ञेयः शुभे पाणितले द्वये ॥ ६ ॥ स्फुटो रेखामयो शङ्खः सुव्यक्तञ्च हलं महत् । रम्येषुणा तृतीयस्तु तुर्योऽसिलाञ्छनो मुने ! ॥ ७ ॥ 
+परंतु द्विविधं ज्ञातं शान्तोदितं सदोदितम् ॥ 3 ॥ चातुर्विध्यं व्यूहे ज्ञेयं वैभवाख्यानहेतवे । तुर्यसुषुप्त्यवस्थाख्यं स्वप्नं जाग्रच्च नारद! ॥ ४ ॥ तुर्यं ज्ञेयं परं तत्र `लीनं सङ्कर्षणादिकम् । सुषुप्त्याख्ये परे विप्र ! व्यूहात्मा गुणलक्षणः४॥ ५ ॥ भविनां भवनाशाय रूपमस्योपचर्यते लाञ्छनेन स विज्ञेयः शुभे पाणितले द्वये ॥ ६ ॥ स्फुटो रेखामयो शङ्खः सुव्यक्तञ्च हलं महत् । रम्येषुणा तृतीयस्तु तुर्योऽसिलाञ्छनो मुने ! ॥ ७ ॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+For human beings, sages, and gods who follow the path of Brahman, 6. and for those whose understandings have become confused, He shows the fearless road. He protects the Shrutis and the mental and ordained modes of right conduct. 7. Dark like a mountain in the rainy season yet blazing like fire in splendor, He is two-armed, receptive to virtue, and bears staff, darbha grass, and rosary. 8. Accompanied by the Lotus Goddess, He abides in the sacred place called Vastrapatha. The God who reclines beneath the banyan manifests at the dissolution called Prakritic. 9. He descends to bewilder ritualists and brahmacharins who cling to outward action, while by the brilliance of His teeth He tears apart the darkness of ignorance and false knowledge. 10. Reclining on His back, He has two arms and the form of an infant. Taking shelter at the root of a banyan tree, He is worshiped by the gods at Prayaga. 11. There the Lord remains in a state of peaceful sleep. As the Fish-form His body is enclosed in scales and made splendid by a single horn. 12. At the end of a kalpa He moves through the waters, drawing the vast earth in the form of a boat that shelters the hosts of progenitors. 13. The God, whose eyes do not close, is seated in lotus posture; O Brahman, the fish-faced Lord abides at the mountain where the boat is bound. 14.
+</details>
+
+<details><summary>मूलम्</summary>
+
 १. रेखाङ्कितभाग: ख-मातृकायामेव प्राप्यते । 
 २. 
 ३. 
@@ -1665,24 +3675,105 @@ J
 ४. 
 स्वप्नाख्ये च विज्ञेया मूर्तयो द्वादशा अमी । 
 सङ्कर्षणसंहिता 
-यच्च' प्राक् कथिता ब्रह्मन् ! सात्वते' विस्तरेण तत् ॥ ८ ॥ विशाखयूप एवैष जाग्रदाख्ये पदे स्थितः । विहाय वासुदेवाद्यं मूर्तिशाखाचतुष्टयम्॥ ९॥ 
-वैभवीयस्य यूपस्य पतित्वेनावतिष्ठते । कर्मिणां फलदानाय भविनां भवशान्तये ॥ १० ॥ 
+यच्च' प्राक् कथिता ब्रह्मन् ! सात्वते' विस्तरेण तत् ॥ ८ ॥ विशाखयूप एवैष जाग्रदाख्ये पदे स्थितः । विहाय वासुदेवाद्यं मूर्तिशाखाचतुष्टयम्॥ ९॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+Vamana, a manifestation through divine entry, is adorned with matted hair and bark garments. In His left hand is a parasol, and in the other the Vaishnava staff.
+</details>
+
+<details><summary>मूलम्</summary>
+
+वैभवीयस्य यूपस्य पतित्वेनावतिष्ठते । कर्मिणां फलदानाय भविनां भवशान्तये ॥ १० ॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+15. Short-limbed and dark, the Lord has eyes shaped like lotus petals. He shines like ten thousand suns and is endowed with excellent qualities beginning with tranquility.
+</details>
+
+<details><summary>मूलम्</summary>
+
 षाड्गुण्यविग्रहो देवो भवति भुवि रूपधृक् । यथार्क: स्वप्रकाशेनापूरयति 
-स्वगोचरम् ॥११॥ 
+स्वगोचरम् ॥११॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+16. Assuming the peaceful form of a celibate dwarf, without desire and with senses subdued, He dwells in the interior of the Himalayan range. 17.
+</details>
+
+<details><summary>मूलम्</summary>
+
 • यत्र पात्रस्य नैर्मल्यं तत्राधिकः 
 प्रकाशते । 
 क्वचिद् विलीय वैश्वर्यं दीपरूपेण 
-दृश्यते ॥ १२ ॥ 
-पद्मनाभादयस्तत्र त्रिंशच्च नव चैव हि । तेषां रूपं महिषीं च नारद! त्वं निबोध मे ॥ १३ ॥ 
-पद्मनाभो ध्रुवोऽनन्तः शक्त्यात्मा मधुसूदनः । विद्याधिदेवः कपिलो विश्वरूपो विहङ्गमः ॥ १४ ॥ 
-क्रोडात्मा वडवावक्त्रो धर्मो वागीश्वरस्तथा । एकार्णवान्त:शायी च भगवान् कमठेश्वरः ॥ १५ ॥ 
+दृश्यते ॥ १२ ॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+In the mind-delighting place called Kandamala He abides at the site of Vamana. Trivikrama, worshiped by the people, stands having strode across the worlds. 18.
+</details>
+
+<details><summary>मूलम्</summary>
+
+पद्मनाभादयस्तत्र त्रिंशच्च नव चैव हि । तेषां रूपं महिषीं च नारद! त्वं निबोध मे ॥ १३ ॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+The delight-giving Ganga arose from the worship of His foot. O twice-born one, He fills the three worlds, is ever worthy of worship, and shines with a greenish-golden radiance.
+</details>
+
+<details><summary>मूलम्</summary>
+
+पद्मनाभो ध्रुवोऽनन्तः शक्त्यात्मा मधुसूदनः । विद्याधिदेवः कपिलो विश्वरूपो विहङ्गमः ॥ १४ ॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+19. He is adorned with a multitude of arms bearing many gestures and weapons. With one leg extended into the sky He stands, causing wonder among the gods.
+</details>
+
+<details><summary>मूलम्</summary>
+
+क्रोडात्मा वडवावक्त्रो धर्मो वागीश्वरस्तथा । एकार्णवान्त:शायी च भगवान् कमठेश्वरः ॥ १५ ॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+20. In ten right hands are sword, discus, mace, staff, arrow, goad, hammer, spear, axe, and a mountain-like weapon. 21.
+</details>
+
+<details><summary>मूलम्</summary>
+
 वाराहो नरसिंहश्च 
 श्रीपतिर्दिव्यदेहोऽथ 
 पीयूषाहरणस्तथा । 
-कान्तात्माऽमृतधारकः ॥ १६ ॥ 
+कान्तात्माऽमृतधारकः ॥ १६ ॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+In the left hands are conch, javelin, Sharnga bow, noose, trident, a great tree, thunderbolt, knife, plough, and mighty pestle. 22. Ten other hands are furnished with sacred gestures.
+</details>
+
+<details><summary>मूलम्</summary>
+
 राहुजित् कालनेमिघ्नः पारिजातहरः शुभः । 
 । 
-लोकनाथस्तु शान्तात्मा दत्तात्रेयो महाप्रभुः ॥ १७ ॥ 
+लोकनाथस्तु शान्तात्मा दत्तात्रेयो महाप्रभुः ॥ १७ ॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+The God gives fear and wonder to the wicked, while His heroic stride delights the hearts of the faithful. 23. In the central region of the Ganga, in Kurukshetra, and upon reaching the bank of the Yamuna, O Narada, He abides as another manifestation. 24. That form is called Trivikrama, the embodiment of the beauty of the three worlds. The Lord called Nara demonstrates the sacrifice of japa. 25. His body has the hue of coral, O wise one; His eyes are half closed. His true awareness is turned inward, and His mind is fixed solely on the Word-Brahman.
+</details>
+
+<details><summary>मूलम्</summary>
+
 याश्च इति ख । 
 सात्वतसंहितायाम् अष्टमे परिच्छेदे । 
 ताः इति ख । 
@@ -1691,87 +3782,357 @@ J
 ज्ञानरात्रे चतुर्थोऽध्यायः 
 न्यग्रोधशायी 
 भगवान् एकशृङ्गतनुस्तथा । 
-देवो वामनदेहस्तु सर्वव्यापी त्रिविक्रमः ॥ १८ ॥ 
-नरो नारायणश्चैव हरिः कृष्णस्तथैव च। ज्वलत्परशुधृग् रामो रामश्चान्यो धनुर्धरः ॥ १९ ॥ 
-वेदविद् भगवान् कल्की पातालशयनः प्रभुः । विभवा वर्णिता मुख्याः शेषं तन्त्राद्विजानीहि ( नातु ? ) ॥२०॥ जगद्धिताय रक्षायै भक्तानां कर्मचारिणाम् । असुराणां विमोहाय लेभे जनिं महीतले ॥ २१ ॥ साक्षात् 'प्रादुर्भवश्चैवं प्रादुर्भावान्तरास्तथा । अंशभूतास्तथा ब्रह्मन् ! जायन्ते परमात्मनः ॥२२॥ 
-तेषां स्थानानि देव्यश्च स्वरूपं शृणु नारद ! । पद्मनाभात्मना शक्तिमवलम्ब्याऽऽस्ते जनार्दनः ॥२३॥ 
+देवो वामनदेहस्तु सर्वव्यापी त्रिविक्रमः ॥ १८ ॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+26. He is beautified by a crystal rosary held in His hand, while with His left hand He counts the repeated cycles upon its beads. 27.
+</details>
+
+<details><summary>मूलम्</summary>
+
+नरो नारायणश्चैव हरिः कृष्णस्तथैव च। ज्वलत्परशुधृग् रामो रामश्चान्यो धनुर्धरः ॥ १९ ॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+Matted-haired, worshiped by gods and asuras, He performs japa and is honored by the world. Together with the manifestation called Nara, He grants the path to liberation. 28. He abides in beautiful regions, especially in the Badari forest. Now Narayana the God should be known as white like the kumuda flower. 29. Peaceful, with hands joined in the Brahma-anjali, His mind offered into the lotus of the heart, He joins His own self to the imperishable Supreme State. 30. The Goddess Narayani is eternally present with that Lord. Hari should next be known: golden in radiance and devoted to sacred action. 31. Holding darbha and a ritual seat in His hand, intent on study of scripture, united with love for Hari, He grants the desired fruit. 32. His mind is absorbed in Gandhari [as transmitted], and He is praised by desireless people. Krishna is dark like the blue lotus, with arms raised and matted hair. 33. Standing upon one foot, He continually performs austerity, living on air, devoted to severe observances and difficult vows. 34. Wearing black-antelope skin as an upper garment, the four Brahma-minded ascetics wear ochre garments continually and are dear to the righteous.
+</details>
+
+<details><summary>मूलम्</summary>
+
+वेदविद् भगवान् कल्की पातालशयनः प्रभुः । विभवा वर्णिता मुख्याः शेषं तन्त्राद्विजानीहि ( नातु ? ) ॥२०॥ जगद्धिताय रक्षायै भक्तानां कर्मचारिणाम् । असुराणां विमोहाय लेभे जनिं महीतले ॥ २१ ॥ साक्षात् 'प्रादुर्भवश्चैवं प्रादुर्भावान्तरास्तथा । अंशभूतास्तथा ब्रह्मन् ! जायन्ते परमात्मनः ॥२२॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+35. They abide at Badarikashrama, on Mount Govardhana, at Shalagrama in the place of the cows, and at Pindaraka, O sage. 36. Rama bearing the axe is wrapped in a black-antelope skin.
+</details>
+
+<details><summary>मूलम्</summary>
+
+तेषां स्थानानि देव्यश्च स्वरूपं शृणु नारद ! । पद्मनाभात्मना शक्तिमवलम्ब्याऽऽस्ते जनार्दनः ॥२३॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+The Supreme Lord is two-armed and shines like the rising sun. 37. With the excellent axe called the Power of Non-attachment He cuts down the deeply rooted trees of karma belonging to those bound by action.
+</details>
+
+<details><summary>मूलम्</summary>
+
 पृथिव्यबनलानिल-मूल-नाल - दलात्मके । 
 २९ 
 चतुस्तत्त्वमये 
 कञ्जे 
-गगनैकार्णवोदरे ॥ २४ ॥ 
+गगनैकार्णवोदरे ॥ २४ ॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+38. Pervading the heart of Kashyapi, He abides on the mountain called Mahendra. Next is Rama, son of Dasharatha, dear to Vaidehi and to His people.
+</details>
+
+<details><summary>मूलम्</summary>
+
 मानसेऽनन्तशयने 
 दिव्यबोधतनुः 
 प्रभुः । 
 सहस्रांशुसहस्राभ उत्तानस्थो 
-हि लीलया ॥ २५ ॥ 
+हि लीलया ॥ २५ ॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+39. He is the destroyer of the ten-headed Ravana, dark like a rain-cloud heavy with water, red-lotus-eyed, and marked by bow and arrows in His hands.
+</details>
+
+<details><summary>मूलम्</summary>
+
 १. 
 प्रोद्वहंस्तु स्ववीर्येण विद्यां सामर्थ्यविग्रहाम् । 
-धियं स्वां महिषीञ्चैव धृत्वा स्थितश्च नारद ! ॥ २६ ॥ 
-भोगमोक्षप्रदो देवः शेषाहिशयनो हरिः । क्षीरोदधौ स्थितो विप्र ! पद्मनाभाख्यवैभवः ॥ २७ ॥ 
-ध्रुवाख्यो धारयिताऽसौ ज्योतिश्चक्रस्य वै दिवि । द्योतयन्तो दिशाः सर्वा राजीवदललोचनः ॥२८ ॥ 
+धियं स्वां महिषीञ्चैव धृत्वा स्थितश्च नारद ! ॥ २६ ॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+40. He abides on the mountain Chitrakuta as destroyer of rakshasas, in the land of Ayodhya, and also within the minds of yogins. 41.
+</details>
+
+<details><summary>मूलम्</summary>
+
+भोगमोक्षप्रदो देवः शेषाहिशयनो हरिः । क्षीरोदधौ स्थितो विप्र ! पद्मनाभाख्यवैभवः ॥ २७ ॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+The Knower of the Veda gives joy to the learned and has the radiance of the flax blossom. He divides and arranges the Vedas and shastras, teaching them according to the needs of the age.
+</details>
+
+<details><summary>मूलम्</summary>
+
+ध्रुवाख्यो धारयिताऽसौ ज्योतिश्चक्रस्य वै दिवि । द्योतयन्तो दिशाः सर्वा राजीवदललोचनः ॥२८ ॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+42. Supreme Speech is situated in the navel-wheel and unfolds in three stages beginning with Pashyanti, rising successively through the places associated with cognition, breath, and the heart. 43. He who differentiated that Speech is the Lord of Vidya and the giver of every aim.
+</details>
+
+<details><summary>मूलम्</summary>
+
 प्रादुर्भवत्यत्र इति ख । 
 ३० 
 सङ्कर्षणसंहिता 
 शक्तिमाधारसञ्ज्ञाञ्च ताराञ्चोद्वहति 
 सदा । 
-स्तम्भभूतस्तु स ब्रह्मन् ! सर्वेषां ज्योतिषां ध्रुवः ॥ २९ ॥ 
-याम्योत्तरे स्थितः स्थैर्यमावहन् मुनिसत्तम ! | अनन्ताख्यश्च भगवान् पूर्णचन्द्रसमाननः ॥ ३० ॥ 
+स्तम्भभूतस्तु स ब्रह्मन् ! सर्वेषां ज्योतिषां ध्रुवः ॥ २९ ॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+In His left hand He bears a book containing the meanings of all scriptures, 44. and with His right He indicates the meaning of scripture by the gesture of knowledge.
+</details>
+
+<details><summary>मूलम्</summary>
+
+याम्योत्तरे स्थितः स्थैर्यमावहन् मुनिसत्तम ! | अनन्ताख्यश्च भगवान् पूर्णचन्द्रसमाननः ॥ ३० ॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+Honored by great sages, He abides in the Badari forest. 45. Kalki is Time for the asuras and protector of the righteous. A white turban adorns His forehead, and His matted hair is not very long. 46. He shines like molten gold and resembles sun and fire. His hands are busied with arrows and bow,
+</details>
+
+<details><summary>मूलम्</summary>
+
 तुहिनाचलसङ्काशो युक्तः फणागणेन स्वमणिव्यञ्जितेनैव प्रोद्वहन्तं हलं 
 चक्रं द्वितीयहस्ते वै शङ्खं च मुसलं वामहस्तद्वये धर्ता वारुण्या रक्षकः 
 सः । 
-तथा ॥३१ ॥ 
+तथा ॥३१ ॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+and He bears sword, spear, and axe.
+</details>
+
+<details><summary>मूलम्</summary>
+
 मुने! | 
-पतिः ॥ ३२ ॥ 
+पतिः ॥ ३२ ॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+47. Mounting the horse that symbolizes the mind, and taking up the good and bad qualities of the self, He swiftly uproots what has arisen through hundreds of previous births: 48.
+</details>
+
+<details><summary>मूलम्</summary>
+
 नित्यसन्निहिता देवी तस्य पातालस्थानके । 
-स्थितोऽयं कर्मिणां वाञ्छां पूरयन् अमरार्चितः ॥ ३३ ॥ 
+स्थितोऽयं कर्मिणां वाञ्छां पूरयन् अमरार्चितः ॥ ३३ ॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+the net of latent impressions directed toward sense objects, in order to produce pure knowledge. Dark-hued, mounted on a horse, He grants boons to Padmini, O Narada. 49. Having reached the Vipasha River, He abides there with disciplined mind.
+</details>
+
+<details><summary>मूलम्</summary>
+
 शक्त्यात्माऽप्यथ सञ्चिन्त्यः पुण्डरीकनिभेक्षणः । 
 प्रादुर्भवति भक्तानां 
-वाञ्छितार्थफलप्रदः ॥३४ ॥ 
+वाञ्छितार्थफलप्रदः ॥३४ ॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+The God reclining in Patala rests upon and contains all principles. 50. Infinite and consisting of all powers, yet beyond all material senses, He should be understood as the support of the worlds, situated beneath them.
+</details>
+
+<details><summary>मूलम्</summary>
+
 इच्छारूपधरः सौम्यः प्रफुल्लाम्बुजलोचनः । 
 । 
 युगानुसारिकान्तिश्च 
-चतुर्वक्त्रश्चतुर्भुजः ॥ ३५ ॥ 
+चतुर्वक्त्रश्चतुर्भुजः ॥ ३५ ॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+51. Reclining upon Ananta and radiant like the fire at the end of a kalpa, He is protected by the personified multitude of weapons beginning with the discus. 52. Lakshmi stands near the region of His feet, contemplating the Lord; Nidra is situated near His head, and Tushti stands at His side. 53. O Brahman, I have described these auspicious Vibhavas in brief.
+</details>
+
+<details><summary>मूलम्</summary>
+
 नानामन्त्रमयीं विद्यां 
 मूर्तचक्रगदाहस्तो रेखायां शङ्खपद्मधृक्। 
 शक्त्या ईशो ददात्यत्र शक्तिं फलाभिलाषवे। 
-जायते युगसन्धौ स सन्धिदुःखं व्यदारयन् ॥३७॥ 
-व्यञ्जयत्यमलात्मनाम् ॥३६॥ 
+जायते युगसन्धौ स सन्धिदुःखं व्यदारयन् ॥३७॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+Not even four-faced Brahma himself can reach their limit.
+</details>
+
+<details><summary>मूलम्</summary>
+
+व्यञ्जयत्यमलात्मनाम् ॥३६॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+54. Nor can the thousand-faced One; what then can mortals do? The Supreme Brahman descends here in human form by a portion, by a kala, by the indwelling of a quality, 55. or in fullness.
+</details>
+
+<details><summary>मूलम्</summary>
+
 सम्यग् वाक्पतिना चैव 
 कम्बुग्रीवेण हेतिना । 
 आज्ञाप्रतीक्षकेनै (णै ?) वं 
-गदाचक्रद्वयेन च ॥ ३८ ॥ 
+गदाचक्रद्वयेन च ॥ ३८ ॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+I have now explained the pure creation, from the Supreme Form down through the Vibhavas. 56. Who in this world could adequately describe the true nature of the Supreme Form? Now hear, as I speak, of His majesty in relation to the form of impure or material creation." Thus ends Chapter Five, entitled "Description of the Vibhavas," in the Jnanaratra of the Sankarshana Samhita of the Shri Narada Pancharatra.
+</details>
+
+<details><summary>मूलम्</summary>
+
 प्रेरितेन हिनस्त्याशु 
 साधुसन्तापकारिणाम् । 
 भक्ति श्रद्धापराणां स स्मृतमात्रेण नारद! ॥ ३९ ॥ज्ञानरात्रे चतुर्थोऽध्यायः 
 नारायणावतारोऽसौ शक्तीशोऽयं 
 महीतले । 
-मधुसूदनरूपेण प्रादुर्भावं वदाम्यहम् ॥४० ॥ 
-प्रलयानिल- सूर्याभोऽप्यग्निष्टोम कराङ्कितः । शङ्खचक्रधरश्चैव बाणकार्मुकशस्त्रधृक् ॥४१ ॥ 
+मधुसूदनरूपेण प्रादुर्भावं वदाम्यहम् ॥४० ॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+CHAPTER SIX Description of the Creation Other Than the Pure Creation Sankarshana said: 1. "Homage to wise Vasudeva, immutable and pure, whose nature is eternally one, the cause of creation, maintenance, and dissolution.
+</details>
+
+<details><summary>मूलम्</summary>
+
+प्रलयानिल- सूर्याभोऽप्यग्निष्टोम कराङ्कितः । शङ्खचक्रधरश्चैव बाणकार्मुकशस्त्रधृक् ॥४१ ॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+2. Homage to the God who appears as Hiranyagarbha and the others, who has the form of Brahman, who is unmanifest and manifest, and who is the cause of the manifestation of both being and non-being. 3. Having bowed to Vishnu, whose forms are gross and subtle, the support of the universe, who dwells in all beings, to Shri-Purushottama Vishnu, 4.
+</details>
+
+<details><summary>मूलम्</summary>
+
 अष्टबाहुवि (वि ?) शालाक्षः संस्थितो धरणीतले । 
 विद्याधिदेव ( वो ?) भगवान् चतुर्वक्त्रश्चतुर्मुखः । 
-क्षीरोदकक्षितिक्षेत्रे पद्मया सह नारद ! ॥४२ ॥ 
+क्षीरोदकक्षितिक्षेत्रे पद्मया सह नारद ! ॥४२ ॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+I shall explain the material creation of conscious and unconscious beings, constituted of the three gunas.
+</details>
+
+<details><summary>मूलम्</summary>
+
 लम्बकूर्ची 
-जटादण्डकमण्डल्वक्षिसूत्रधृक् ॥ ४३ ॥ 
+जटादण्डकमण्डल्वक्षिसूत्रधृक् ॥ ४३ ॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+O gentle one, at the cosmic reabsorption the universe was enveloped in darkness. 5. The unmanifest Prakriti, subtle, undecaying, and threefold through the gunas, had reached equilibrium.
+</details>
+
+<details><summary>मूलम्</summary>
+
 फुल्लरक्ताम्बुजाभासः 
 श्वेतपद्मकराङ्कितः । 
-श्रुतीऋगाद्या वक्त्रेभ्यः प्रोद्गिरन् स महामनाः ॥४४॥ 
-विद्यया सार्धमासीनो वाराणस्यां स्थितः सदा । विद्यार्थिनां सुखं दाताऽविद्यानाशको मुने ! ॥ ४५ ॥ 
+श्रुतीऋगाद्या वक्त्रेभ्यः प्रोद्गिरन् स महामनाः ॥४४॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+All that exists as effect and cause, and all that consists of conscious and unconscious reality, 6. was at that time undifferentiated and unknowable, contained in the supreme womb of the universe.
+</details>
+
+<details><summary>मूलम्</summary>
+
+विद्यया सार्धमासीनो वाराणस्यां स्थितः सदा । विद्यार्थिनां सुखं दाताऽविद्यानाशको मुने ! ॥ ४५ ॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+By the will of Vasudeva, O Brahman, out of desire for the welfare of living beings, 7.
+</details>
+
+<details><summary>मूलम्</summary>
+
 कपिलस्तत्त्वसङ्ख्यात: (ता ? ) फुल्लारविन्दलोचनः । 
-पृथ्वीधारकः ॥ ४६ ॥ 
+पृथ्वीधारकः ॥ ४६ ॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+the God whose form is Aniruddha, the Purusha who is beyond Prakriti, manifested Himself as the Lord in order to create the universe, O treasure of austerity. 8. The entire universe that is to be ruled is called 'impure.' The relation between the ruler and the ruled is taught in the Tantra. 9.
+</details>
+
+<details><summary>मूलम्</summary>
+
 सङ्ख्यासमन्वितो बालः पाताले 
 प्राक्समुद्रापयाने च भूभागे 
 शुभलक्षणे । 
 स्थितः कलावतारेण तत्त्वज्ञो 
 विश्वेश्वरो विश्वरूपः साक्षिभूतो 
-वेददर्शकः ॥ ४७ ॥ 
+वेददर्शकः ॥ ४७ ॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+Unmanifest Prakriti, constituted of the three gunas, had entered a state of tranquility. Then the Lord of the universe agitated Prakriti.
+</details>
+
+<details><summary>मूलम्</summary>
+
 व्यवस्थितः । 
-योऽन्तः स्थितश्च भक्तानां सत्पदप्राप्तिहेतुकः ॥ ४८ ॥ 
+योऽन्तः स्थितश्च भक्तानां सत्पदप्राप्तिहेतुकः ॥ ४८ ॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+10. From that agitated Prakriti the three gunas became manifest: sattva, rajas, and tamas, O twice-born one, the causes respectively involved in maintenance, creation, and dissolution. 11.
+</details>
+
+<details><summary>मूलम्</summary>
+
 द्यावापृथिव्योरन्तस्थो 
 वदनैर्विविधैर्युतः । 
-चतुरभ्यधिकैर्दिव्यैश्चत्वारिंशन्महाभुजैः ॥ ४९ ॥ 
+चतुरभ्यधिकैर्दिव्यैश्चत्वारिंशन्महाभुजैः ॥ ४९ ॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+Sattva is of the nature of knowledge, clear and peace-giving, O sage. Rajas is to be known as lordly activity and sacrifice; being active, it is the cause of creation. 12. Tamas covers the principles and the moving and unmoving beings at creation, and at dissolution it causes everything to disappear. Such is the characteristic of the gunas. 13. Through these very gunas Maya brings forth the manifold universe. Having obtained the power of Purusha, the three gunas that were unmanifest 14. become manifest. There the Power is traditionally called Rama. Through the superintendence of the Lotus-born Goddess, in sattva and the other gunas successively, 15. she is called Mahavidya, Mahalakshmi, and Mahamaya. This triad of gunas is said to be the first stage in creation, O sage. 16.
+</details>
+
+<details><summary>मूलम्</summary>
+
 पद्माद्यं चातुरात्मीयास्त्राणां यद् दशकं महत् । 
-प्रोच्छ्रितं हि सुव ( प ? ) र्णाद्यं तल्लाञ्छनचतुष्टयम् ॥ ५० ॥ 
+प्रोच्छ्रितं हि सुव ( प ? ) र्णाद्यं तल्लाञ्छनचतुष्टयम् ॥ ५० ॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+Sattva is understood as twofold, through the distinction between pure and other-than-pure. In the pure creation it is pure sattva, while in the material creation it is called impure or mixed. 17. In the creation presided over by Aniruddha, constituted of Prakriti and Purusha, from the disequilibrium of the three gunas there arose Mahat, the Great Principle.
+</details>
+
+<details><summary>मूलम्</summary>
+
 प्रादुर्भावान्तरं मुने! इति ख । 
 १. 
 २. 
@@ -1782,38 +4143,128 @@ J
 लोके शास्त्राष्टकं चैव पुस्तकं चाक्षसूत्रकम् । 
 दर्वीकमण्डलुर्हैमश्चाभयं 
 हि 
-वरान्वितः ॥ ५१ ॥ 
+वरान्वितः ॥ ५१ ॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+18. Its tranquil sattva aspect is pure and clear, a station of the Supreme Self.
+</details>
+
+<details><summary>मूलम्</summary>
+
 दर्भाजिनं ततश्च्छत्रं शुक्लञ्च चामरं 
 मुने! | 
-तथा ॥ ५२ ॥ 
+तथा ॥ ५२ ॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+The three-guna Mahat is presided over by Vasudeva in His Vyuha form. 19. Mahat is threefold as sattvic, rajasic, and tamasic. It remains enveloped by the Pradhana principle as a seed is enclosed by its skin. 20. Its sattvic aspect is called buddhi, intelligence; its rajasic aspect is called prana; and the wise in scripture know its tamasic aspect as Kala, Time. 21. Buddhi itself becomes threefold according to the predominance of the gunas.
+</details>
+
+<details><summary>मूलम्</summary>
+
 सुक्स्रुवौ चाऽपि कलशौ वेदिरग्नियुता 
 चन्द्रार्कमण्डले पूर्णे सर्पराट् मणिदर्पणः । 
-पुष्पस्रुग् व्यजनं विप्र ! विश्वपत्रलताशुभा ॥ ५३ ॥ संस्थितास्तु भुजेष्वस्याङ्के विश्वाऽत्र सुशोभिता । श्वेतद्वीपे कुरुक्षेत्रे शैले हिमाचले तथा ॥५४॥ 
+पुष्पस्रुग् व्यजनं विप्र ! विश्वपत्रलताशुभा ॥ ५३ ॥ संस्थितास्तु भुजेष्वस्याङ्के विश्वाऽत्र सुशोभिता । श्वेतद्वीपे कुरुक्षेत्रे शैले हिमाचले तथा ॥५४॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+In its sattvic form arise, in truth, dharma, knowledge, dispassion, and sovereignty. 22. Their four opposites are adharma, ignorance, attachment, and lack of sovereignty.
+</details>
+
+<details><summary>मूलम्</summary>
+
 वेदिकायास्तटे चैव स्थितो विश्वरूपः प्रभुः । 
 हंसरूपावतीर्णोऽसौ 
 १ 
-ज्ञानयज्ञपतत्रधृक् ॥५५ ॥ 
+ज्ञानयज्ञपतत्रधृक् ॥५५ ॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+Pradyumna is the presiding deity of buddhi, and Jaya is remembered as its Goddess. 23. Buddhi is the cause of determination and makes objects flash forth to cognition.
+</details>
+
+<details><summary>मूलम्</summary>
+
 कुन्देन्दुकान्तिधवलः हेमतुण्डो 
 महातनुः । 
 रजस्तम: परो देवः सत्त्वदेहो 
-महेश्वरः ॥५६॥ 
+महेश्वरः ॥५६॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+Its distinct modes are doubt, error, certainty, memory, 24. and sleep. Although primarily sattvic, it is called rajasic when impelled by rajas and tamasic when impelled by tamas, 25.
+</details>
+
+<details><summary>मूलम्</summary>
+
 खगाख्या महिषी यस्य श्वेतद्वीपस्थितः प्रभुः । 
 हंसरूपेण 
 सम्भूतः 
-ज्ञानयज्ञाख्यहेतवे ॥ ५७ ॥ 
+ज्ञानयज्ञाख्यहेतवे ॥ ५७ ॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+in accordance with their predominance among gods and asuras. Prana is to be known as fivefold: prana and apana, 26. vyana, udana, and samana, considered both individually and collectively.
+</details>
+
+<details><summary>मूलम्</summary>
+
 सूकर : २ 
 यज्ञपुरुषः 
 वराहाख्यवपुर्धरः । 
 भूर्भुव: स्व: शरीर: 
-शब्दब्रह्मैकमानसः ॥ ५८ ॥ 
+शब्दब्रह्मैकमानसः ॥ ५८ ॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+The collective form is called Aniruddha, who is principal there. 27. The Goddess is renowned as Maya, as already described among the four Vyuhas. Prana, whose function is effort, 28.
+</details>
+
+<details><summary>मूलम्</summary>
+
 वेदाः पादेषु दन्तेषु यज्ञाः चितिमुखो हरिः । 
-हुतभुग्रसनो दर्भाः केशाः यस्य च ब्रह्मणः ॥ ५९ ॥ 
+हुतभुग्रसनो दर्भाः केशाः यस्य च ब्रह्मणः ॥ ५९ ॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+is commanded by the Supreme Self and, being of the form of Vishnu, abides fivefold in this body: prana in the heart, apana in the anus, vyana throughout the whole body, 29.
+</details>
+
+<details><summary>मूलम्</summary>
+
 तपोयागजपध्यानस्वरूपः 
 पृथिवीपतिः । 
-कोकामुखे स्थितो देवः याजिनामपवर्गदः ॥ ६० ॥ 
+कोकामुखे स्थितो देवः याजिनामपवर्गदः ॥ ६० ॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+udana in the region of the throat, and samana in the circle of the navel. These pranas are forms of the Power of the Supreme Self. 30. Through these the Lord named Aniruddha abides here in the work of creation.
+</details>
+
+<details><summary>मूलम्</summary>
+
 संहर्ता 
 स्वप्रपन्नानामविद्यापङ्कमञ्जसा । 
-वासनावासितानां च जीवानां भवशान्तिकृत् ॥६१ ॥ 
+वासनावासितानां च जीवानां भवशान्तिकृत् ॥६१ ॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+He is called Parameshthin, Puman, Vishva, Nivritti, and Para. 31. By these five names He is taught in the five Upanishadic forms. Vagishvari, Kriya, Kirti, Lakshmi, and Srishti are the corresponding five, 32. spotless Powers, successively in the forms of Goddesses. Thus the rajasic Mahat is described in revelation through prana and its forms. 33.
+</details>
+
+<details><summary>मूलम्</summary>
+
 १. 
 कुन्देन्दुस्निग्धकान्तिश्च इति ख । 
 २. 
@@ -1822,68 +4273,248 @@ J
 वडवावक्त्राख्यविभवः 
 परतत्त्वान्वयेनैषः 
 पूर्णषाड्गुण्यविग्रहः । 
-आदायैश्वर्यमञ्जसा ॥ ६२ ॥ 
+आदायैश्वर्यमञ्जसा ॥ ६२ ॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+The tamasic Mahat is called Time, and the Lord assumes manifold forms as Time. Time creates beings; Time withdraws creatures. 34. Time remains awake in all; Time is truly difficult to overcome. Time apportions all human goals, higher and lower.
+</details>
+
+<details><summary>मूलम्</summary>
+
 करोति सेचनं दोषदग्धानां भवकर्मिणाम् । 
 ३३ 
 १. 
 घोणाग्रेणाऽऽहरन्तञ्च 
 कनकोज्ज्वलचक्षुष्को 
-त्रैलोक्यस्थजलेन्धनम् ॥६३॥ 
+त्रैलोक्यस्थजलेन्धनम् ॥६३॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+35. Past, present, and future all proceed from Time. This Time is divided from the smallest atomic instant up to a parardha. 36.
+</details>
+
+<details><summary>मूलम्</summary>
+
 निर्धूमानलपर्वतः 
-उज्ज्वलो गोयुतो साधो ! स्थितोऽयं वडवामुखे ॥ ६४ ॥ 
+उज्ज्वलो गोयुतो साधो ! स्थितोऽयं वडवामुखे ॥ ६४ ॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+The motions and revolutions of planets, lunar mansions, and zodiacal signs are forms of Time. Endless Time proceeds in many divisions. 37. Time is presided over by Sankarshana and accompanied by the Power Kirti.
+</details>
+
+<details><summary>मूलम्</summary>
+
 धर्मात्मा भगवान् विष्णुर्हिमशैलाभनिर्मलः । 
 सौम्यवक्त्रश्चतुर्बाहुः 
-साधुमार्गप्रवर्तकः ॥ ६५ ॥ 
+साधुमार्गप्रवर्तकः ॥ ६५ ॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+Its divisions include the two ayanas, seasons, months, fortnights, and lunar days, 38. the savanas, watches, muhurtas, nadis, kalas, and vinadis.
+</details>
+
+<details><summary>मूलम्</summary>
+
 नरादीनां पिता धीमान् 
 अम्बुजकञ्जधारकः । 
 मूर्तिपत्नीयुतः पाति 
 सिताक्षमालहस्तोऽसौ 
-जपादिधर्मसंयुतान् ॥६६॥ 
+जपादिधर्मसंयुतान् ॥६६॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+These are reckoned as its grosser measures. 39. Its subtle forms begin with the atom of time.
+</details>
+
+<details><summary>मूलम्</summary>
+
 वरपाणिश्चनीतिमान् । 
 नित्यं सन्निहितो देवः 
-धर्मारण्ये हिमाचले ॥६७॥ 
+धर्मारण्ये हिमाचले ॥६७॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+This is remembered as the tamasic Mahat. Thus I have properly stated the expansion of Mahat in creation. 40. This is called the second stage of creation, foremost of sages.
+</details>
+
+<details><summary>मूलम्</summary>
+
 वागीश्वरो हयग्रीवः 
 सूर्यकान्ताग्निसदृशः । 
-कमलं चाक्षसूत्रञ्च वेदिं त्रेताग्निभूषिताम् ॥ ६८ ॥ 
+कमलं चाक्षसूत्रञ्च वेदिं त्रेताग्निभूषिताम् ॥ ६८ ॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+From Mahat undergoing transformation by the will of the Supreme Self, 41.
+</details>
+
+<details><summary>मूलम्</summary>
+
 स्रुक्स्रुवौ साज्यधारौ च विष्टरं सोमसंयुतम् । 
-॥६८॥ 
+॥६८॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+Ahamkara arose in three forms, divided as sattvic, rajasic, and tamasic. It is indeed the cause of mind, the senses, and the elements.
+</details>
+
+<details><summary>मूलम्</summary>
+
 दर्भाजिनं मेखलाञ्च दक्षिणेषु मेखलाञ्च दक्षिणेषु 
-करेष्वमी' ॥६९ ॥ 
+करेष्वमी' ॥६९ ॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+42. It is directly associated with the Thousand-headed One whom they call Ananta. Sankarshana is principal over this complex of elements, senses, and mind. 43.
+</details>
+
+<details><summary>मूलम्</summary>
+
 ग्राम्यारण्यैश्चरुबीजैः पूर्णं पात्रञ्च 
 पञ्चमे । 
 कन्दमूलफलैः पत्रैः यज्ञद्रव्यैश्च 
-संयुतम् ॥७० ॥ 
+संयुतम् ॥७० ॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+Agency, causality, and the condition of being an effect are its characteristics. Peaceful, fierce, or deluded according to its mode, it regulates the creation of the world.
+</details>
+
+<details><summary>मूलम्</summary>
+
 सर्वाश्रमोपकरणैर्युक्तमस्य करे स्थितम् । 
-वागीश्वर्याश्च भर्ताऽसौ कृष्णाश्वक्षेत्रसंस्थितः ॥ ७१ ॥ 
-नैमित्तिकारव्ये लये संस्थः शेते एकार्णवे हरिः । विकारे वसुधाधारे अभावे तु गुणोदधौ ॥ ७२ ॥ 
+वागीश्वर्याश्च भर्ताऽसौ कृष्णाश्वक्षेत्रसंस्थितः ॥ ७१ ॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+44. From the sattvic, or vaikarika, Ahamkara arose the principle of mind, O sage, which operates through conception and alternative conception and gives rise to desire. 45.
+</details>
+
+<details><summary>मूलम्</summary>
+
+नैमित्तिकारव्ये लये संस्थः शेते एकार्णवे हरिः । विकारे वसुधाधारे अभावे तु गुणोदधौ ॥ ७२ ॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+The wise know it as Aniruddha, Lord of the senses, dark like an autumn moonlit sky, the Lord who grants yogic accomplishments. 46. Mind alone is the cause for human beings of both rebirth and liberation. Ignorant people delighting in the creations of mind become entangled in its net. 47. Bound by the noose of delusion, they transmigrate again and again. Conquest of mind is liberation; mastery of the mind's activity is the means. 48. The presiding deities of the senses arise from the vaikarika Ahamkara, while the senses themselves arise from the rajasic, or taijasa, Ahamkara. 49.
+</details>
+
+<details><summary>मूलम्</summary>
+
 सव्येषु तस्य शोभन्ते पुस्तकं शङ्खमेव च । 
 दण्डं कमण्डलुं दवमेकस्मिन् त्रितयं करे ॥ इति ख-मातृकायामधिकम् । 
 ३४ 
 सङ्कर्षणसंहिता 
 निषण्णो भोगिशय्यायां समाक्रान्तश्च निद्रया । वीज्यमानस्तथा प्रीत्या गीयमानश्च विद्यया ॥ ७३ ॥ लक्ष्म्या संवाह्यमानोऽसौ मूर्तैश्चक्रादिभिर्युतः । 
-कूर्माख्यो भगवान् लोकेऽवतीर्णो मन्दराद्रिधृक् ॥ ७४ ॥ 
+कूर्माख्यो भगवान् लोकेऽवतीर्णो मन्दराद्रिधृक् ॥ ७४ ॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+Divided into organs of action and knowledge, they are instruments of living beings. The power of action belongs to prana, while the power of cognition belongs to buddhi. 50.
+</details>
+
+<details><summary>मूलम्</summary>
+
 द्रवत्कनकवर्णाभः 
 स्वसामर्थ्याज्जलाश्रयः । 
 धरणीरक्षको भर्ता 
-शक्त्यादिककलाधरः ॥ ७५ ॥ 
+शक्त्यादिककलाधरः ॥ ७५ ॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+By presiding over the organs of action, that power operates in what is to be done; by presiding over the organs of knowledge, it operates in relation to sense objects.
+</details>
+
+<details><summary>मूलम्</summary>
+
 लवणोदधिभूभागे 
 सिद्धगन्धर्वसेविते । 
 | 
-संस्थितः शङ्खचक्राढ्यो नारायणः सनातनः ॥ ७६ ॥ 
+संस्थितः शङ्खचक्राढ्यो नारायणः सनातनः ॥ ७६ ॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+51. Hearing, touch, taste, smell, and sight - these five, Narada, are the organs of knowledge. Now hear the organs of action. 52.
+</details>
+
+<details><summary>मूलम्</summary>
+
 नृवराहो दयामूर्ति: 
 अतसीपुष्पसङ्काशः 
 शङ्खचक्रगदाधरः। 
-निमग्नोद्धरणक्षमः ॥७७॥ 
+निमग्नोद्धरणक्षमः ॥७७॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+They are speech, hands, feet, anus, and generative organ. Like wind they are subtle in form and difficult even for the learned to discern directly. 53.
+</details>
+
+<details><summary>मूलम्</summary>
+
 स्वशक्तिविभवाधार इच्छाज्ञानक्रियायुतः । 
-नदन्नादमनाख्येयः सौकरीये क्षितौ स्थितः ॥७८॥ 
+नदन्नादमनाख्येयः सौकरीये क्षितौ स्थितः ॥७८॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+From the tamasic Ahamkara undergoing transformation under the impulse of the Lord's Power there arose the subtle element of sound; from it arose space, whose quality is sound. 54. From space arose the subtle element of touch, and from that air.
+</details>
+
+<details><summary>मूलम्</summary>
+
 छायाख्या महिषी यस्य प्रपन्नाभयदानदः । 
 नृहरिस्तु बृहन्मूर्ती' 
 तप्तकाञ्चनवर्णाभः 
-रथाङ्गाम्बुजधारकः ॥ ७९ ॥ 
+रथाङ्गाम्बुजधारकः ॥ ७९ ॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+Touch is its quality and is grasped by the skin; this occurs through the further impulse of the Supreme. 55. Then arose the subtle element of form; from the form-tanmatra came fire.
+</details>
+
+<details><summary>मूलम्</summary>
+
 शुद्धसत्त्वनखाङ्कितः । 
-स्फुल्लिङ्गैर्ज्वलदग्नीनां देहोत्थैश्च प्रकाशितः ॥८०॥ 
+स्फुल्लिङ्गैर्ज्वलदग्नीनां देहोत्थैश्च प्रकाशितः ॥८०॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+Form is established in the eye, impelled by the God. 56. Then arose the subtle element of taste and from it water, grasped by the tongue. This too came to be through transformation by the will of Vasudeva.
+</details>
+
+<details><summary>मूलम्</summary>
+
 नारसिंहीं मही ( हि ? ) षीञ्च धर्ता क्रोडे नृकेसरी । 
-भक्तानां रक्षकः सम्यग् भीषणो भीतिहत् प्रभुः ॥ ८१ ॥ 
+भक्तानां रक्षकः सम्यग् भीषणो भीतिहत् प्रभुः ॥ ८१ ॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+57. From that arose manifold smell, O Brahman, and from smell came earth. Smell is grasped by the human nose; earth is regarded as the field in which the path to liberation is pursued. 58. This whole class arising from Ahamkara, over which Sankarshana is principal, is called the third stage in the creation belonging to Pradhana, O sage. 59. From mind, senses, elements, their deities, prana, and buddhi, when they received the impulse of the Lord, the great cosmic egg was produced. 60. Because it expands, it is called Brahma, and it is known as the Brahmanda, the egg of Brahman.
+</details>
+
+<details><summary>मूलम्</summary>
+
 نها شده 
 २. 
 १. 
@@ -1891,45 +4522,153 @@ J
 अमृताहरणो 
 हरिः । 
 पीताम्बरधरो ब्रह्मन् 
-एकवक्त्रश्चतुर्भुजः ॥८२ ॥ 
+एकवक्त्रश्चतुर्भुजः ॥८२ ॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+After a thousand years that egg, lying in the waters, 61. was immediately split open by Sankarshana, impelled by Vasudeva. The God, in the form of Aniruddha, broke through the egg and emerged. 62.
+</details>
+
+<details><summary>मूलम्</summary>
+
 श्रोणीतटार्पितकरः 
 शुद्धज्ञानानुविद्धोऽयं 
 बृहन्मूर्ति इति क । 
 श्रोणितटस्थहस्ताब्जः इति ख । 
 शङ्खचक्रविभूषितः । 
-कर्मसम्भवभीतिहृत् ॥ ८३ ॥ 
+कर्मसम्भवभीतिहृत् ॥ ८३ ॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+In its waters Aniruddha made His couch together with Rama. He became famous in the world as the God reclining upon Shesha in the cosmic ocean. 63. The Lord has a thousand heads, a thousand eyes, and a thousand hands and feet.
+</details>
+
+<details><summary>मूलम्</summary>
+
 ज्ञानरात्रे चतुर्थोऽध्यायः 
 भक्तानां क्षुत्तृषादीनां नाशकश्चा (श्च अ ? ) नामयः । 
 संसारार्णव 'मग्नानाम् 
-आत्मामृतप्रदीपकः ॥ ८४ ॥ 
+आत्मामृतप्रदीपकः ॥ ८४ ॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+The wise conceive the worlds as arranged in His limbs. 64. Seven worlds are arranged below from the region of His hips downward, and seven above from His loins upward.
+</details>
+
+<details><summary>मूलम्</summary>
+
 सुधाकलशधृग् देवो नराकृतिः स नारद! | 
 कमलगर्भवर्णाभो देवतात्मा श्रियः 
-पतिः ॥८५ ॥ 
+पतिः ॥८५ ॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+The mouth of the Cosmic Person is Brahman; His arms are the Kshatriya power of the Supreme Self. 65. The Vaishya arose from the thighs of Vasudeva and the Shudra from His feet.
+</details>
+
+<details><summary>मूलम्</summary>
+
 प्रकाशयन्ननादित्वम् आत्मनश्च श्रिया 
 सह । 
 लक्ष्मीतन्त्रश्च स देवी प्रभुतन्त्रेति 
-दर्शकः ॥ ८६ ॥ 
+दर्शकः ॥ ८६ ॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+Bhurloka is assigned to His feet, and Bhuvarloka to His navel. 66. Svarloka is known as His heart, Maharloka arose from His chest, Janaloka from the region of His neck, and Tapoloka from His two breasts.
+</details>
+
+<details><summary>मूलम्</summary>
+
 लक्ष्मीनारायणाख्यातो 
 द्वन्द्वध्येयो 
 वरप्रदः । 
 हस्तद्वये 
 पद्मशङ्खौ 
 २ 
-पद्मार्पितकरद्वयः ॥ ८७ ॥ 
-कान्तात्मा मोहिनीरूपो देव उद्धिन्नयौवनः । मदविह्वलनेत्रोऽयं देवानामपि मोहकः ॥ ८८ ॥ 
-फुल्लरक्ताम्बुजाभासः त्रैलोक्यविस्मयकरः । नरनारीमयो देवः कीर्तिमान् अनहङ्कृतिः ॥ ८९ ॥ 
+पद्मार्पितकरद्वयः ॥ ८७ ॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+67. From His head is the world called Satya, the eternal Brahmaloka. Atala arose at His waist and Vitala from His thighs. 68.
+</details>
+
+<details><summary>मूलम्</summary>
+
+कान्तात्मा मोहिनीरूपो देव उद्धिन्नयौवनः । मदविह्वलनेत्रोऽयं देवानामपि मोहकः ॥ ८८ ॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+Know Sutala from His knees, Talatala from His shanks, Mahatala from His ankles, and Rasatala from the upper parts of His feet. 69.
+</details>
+
+<details><summary>मूलम्</summary>
+
+फुल्लरक्ताम्बुजाभासः त्रैलोक्यविस्मयकरः । नरनारीमयो देवः कीर्तिमान् अनहङ्कृतिः ॥ ८९ ॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+Patala is conceived by knowers of scripture as situated at the soles of His feet. Fire and the other cosmic powers arose to sustain the Brahmanda. 70.
+</details>
+
+<details><summary>मूलम्</summary>
+
 1 
-आनन्दामृत- सम्पूर्ण-मुखकान्ति - विभूषितः । लीलाकटाक्षबाणेन नोदयन् दितिपुत्रकान् ॥९० ॥ 
+आनन्दामृत- सम्पूर्ण-मुखकान्ति - विभूषितः । लीलाकटाक्षबाणेन नोदयन् दितिपुत्रकान् ॥९० ॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+Fire arose from His mouth and the earth from His feet. Wind came from His breath, O Brahman, and the intermediate space from His heart. 71. The sun arose from His eyes and the moon from His mind. Whatever is seen upon earth, moving or unmoving, 72. all arose from that Cosmic Person - of this there is no doubt. O Narada, understand this same reality in the threefold way as adhibhuta, adhidaiva, and adhyatma. 73. This is the activity of the Supreme Self, to be praised and heard again and again. 74. This is called the fourth stage, O treasure of austerity, the stage of the Lord reclining in the Ocean of Milk. Thus I have described the other-than-pure creation, the inert creation belonging to Pradhana. 75.
+</details>
+
+<details><summary>मूलम्</summary>
+
 राहुजिद् भगवान् जातः करार्पितसुदर्शनः । नीलनीरदवर्णाभः पद्मपत्रनिभेक्षणः ॥९१॥ मध्याह्नभास्कराकारो भीषणो 
 भीषणो दैत्यभीतिदः । श्रोणीतटनिविष्टेन वामहस्तेन 
 ध्रियमाणो गदां गुर्वीं निषण्णां 
-लीलया ॥९२ ॥ 
+लीलया ॥९२ ॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+O twice-born one, it occurs by the will of Vasudeva.
+</details>
+
+<details><summary>मूलम्</summary>
+
 धरणीतले । 
-लोकपूजितः ॥९३ ॥ 
+लोकपूजितः ॥९३ ॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+What more do you wish to hear? Having obtained a listener such as you, what is there here that must remain concealed?" Thus ends Chapter Six, entitled "Description of the Pure-and-Other Creation," in the Jnanaratra of the Sankarshana Samhita of the Shri Narada Pancharatra. CHAPTER SEVEN Explanation of Conscious Creation within the Other-than-Pure Creation Narada said: 1. "Homage to You whose form is knowledge, bearer of the plough, whose form is scripture. Having learned this account of creation, I am still not satisfied, O Langalin.
+</details>
+
+<details><summary>मूलम्</summary>
+
 सुधाकलशधृक् तथा । 
 विश्वकामापतिर्देवो वर्तते 
 कान्तारूपधरश्चैव 
-राहुजिदपि तत्रैव संस्थो लोकोपकारकः ॥९४ ॥ 
+राहुजिदपि तत्रैव संस्थो लोकोपकारकः ॥९४ ॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+2. I have heard the divine knowledge that grants liberation and has Vasudeva as its essence. In this account of creation, remove my remaining doubt. Satisfy my inquiry; I beg You again and again. 3. Explain the distinction between pure creation and the other-than-pure creation. Just as the creation of the non- conscious arose, explain also the creation of conscious beings.
+</details>
+
+<details><summary>मूलम्</summary>
+
 ३. 
 نهم نهم نه 
 १. 
@@ -1944,23 +4683,95 @@ J
 विधुनोति यः 
 । 
 विज्ञानरश्मिभिर्दीप्तो 
-राजोपलतनुद्युतिः ॥ ९५ ॥ 
+राजोपलतनुद्युतिः ॥ ९५ ॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+4. And teach me in particular the threefold division beginning with adhyatma. You are the seer of the meaning of scripture and now the remover of our doubts."
+</details>
+
+<details><summary>मूलम्</summary>
+
 नानास्त्ररूपभूतात्मा 
 द्वादशभुजभूषितः । 
-चक्रं कञ्जं गदां बाणमङ्कुशं कुन्तमेव च ॥ ९६ ॥ 
-षट्सु दक्षिणहस्तेषु शक्तिं पाशौ च कार्मुकम् । मुसलं मुद्गरं भीमं खेटकं वामबाहुषु ॥ ९७ ॥ 
-धर्ता मादेवीसंयुक्तः सत्सत्त्वगरुडासनः । पारिजातहरो श्री देवोऽनेकाद्भुतपराक्रमः ॥९८ ॥ 
+चक्रं कञ्जं गदां बाणमङ्कुशं कुन्तमेव च ॥ ९६ ॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+Sankarshana said: 5. "In the pure creation having Vasudeva as its essence, in the descriptions of the Vyuhas and Vibhavas, what has been described pertains to the
+</details>
+
+<details><summary>मूलम्</summary>
+
+षट्सु दक्षिणहस्तेषु शक्तिं पाशौ च कार्मुकम् । मुसलं मुद्गरं भीमं खेटकं वामबाहुषु ॥ ९७ ॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+Lord and is therefore divine, Narada. 6. Because Vasudeva pervades it, it is also declared to be free from the material gunas. No impurity exists in that creation; it is called pure sattva.
+</details>
+
+<details><summary>मूलम्</summary>
+
+धर्ता मादेवीसंयुक्तः सत्सत्त्वगरुडासनः । पारिजातहरो श्री देवोऽनेकाद्भुतपराक्रमः ॥९८ ॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+7. O treasure of austerity, that is to be understood as the pure creation. Different from it is the creation belonging to Prakriti, in which the cosmic egg is produced.
+</details>
+
+<details><summary>मूलम्</summary>
+
 प्रबन्धप्रतिपन्नानां भक्तानामपि देहिनाम्। 
 यो बोधभूमौ 
-संरूढोऽविद्याबन्धलक्षणः ॥ ९९ ॥ 
+संरूढोऽविद्याबन्धलक्षणः ॥ ९९ ॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+8. Because it is constituted of the three gunas and belongs to Prakriti, it is understood as other-than-pure. Yet the creation of gods, apsarases, siddhas, charanas, kinnaras, 9.
+</details>
+
+<details><summary>मूलम्</summary>
+
 न्यग्रोधविटपाकारो 
 ह्यनित्यश्चानुरञ्जकः । 
 । 
 कर्मवृक्षः सुविस्तारो सुविस्तारो 
-मोहमायाफलावृतः॥१००॥ 
+मोहमायाफलावृतः॥१००॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+pishachas, serpents, gandharvas, yakshas, humans, and rakshasas is, owing to its connection with consciousness, also called the creation of conscious beings, Narada. 10.
+</details>
+
+<details><summary>मूलम्</summary>
+
 तदुत्पाटनसिद्ध्यर्थमनुग्रह क्षमो' मुने ! । 
-द्वादशभुजसंयुक्तः खड्गचक्रादिधारकः ॥१०१ ॥ 
-सत्याख्याऽऽलिङ्गिता देवी देवो गरुडवाहनः । सूकरक्षेत्रमादाय स्थितः सूरगणार्चितः ॥ १०२ ॥ 
+द्वादशभुजसंयुक्तः खड्गचक्रादिधारकः ॥१०१ ॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+But because even great beings such as the gods are enveloped by ignorance, that creation too is to be known as other-than-pure, even though the Supreme Self dwells within them.
+</details>
+
+<details><summary>मूलम्</summary>
+
+सत्याख्याऽऽलिङ्गिता देवी देवो गरुडवाहनः । सूकरक्षेत्रमादाय स्थितः सूरगणार्चितः ॥ १०२ ॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+11. I shall now satisfy in detail your inquiry concerning the creation of the conscious and the non-conscious, beginning with Prakriti and Purusha and extending to the form of Aniruddha, O sage. 12. You already know Narayana who reclines in the Ocean of Milk.
+</details>
+
+<details><summary>मूलम्</summary>
+
 इति श्रीनारदपञ्चरात्रे सङ्कर्षणसंहितायां ज्ञानरात्रे विभववर्णननामा 
 चतुर्थोऽध्यायः । 
 कामन 
@@ -1969,49 +4780,193 @@ J
 १. 
 ज्ञानरात्रे पञ्चमोऽध्यायः 
 नारद! विभवाख्यानां पारं यान्ति न केचन । 
-वासुदेवानुकम्पाभिर्वर्णयामि यतेन्द्रिय ! ॥ १ ॥ 
+वासुदेवानुकम्पाभिर्वर्णयामि यतेन्द्रिय ! ॥ १ ॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+Engaged in producing the cosmic egg, that Purusha is the ruler of the Brahmanda. 13. Up to that point creation has been explained in four stages.
+</details>
+
+<details><summary>मूलम्</summary>
+
 लोकनाथस्तु शान्तात्मा ध्यानमीलितलोचनः । 
 पद्मासनोपविष्टोऽसौ 
-पद्मगर्भोपमद्युतिः ॥ २ ॥ 
+पद्मगर्भोपमद्युतिः ॥ २ ॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+Even in this material creation connected with conscious beings, O best of knowers, 14. the expression 'creation of the conscious' is used because the production of living beings becomes principal.
+</details>
+
+<details><summary>मूलम्</summary>
+
 करुणाविष्टनेत्राब्ज: शङ्खपद्मकराङ्कितः । 
-ज्ञान-वैराग्य- सद्धर्म-मार्गत्रय - निदेशक: ॥ ३ ॥ 
+ज्ञान-वैराग्य- सद्धर्म-मार्गत्रय - निदेशक: ॥ ३ ॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+I shall now tell you its form, best of sages. 15.
+</details>
+
+<details><summary>मूलम्</summary>
+
 कान्तियुतोऽसुरांशानां पाखण्डधर्मबोधकः । 
-मगधामण्डले विप्र ! महाबोधवटाश्रितः ॥ ४ ॥ 
+मगधामण्डले विप्र ! महाबोधवटाश्रितः ॥ ४ ॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+The Viraj-Purusha was first created, the Lord who supports the universe, together with Ahamkara, senses, prana, elements, intelligence, and mind. 16.
+</details>
+
+<details><summary>मूलम्</summary>
+
 दत्तात्रेयश्च भगवान् 
 मनुष्यमुनिदेवानां 
 ज्ञानमूर्तिर्महामुनिः । 
-ब्रह्ममार्गानुसारिणाम् ॥ ५॥ 
-इ (ई ?) षल्लब्धरसानां वै निर्भयाध्वप्रदर्शक: । श्रुतीनां मानसानाञ्चाप्याचाराणां सुरक्षकः ॥ ६ ॥ 
-प्रावृङ्गिरिरिव श्यामस्तेजसा ज्वलनोपमः । द्विभुजश्च गुणग्राही दण्डदर्भाक्षसूत्रधृत् (क् ? ) ॥७॥ सरोरुहया संयुक्तः क्षेत्रे वस्त्रापथे स्थितः । न्यग्रोधशयनो देवो लये प्राकृतिकाभिधे ॥ ८ ॥ 
+ब्रह्ममार्गानुसारिणाम् ॥ ५॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+In the region of His navel-opening, through Vishnu's intention, there appeared a great lotus shining like a thousand suns and having filaments like a thousand moons, 17.
+</details>
+
+<details><summary>मूलम्</summary>
+
+इ (ई ?) षल्लब्धरसानां वै निर्भयाध्वप्रदर्शक: । श्रुतीनां मानसानाञ्चाप्याचाराणां सुरक्षकः ॥ ६ ॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+containing the brilliance of a thousand fires, with a golden stalk. The great lotus-bud was awakened by Time. 18. Lighting the waters of the Lord of the waters with its own splendor, that lotus, the sprout of samsara, was entered by the Supreme beyond the supreme. 19. Through His power of indwelling rulership He caused the four-faced one to be born within it, the first source of the worlds and progenitor of all embodied beings. 20.
+</details>
+
+<details><summary>मूलम्</summary>
+
+प्रावृङ्गिरिरिव श्यामस्तेजसा ज्वलनोपमः । द्विभुजश्च गुणग्राही दण्डदर्भाक्षसूत्रधृत् (क् ? ) ॥७॥ सरोरुहया संयुक्तः क्षेत्रे वस्त्रापथे स्थितः । न्यग्रोधशयनो देवो लये प्राकृतिकाभिधे ॥ ८ ॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+Brahma, Virinchi, the creator of the universe, stood upon the pericarp, seated upon the lotus petals. O Narada, the Creator was then dominated by rajas. 21. Alone, he found no happiness as he looked upon heaven and earth. He wondered, 'Who am I?
+</details>
+
+<details><summary>मूलम्</summary>
+
 यतेन्द्रियः इति क । 
 ३८ 
 सङ्कर्षणसंहिता 
 अवतीर्णो विमोहाय कर्मिणां ब्रह्मचारिणाम् । 
 अविद्याज्ञानतमसो 
-दन्तदीप्त्या विदारकः ॥ ९ ॥ 
+दन्तदीप्त्या विदारकः ॥ ९ ॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+From what have I arisen? When was I born? What should I do?' 22. Seeking to discover what lay beneath his seat, he traveled within the lotus stalk for one hundred divine years.
+</details>
+
+<details><summary>मूलम्</summary>
+
 इ (ई ? ) षदुत्तानशायी स' द्विभुजः शिशुरूपधृक् । 
-समाश्रित्य प्रयागे सुरपूजिते ॥ १० ॥ 
+समाश्रित्य प्रयागे सुरपूजिते ॥ १० ॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+23. Unable to reach its end and exhausted by the effort, he prayed to the cause, the Supreme Self dwelling within, with tearful and faltering voice. 24. After a long time he repeatedly heard the word 'tapas.'
+</details>
+
+<details><summary>मूलम्</summary>
+
 वटमूलं 
 सन्तिष्ठते स भगवान् 
 शान्तनिद्रारसस्थितः । 
 मत्स्यात्मा संवृतगात्र 
-एकशृङ्गविराजितः ॥ ११ ॥ 
-नौरूपां विततां क्षौणीं प्रजापतिगणाश्रयाम्। कल्पावसानसमये चालयन् अप्सु संस्थितः ॥ १२ ॥ 
+एकशृङ्गविराजितः ॥ ११ ॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+The creator of the worlds then performed austerity for one hundred divine years, O sage. 25. Fixing the self in the Self and contemplating the Supreme within the heart, the four-faced one gained power as his austerity increased.
+</details>
+
+<details><summary>मूलम्</summary>
+
+नौरूपां विततां क्षौणीं प्रजापतिगणाश्रयाम्। कल्पावसानसमये चालयन् अप्सु संस्थितः ॥ १२ ॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+26. Then, entering the lotus-bud and impelled to perform the Lord's work, the ruler of the worlds beheld the cosmic egg divided threefold and then into fourteen divisions. 27. When he came to recognize his own greatness, pride arose in him. Receiving the conviction 'I am,' he became tainted by rajas. 28. Ready to create the world and possessed by the conceit 'I shall act,' the Unborn Brahma first created sinful conditions beginning with darkness and delusion. 29. Seeing that evil creation, he became distressed and prayed to the Lord: 'My sattvic nature has been destroyed. Acyuta, I have no refuge. 30. Protect me, protect me!' When he became intensely afflicted and cried so repeatedly, Brahma's rajas was quieted and his mind became concentrated in sattva alone. 31. The Creator then set himself again to creation, moved by Vasudeva's impulse. With a mind purified by meditation upon the Lord, he created another progeny. 32. The Self-born produced the sages Sanaka, Sanandana, Sanatana, and Sanatkumara, whose minds were fixed solely upon
+</details>
+
+<details><summary>मूलम्</summary>
+
 अनिमीलितनेत्रात्मा देवः पद्मासनस्थितः । नौबन्धगिरौ ब्रह्मन् ! मीनवक्त्रः स्थितः प्रभुः ॥ १३ ॥ वामनो विभवावेशो जटावल्कलभूषितः । छत्रं तु वामहस्तेऽस्य दण्डमन्यत्र वैष्णवम् ॥१४॥ ह्रस्वाङ्गः श्यामलः स्वामी पद्मपत्रदलेक्षणः । आदित्यायुतसन्दीप्तः 
 । 
-शमादिसद्गुणान्वितः ॥ १५ ॥ 
+शमादिसद्गुणान्वितः ॥ १५ ॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+Vasudeva. 33. The Self-born said to those sons, 'My children, create offspring.' But they, devoted to the dharma of liberation, inactive in worldly generation and preserving their seed upward, did not wish to do so. 34.
+</details>
+
+<details><summary>मूलम्</summary>
+
 बटुकरूपधरः शान्तो निस्पृहश्च जितेन्द्रियः । खर्वाभर्ता विवैतस्ते कुलकुक्षौ 
 । 
-हिमाचले ॥१६ ॥ 
+हिमाचले ॥१६ ॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+Thus rejected by those whom he himself had created, four-faced Brahma grew angry and attempted to constrain his sons. 35. From the force of that tamasic anger he produced the blue-and-red one.
+</details>
+
+<details><summary>मूलम्</summary>
+
 कन्दमाले मनोगम्ये संस्थितो वामनस्थले । 
 । 
-त्रिविक्रमो जनाराध्य आक्रम्य जगति स्थितः ॥ १७ ॥ 
+त्रिविक्रमो जनाराध्य आक्रम्य जगति स्थितः ॥ १७ ॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+The boy immediately cried aloud, becoming the ancestor of a class of gods. 36. Brahma said, 'Do not cry, best of gods. Because of your crying, you shall be renowned on earth by the name Rudra,' and the Lord then assigned him abodes. 37. The Lotus-born also gave Rudra names together with corresponding Powers: Manyu, Manu, Mahan, Soma, Mahat, Shiva, Ritadhvaja, 38.
+</details>
+
+<details><summary>मूलम्</summary>
+
 आह्लादजननीगङ्गा 
 तत्पादपूजनोद्गता । 
-त्रैलोक्यपूरको विप्र ! सद्वन्द्यो हरितद्युतिः ॥ १८ ॥ 
+त्रैलोक्यपूरको विप्र ! सद्वन्द्यो हरितद्युतिः ॥ १८ ॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+Ugraretas, Bhava, Kala, Vamadeva, and Dhritavrata; and their powers Dhi, Vritti, Ushana, Uma, Niyut, Sarpi, Ila, Ambika, 39. Iravati, Sudha, and Diksha - the Rudranis, mothers of worlds.
+</details>
+
+<details><summary>मूलम्</summary>
+
 नानामुद्रास्त्रवृन्देन भुजवृन्देन 
 भूषितः । 
-खे गतेनाङ्घ्रिदण्डेन देवान् विस्मापयन् स्थितः ॥ १९ ॥ 
+खे गतेनाङ्घ्रिदण्डेन देवान् विस्मापयन् स्थितः ॥ १९ ॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+Rudra's progeny, born of wrath, became a source of suffering upon earth. 40. The Creator restrained him and then directed him to austerity, for the creation of beings arising from him did not bring happiness. 41. Brahma again reflected on a means to continue the worlds and produced ten sons who would further beneficent creation. 42. They were Marichi, Atri, Angiras, Pulastya, Pulaha, Kratu, Bhrigu, Vasishtha, Daksha, and, as the tenth, you, Narada. 43. The Self-born created you from his lap; Daksha from his thumb; Vasishtha from his breath; Bhrigu from his skin; and Kratu from his hand. 44.
+</details>
+
+<details><summary>मूलम्</summary>
+
 १. 
 २. 
 सो इति क । वटमूल इति क । 
@@ -2020,34 +4975,133 @@ J
 مربد 
 ज्ञानरात्रे पञ्चमोऽध्यायः 
 खड्ग-चक्र-गदा-दण्ड - बाणाङ्कुश-समुद्गराः । शक्तिः परशुशैलेन्द्रौ 
-दशदक्षभुजेष्वमी ॥२०॥ 
+दशदक्षभुजेष्वमी ॥२०॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+Pulaha was born from his navel, Pulastya from his ears, Angiras from his mouth, Atri from his eyes, and another son from his mind, according to the transmitted account.
+</details>
+
+<details><summary>मूलम्</summary>
+
 शङ्खतोमरशाङ्ग 
 च पाशशूलमहीरुहाः । 
-कुलिशं क्षुरिका ( कां ? ) चैव लाङ्गलं मुशलं महत् ॥ २१ ॥ 
+कुलिशं क्षुरिका ( कां ? ) चैव लाङ्गलं मुशलं महत् ॥ २१ ॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+45. These Prajapatis were the increasers of created progeny. Yet although these powerful sages produced offspring according to their capacity, 46. the
+</details>
+
+<details><summary>मूलम्</summary>
+
 वामहस्तेष्वमी ज्ञेया अन्ये मुद्रान्विता दश । 
 भयविस्मयहृद् देवो 
-विक्रान्तिहृदयप्रियः ॥२२॥ 
-मध्यदेशे तु गङ्गायाः कुरुक्षेत्रे तु नारद! | यामुनं तटमासाद्य प्रादुर्भावान्तरात्मना ॥२३॥ 
-स्थितस्त्रिविक्रमाख्यो यस्त्रैलोक्यकान्ति विग्रहः । नराख्यो भगवान् यस्तु जपयज्ञप्रदर्शकः ॥२४॥ 
+विक्रान्तिहृदयप्रियः ॥२२॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+population still did not increase sufficiently. Brahma reflected, Narada: 'How strange this is! Though I labor continually, 47. the creatures do not multiply. Surely destiny is obstructing me.'
+</details>
+
+<details><summary>मूलम्</summary>
+
+मध्यदेशे तु गङ्गायाः कुरुक्षेत्रे तु नारद! | यामुनं तटमासाद्य प्रादुर्भावान्तरात्मना ॥२३॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+While he was reflecting in this way, his own bodily form became divided in two. 48. From what is known as his body there arose a male-female pair. The male among them was the sovereign Svayambhuva Manu.
+</details>
+
+<details><summary>मूलम्</summary>
+
+स्थितस्त्रिविक्रमाख्यो यस्त्रैलोक्यकान्ति विग्रहः । नराख्यो भगवान् यस्तु जपयज्ञप्रदर्शकः ॥२४॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+49. The female was Shatarupa, the queen of that great being. From then on, through the law of sexual pairing, creatures began to increase. 50. Thus the creation of conscious beings has been explained; there is no end to it.
+</details>
+
+<details><summary>मूलम्</summary>
+
 प्रवालाभवपुः धीमन्! अर्धोन्मीलितलोचनः । 
 अन्तर्निविष्टसद्भावः 
-शब्दब्रह्मैकमानसः ॥२५॥ 
+शब्दब्रह्मैकमानसः ॥२५॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+Gods, kinnaras, nagas, daityas, and danavas arose, 51. as did animals, birds, creepers, reptiles, trees, human beings, and sages, and the world became greatly populated.
+</details>
+
+<details><summary>मूलम्</summary>
+
 स्फाटिकेनाक्षसूत्रेण करस्थेन 
 करस्थेन सुशोभितः । 
 सुशोभितः । 
-वामपाणिना ॥ २६ ॥ 
+वामपाणिना ॥ २६ ॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+52. Thus, Narada, both pure creation and other-than-pure creation have been described. The latter is itself heard of in a twofold way, as conscious and non-conscious. 53. O twice-born one, there are also the categories adhyatma, adhibhuta, and adhidaiva.
+</details>
+
+<details><summary>मूलम्</summary>
+
 गणयन्नक्षसूत्रीयान् आवर्तान् 
 जटी सुराऽसुरैर्वन्द्यो जपन् वै नरसम्भवया सार्धमास्ते 
 भूभागेष्वथ रम्येषु स्थितोऽयं 
 अथ नारायणो देवो ज्ञेयः 
 लोकपूजितः । 
-मोक्षगतिप्रदः ॥ २७ ॥ 
+मोक्षगतिप्रदः ॥ २७ ॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+The principles present in creation are divided according to these three perspectives.
+</details>
+
+<details><summary>मूलम्</summary>
+
 बदरीवने । 
-कुमुदपाण्डरः ॥ २८ ॥ 
+कुमुदपाण्डरः ॥ २८ ॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+54. Know the Supreme Brahman, always the common ground, as adhyatma in the highest sense; as adhidaiva understand the embodied Lord, O sage. 55.
+</details>
+
+<details><summary>मूलम्</summary>
+
 बद्धब्रह्माञ्जलिः शान्तो हृत्पद्मार्पितमानसः । 
-स्वात्मानं खलु युञ्जानः परस्मिन् अव्यये पदे ॥ २९ ॥ 
+स्वात्मानं खलु युञ्जानः परस्मिन् अव्यये पदे ॥ २९ ॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+The inherent condition of living beings, gross and subtle and related to the lower order, is to be understood as adhibhuta, the general field belonging to created existence.
+</details>
+
+<details><summary>मूलम्</summary>
+
 देवी नारायणी यस्य नित्यं सन्निहिता विभोः । 
-हरिर्ज्ञेयोऽथ भगवान् काञ्चनाभः क्रियापरः ॥३०॥ 
+हरिर्ज्ञेयोऽथ भगवान् काञ्चनाभः क्रियापरः ॥३०॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+56. These distinctions should be known everywhere by those who seek disciplined understanding of the principles. I shall now explain them more specifically; listen with concentrated mind.
+</details>
+
+<details><summary>मूलम्</summary>
+
 परशुशैलेन्द्रो इति क । 
 क्रान्ति इति ख । 
 ३९ 
@@ -2055,41 +5109,145 @@ J
 सङ्कर्षणसंहिता 
 दर्भविष्टरयुक्पाणिः हरिप्रीत्या समायुक्तो 
 शास्त्रपठनतत्परः । 
-वाञ्छितार्थफलप्रदः ॥३१ ॥ 
+वाञ्छितार्थफलप्रदः ॥३१ ॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+57. The wave-free Supreme Brahman is the great imperishable Word-Brahman. O twice-born one, as adhyatma understand the mantras beginning with Om. 58.
+</details>
+
+<details><summary>मूलम्</summary>
+
 गान्धार्याविष्टचेतस्को 
 निष्कामजनसंस्तुतः । 
 कृष्ण इन्दीवरश्याम 
-ऊर्ध्वबाहुर्जटाधरः ॥ ३२ ॥ 
+ऊर्ध्वबाहुर्जटाधरः ॥ ३२ ॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+Those mantras remain eternally in that same Reality in the mode of presiding divinity; as adhibhuta are to be understood the visible letters of the matrika, their gross forms.
+</details>
+
+<details><summary>मूलम्</summary>
+
 पादेनैकेन स्थित्वाऽसौ तपस्तपति सर्वदा । 
 वायुभक्षो 
-व्रतव्राततप्तकृच्छ्रपरायणः ॥ ३३ ॥ 
+व्रतव्राततप्तकृच्छ्रपरायणः ॥ ३३ ॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+59. The divine Reality endowed with the six qualities and characterized by peace is called adhyatma; it is the Supreme Brahman situated beyond even the supreme.
+</details>
+
+<details><summary>मूलम्</summary>
+
 । 
-कृष्णाजिनोत्तरीयाश्च चत्वारो ब्रह्ममानसाः । काषायधारिणो नित्यं नित्यं साधुजनप्रियाः ॥ ३४ ॥ 
-बदरीकाश्रमे संस्था गिरौ गोवर्धने मुने! | सालग्रामे गवां स्थाने स्थिताः पिण्डारके तथा ॥ ३५ ॥ 
+कृष्णाजिनोत्तरीयाश्च चत्वारो ब्रह्ममानसाः । काषायधारिणो नित्यं नित्यं साधुजनप्रियाः ॥ ३४ ॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+60. The manifested root of the fourfold Self is its adhidaivata aspect; the innumerable array of Powers spoken of in the Vedas is its differentiated manifestation.
+</details>
+
+<details><summary>मूलम्</summary>
+
+बदरीकाश्रमे संस्था गिरौ गोवर्धने मुने! | सालग्रामे गवां स्थाने स्थिताः पिण्डारके तथा ॥ ३५ ॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+61. Their particular forms are to be understood as the adhibhautika aspect. Prana-shakti is likewise adhyatma, while Purusha is adhidaiva. 62.
+</details>
+
+<details><summary>मूलम्</summary>
+
 परशुधारको 
 रामः 
 कृष्णैणचर्मवेष्टितः। 
-उदयादित्यवर्णाभो द्विभुजः परमेश्वरः || ३६ || 
+उदयादित्यवर्णाभो द्विभुजः परमेश्वरः || ३६ ||
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+Apana and the other vital airs, and the fires that support the universe, are adhibhuta. Mahat is adhyatma, and Vasudeva is its adhidaiva. 63.
+</details>
+
+<details><summary>मूलम्</summary>
+
 छिनत्ति बद्धमूलान् यः कर्मवृक्षाँस्तु कर्मिणाम् । 
 न 
-असङ्गशक्त्या भगवान् सत्कुठाराभिधानया ॥ ३७ ॥ 
+असङ्गशक्त्या भगवान् सत्कुठाराभिधानया ॥ ३७ ॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+The three qualities sattva, rajas, and tamas, O Brahman, are its adhibhautika field. The pair knowledge and strength, standing as the higher expression of the Power of Will, 64.
+</details>
+
+<details><summary>मूलम्</summary>
+
 काश्यपीहृदयव्यापी महेन्द्राख्ये नगे स्थितः । 
 अथ दाशरथी रामो 
-वैदेह्यात्मजनप्रियः ॥ ३८ ॥ 
+वैदेह्यात्मजनप्रियः ॥ ३८ ॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+is to be understood as adhyatma, while the Supreme Lord Sankarshana, eternal Ananta, abides as its adhidaivata form. 65.
+</details>
+
+<details><summary>मूलम्</summary>
+
 दशाननस्य संहर्ता 
 सतोयजलदप्रभः । 
 रक्तराजीवनयनो 
-धनुः शरकराङ्कितः ॥ ३९ ॥ 
+धनुः शरकराङ्कितः ॥ ३९ ॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+The threefold Ahamkara should be understood as adhibhuta. The pair called sovereignty and heroic power is adhyatma, Narada. 66. Pradyumna, the Supreme Lord, is the deity of the Power of Action.
+</details>
+
+<details><summary>मूलम्</summary>
+
 धराधरे चित्रकूटे रक्षः क्षयकरः 
 स्थितः । 
 अवधे चैव भूभागे 
-योगिनां मानसे तथा ॥ ४० ॥ 
+योगिनां मानसे तथा ॥ ४० ॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+Intelligence, operating in three modes for the benefit of the world, is to be known as the adhibhautika aspect. 67. With regard to the five senses, mind is declared to be adhyatma.
+</details>
+
+<details><summary>मूलम्</summary>
+
 वेदविद् विद्वदानन्दः 
 अतसीकुसुमप्रभः । 
 विभक्ता 
 वेदशास्त्राणां 
-युगानुसारिबोधदः ॥ ४१ ॥ 
-॥ 
+युगानुसारिबोधदः ॥ ४१ ॥
+</details>
+
+</details>
+
+॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+Know Time-self as their divine principle, while pleasure and the other experienced states are adhibhuta. 68. Considered separately, the sense faculties themselves are called adhyatma; the deities beginning with the directions are their presiding divinities, while sound and the other sense objects are their adhibhautika fields. 69.
+</details>
+
+<details><summary>मूलम्</summary>
+
 १. 
 शुद्धा इति ख । 
 २. 
@@ -2097,51 +5255,177 @@ J
 ४१ 
 ज्ञानरात्रे पञ्चमोऽध्यायः 
 परा वाक् नाभिचक्रस्था त्रिधा पश्यन्तीपूर्विका । णनम बोधमारुतहृत्पूर्वस्थानेष्वभ्युदिता 
-क्रमात् ॥४२ ॥ 
+क्रमात् ॥४२ ॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+Having understood this threefold division beginning with adhyatma and discriminated each aspect separately, one should abandon the mistaken identification with the elemental self and worship the Supreme Deity.
+</details>
+
+<details><summary>मूलम्</summary>
+
 व्यस्ता येन स विद्यायाः पतिः सर्वार्थप्रापकः । 
-वहन् वै वामहस्तेन सर्वशास्त्रार्थपुस्तकम् ॥ ४३ ॥ 
+वहन् वै वामहस्तेन सर्वशास्त्रार्थपुस्तकम् ॥ ४३ ॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+70. One who is content in the Self alone has no obligatory work remaining. Divine sage, your doubts concerning this have been cut away. Say what else you now wish to ask."
+</details>
+
+<details><summary>मूलम्</summary>
+
 दक्षिणेन तु शास्त्रार्थमादिशन् ज्ञानमुद्रया । 
 महर्षिजनसम्मान्यो 
-बदरीवनसंस्थितः ॥ ४४ ॥ 
+बदरीवनसंस्थितः ॥ ४४ ॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+Narada said: 71. "Fourteen worlds have been declared within the body of the Viraj-Purusha. Who dwells in them, Lord of gods? Are they pure or other-than-pure?
+</details>
+
+<details><summary>मूलम्</summary>
+
 कल्की कालोऽसुरांशानां धर्मिणां परिरक्षकः । 
-सितोष्णीषललाटः स सनातिदीर्घजटाधरः ॥ ४५ ॥ 
+सितोष्णीषललाटः स सनातिदीर्घजटाधरः ॥ ४५ ॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+72. Nothing is unknown to You; explain this also, O bearer of the plough." Sankarshana said: 72. "Bhurloka is the mortal world, where human beings dwell.
+</details>
+
+<details><summary>मूलम्</summary>
+
 द्रवत्कनकवर्णाभ 
 आदित्यानलसन्निभः । 
 शरचापकर 
 व्यग्रः 
-खड्गकुत्तकुठारधृक् ॥ ४६ ॥ 
+खड्गकुत्तकुठारधृक् ॥ ४६ ॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+73. Bhuvar is the second world, where impure or mixed deities dwell. In the third, the heaven called Svar, dwells Pakashasana, Indra.
+</details>
+
+<details><summary>मूलम्</summary>
+
 मनोवाजिनमाक्रम्याऽथाऽऽदायात्मगुणायुधान् । 
 नूनमुत्पाटयत्याशु 
-जन्मान्तरशतोत्थितम् ॥४७ ॥ 
+जन्मान्तरशतोत्थितम् ॥४७ ॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+74. Rajasic gods inhabit that realm, while in the fourth are deities beginning with Hari and Yama according to the transmitted order.
+</details>
+
+<details><summary>मूलम्</summary>
+
 वैषयं 
 वासनाजालं 
 शुद्धविज्ञानहेतवे । 
 पद्मिनीवरदः श्याम: 
-तुरगस्थश्च नारद ! ॥ ४८ ॥ 
+तुरगस्थश्च नारद ! ॥ ४८ ॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+The Pitrs dwell in the fifth, called Jana. 75. In the sixth, called Tapa, dwell groups of sages beginning with Bhrigu.
+</details>
+
+<details><summary>मूलम्</summary>
+
 समासाद्य विपाशां च स्थितो नियतमानसः । 
 पातालशयनो देव: 
 सर्वशक्तिमयोऽनन्तः 
 تهم شم نه 
 २. 
 ३. 
-सर्वतत्त्वसमाश्रितः ॥४९॥ 
+सर्वतत्त्वसमाश्रितः ॥४९॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+In the seventh, Brahmaloka, abides the eternal four-faced Brahma. 76. Below the mortal world are seven worlds, O treasure of austerity.
+</details>
+
+<details><summary>मूलम्</summary>
+
 सर्वेन्द्रियविवर्जितः । 
-आधारं भुवनानां च विज्ञेयस्तदधः स्थितः ॥ ५० ॥ 
+आधारं भुवनानां च विज्ञेयस्तदधः स्थितः ॥ ५० ॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+In Atala, Vitala, and Sutala dwell the sons of Diti. 77. In Talatala, Mahatala, and Rasatala, Narada, dwell terrible night-roaming beings, dreadful to behold.
+</details>
+
+<details><summary>मूलम्</summary>
+
 अनन्तशयनारूढः 
 कल्पान्तहुतभुग्द्युतिः । 
-चक्राद्यायुधवृन्देन मूर्तेन परिदर्शितः ॥५१॥ 
+चक्राद्यायुधवृन्देन मूर्तेन परिदर्शितः ॥५१॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+78. In the last and seventh lower world, the Lord reclining in Patala abides directly in the form of Ananta, adorned with a thousand hoods. 79.
+</details>
+
+<details><summary>मूलम्</summary>
+
 स्थिताङ्घ्रिदेशतो लक्ष्मीश्चिन्ता दक्षिणतो विभोः । 
-मूर्धदेशगता निद्रा तुष्टिस्तद्वामतः स्थिता ॥ ५२ ॥ 
+मूर्धदेशगता निद्रा तुष्टिस्तद्वामतः स्थिता ॥ ५२ ॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+The Lord who supports the Brahmanda dwells there together with nagas. The inhabitants of all these worlds, Narada, 80. arose either directly from four-faced Brahma or through successive generations. Thus creation has been explained; knowing it rightly, you will attain liberation." Thus ends Chapter Seven, entitled "Explanation of Conscious Creation within the Other-than-Pure Creation," in the Jnanaratra of the Sankarshana Samhita of the Shri Narada Pancharatra.
+</details>
+
+<details><summary>मूलम्</summary>
+
 शरचापकरो इति ख । 
 आधारो इति ख । 
 स्थिताकिमले इति ख । 
 ४२ 
 सङ्कर्षणसंहिता 
-संक्षेपेण मया ब्रह्मन् ! विभवा वर्णिताः शुभाः । नाऽस्य पारं स्वयं याति ब्रह्माऽपि चतुराननः ॥ ५३ ॥ सहस्रवदनो वाऽपि मर्त्यानामत्र का गतिः । अंशेन कलया वाऽपि गुणेनाऽधिष्ठितेन च ॥५४॥ 
+संक्षेपेण मया ब्रह्मन् ! विभवा वर्णिताः शुभाः । नाऽस्य पारं स्वयं याति ब्रह्माऽपि चतुराननः ॥ ५३ ॥ सहस्रवदनो वाऽपि मर्त्यानामत्र का गतिः । अंशेन कलया वाऽपि गुणेनाऽधिष्ठितेन च ॥५४॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+CHAPTER EIGHT Description of Dissolution and Conclusion on the Greatness of Knowledge Sankarshana said: 1. "Pratisanchara, reabsorption, is to be understood as the reverse of emanation.
+</details>
+
+<details><summary>मूलम्</summary>
+
 पूर्णं वाऽवतरत्यत्र परंब्रह्म नराकृतिः । 
 शुद्धसृष्टिर्मया ख्याता 
-परादिविभवान्तिमा ॥५५ ॥ 
-स्वरूपं पररूपस्य को नु ख्यातुमिहार्हति । अशुद्धसृष्टिरूपेण माहात्म्यं गदतः शृणु ॥ ५६ ॥ 
+परादिविभवान्तिमा ॥५५ ॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+Dissolution is of several kinds: perpetual, occasional, Prakritic, 2. and the final dissolution called atyantika, which the wise say arises from knowledge.
+</details>
+
+<details><summary>मूलम्</summary>
+
+स्वरूपं पररूपस्य को नु ख्यातुमिहार्हति । अशुद्धसृष्टिरूपेण माहात्म्यं गदतः शृणु ॥ ५६ ॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+These bodies are perpetually undergoing change because they are subject to transformation. 3. Childhood, youth, and the subsequent states are seen to arise in sequence; because the change is extremely subtle, its motion is not perceived at once, just as the movement of a lamp-flame is not perceived from moment to moment. 4. Likewise the increase of leaves and growth of a tree are not seen at each instant even by discerning people. This continuous passing away is called perpetual dissolution by knowers of scripture. 5.
+</details>
+
+<details><summary>मूलम्</summary>
+
 इति श्रीनारदपञ्चरात्रे सङ्कर्षणसंहितायां 
 ज्ञानरात्रे विभववर्णननामा 
 पञ्चमोऽध्यायः । 
@@ -2150,93 +5434,363 @@ EPHOT
 ज्ञानरात्रे षष्ठोऽध्यायः 
 अविकाराय शुद्धाय वासुदेवाय धीमते ! | 
 सदैकात्मस्वरूपाय 
-सृष्टिस्थित्यन्तहेतवे ॥ १॥ 
+सृष्टिस्थित्यन्तहेतवे ॥ १॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+O sage, when night becomes the occasion for the withdrawal of the universe created by the cosmic Creator, that is to be understood as the occasional dissolution, the recurring daily dissolution on the cosmic scale. 6.
+</details>
+
+<details><summary>मूलम्</summary>
+
 नमो 
 हिरण्यगर्भादिदेवाय 
 ब्रह्मरूपिणे । 
-अव्यक्ताय च व्यक्ताय सदसद्व्यक्तिहेतवे ॥ २ ॥ 
+अव्यक्ताय च व्यक्ताय सदसद्व्यक्तिहेतवे ॥ २ ॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+The lifespan of Viraj is said to extend for two parardhas. His day lasts a thousand yugas, and his night is of equal length. 7. For the duration of his day the three worlds remain in manifestation.
+</details>
+
+<details><summary>मूलम्</summary>
+
 स्थूलसूक्ष्मस्वरूपाय विश्वाधाराय विष्णवे । 
 प्रणम्य सर्वभूतस्थं विष्णुं 
-श्रीपुरुषोत्तमम् ॥ ३ ॥ 
+श्रीपुरुषोत्तमम् ॥ ३ ॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+In each one of his days, fourteen Indras and fourteen Manus 8. arise as maintainers of the world. During his night, at dissolution, the entire triple world is destroyed.
+</details>
+
+<details><summary>मूलम्</summary>
+
 सृष्टिं चिदचितां वक्ष्ये प्राकृतां त्रिगुणात्मिकाम् । 
-आसीत् सौम्य ! तमोगूढं भुवनं प्रतिसञ्चरे ॥ ४ ॥ 
+आसीत् सौम्य ! तमोगूढं भुवनं प्रतिसञ्चरे ॥ ४ ॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+9. This is called the occasional dissolution because day and night are its occasion. At the end of the two parardhas, Viraj and all fourteen worlds, 10.
+</details>
+
+<details><summary>मूलम्</summary>
+
 अव्यक्तं त्रिगुणं सूक्ष्ममजरं साम्यतां गतम् । 
 सदसदात्मकं सर्वं 
 सर्वं 
-चिदचिदात्मकं तथा ॥ ५ ॥ 
+चिदचिदात्मकं तथा ॥ ५ ॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+together with the principles beginning with Mahat, undergo dissolution, Narada. By the will of Vasudeva, O Brahman, the gunas return to equilibrium. 11.
+</details>
+
+<details><summary>मूलम्</summary>
+
 अविज्ञेयं 
 तदैवाऽऽसीज्जगद्योनिपरात्मकम् । 
-वासुदेवेच्छया ब्रह्मन् ! प्राणिनां हितकाम्यया ॥ ६ ॥ 
+वासुदेवेच्छया ब्रह्मन् ! प्राणिनां हितकाम्यया ॥ ६ ॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+This is to be known as Prakritic dissolution, because all effects dissolve into Prakriti. As for the notion that the self is the body, the mind, prana, senses, and the rest, 12.
+</details>
+
+<details><summary>मूलम्</summary>
+
 अनिरुद्धात्मको देवः पुरुषः प्रकृतेः परः । 
 आविरासीज्जगत्स्रष्टुमीशोऽसौ 
-तपसांनिधे ! ॥ ७ ॥ 
+तपसांनिधे ! ॥ ७ ॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+when one abandons that identification and becomes firmly established in the Self alone, the wise call this the final, or atyantika, dissolution. One who is attached solely to the Supreme Self and detached from what is not the Supreme Self 13.
+</details>
+
+<details><summary>मूलम्</summary>
+
 ईशितव्यं जगत्सर्वमशुद्धमिति 
 कथ्यते । 
 49 
 ईशेशितव्यः 
 सम्बन्धस्तयोस्तन्त्रे 
 सम्बन्धस्तयोस्तन्त्रे 
-निगद्यते ॥ ८ ॥ 
+निगद्यते ॥ ८ ॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+has attained this final dissolution, O Narada. Knowing in this way that everything belonging to the other-than- pure order, conscious and inert alike, is perishable, 14.
+</details>
+
+<details><summary>मूलम्</summary>
+
 शान्तावस्थां गताऽव्यक्ता प्रकृतिस्त्रिगुणात्मिका । 
-तदा स क्षोभयामास प्रकृतिं जगदीश्वरः ॥ ९ ॥ 
+तदा स क्षोभयामास प्रकृतिं जगदीश्वरः ॥ ९ ॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+and recognizing that it is subject to continual change, one should acquire dispassion. One should establish exclusive love for Vasudeva, the Supreme Self. 15. Having heard the purifying scriptures called Pancharatra and understood the greatness of Shri Hari, one should increase that love.
+</details>
+
+<details><summary>मूलम्</summary>
+
 ४४ 
 सङ्कर्षणसंहिता 
-क्षुब्धायाः प्रकृतेस्तस्या उदितास्तु त्रयो गुणाः । सत्त्वं रजस्तमो विप्र ! सृष्टिस्थित्यन्तहेतुकाः ॥१०॥ सत्त्वं ज्ञानात्मकं तत्र स्वच्छं स्थितिप्रदं मुने! रजः ऐश्वर्यवज्ज्ञेयं सक्रियं सृष्टिकारणम् ॥११॥ 
+क्षुब्धायाः प्रकृतेस्तस्या उदितास्तु त्रयो गुणाः । सत्त्वं रजस्तमो विप्र ! सृष्टिस्थित्यन्तहेतुकाः ॥१०॥ सत्त्वं ज्ञानात्मकं तत्र स्वच्छं स्थितिप्रदं मुने! रजः ऐश्वर्यवज्ज्ञेयं सक्रियं सृष्टिकारणम् ॥११॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+16. For people wholly intent upon liberation and seeking attainment of the goal, there is nothing superior to this divine revelation of the Lord. 17.
+</details>
+
+<details><summary>मूलम्</summary>
+
 आवृणोति तमः सर्गे तत्त्वान् स्थावरजङ्गमान् । विलापयति लये 
-सर्वमित्येतद्गुणलक्षणम् ॥१२॥ 
+सर्वमित्येतद्गुणलक्षणम् ॥१२॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+This world is a field of enjoyment for those whose minds are attached to sense objects. It is firmly made of deluding Maya and is accompanied by the qualities of pleasure and pain. 18. Endowed with the three gunas beginning with sattva, it binds those who act through their actions. All sense objects are three-guna products, and the senses themselves partake of the three gunas. 19. Mind, intelligence, and Ahamkara are transformations of Prakriti. The objects grasped, the graspers, the fields in which grasping occurs, and the act of grasping itself 20. all belong to the three gunas, are bound up with suffering, and strongly generate repeated worldly existence.
+</details>
+
+<details><summary>मूलम्</summary>
+
 एभिरेव गुणैर्माया प्रसूते विविधं पुरुषशक्तिमासाद्य अव्यक्तास्ते त्रयो 
 जगत् । 
 व्यक्तीभावं गतास्तत्र शक्तिः रमेति 
 पद्मजाया अधिष्ठानात् सत्त्वादिषु 
-गुणाः ॥ १३ ॥ 
+गुणाः ॥ १३ ॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+Through ignorance, attachment to them increases moment by moment.
+</details>
+
+<details><summary>मूलम्</summary>
+
 संश्रुता । 
-क्रमादतः ॥ १४ ॥ 
+क्रमादतः ॥ १४ ॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+21. The conscious Self alone is different from them and beyond the three gunas, O great sage. Lord Vasudeva is pure, eternal, and beyond Maya. 22. Knowing the whole process beginning with creation and emanation, and reflecting upon it again and again,
+</details>
+
+<details><summary>मूलम्</summary>
+
 महाविद्या महालक्ष्मी (क्ष्मीर्?) महामाया तथोच्यते । 
 सृष्टौ यत् त्रिगुणं पर्व प्रथमं 
 शुद्धेतरविभागेन सत्त्व (त्त्वं ?) 
 शुद्धसृष्टौ शुद्धसत्त्वम् 
 अनिरुद्धात्मकं सृष्टौ 
-कथितं मुने ! ॥१५ ॥ 
+कथितं मुने ! ॥१५ ॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+one brings natural, Prakriti-born suffering to dissolution through direct realization.
+</details>
+
+<details><summary>मूलम्</summary>
+
 द्विविधमिष्यते । 
-अशुद्धावन्यदुच्यते ॥१६॥ 
+अशुद्धावन्यदुच्यते ॥१६॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+23. Therefore, with the contemplation that it is to be abandoned, one should reflect on it repeatedly. Knowledge alone is the supreme principle;
+</details>
+
+<details><summary>मूलम्</summary>
+
 प्रकृतिपुरुषात्मकम् । 
 । 
-तस्मात् त्रिगुणवैषम्याद् महत्तत्त्वमजायत ॥ १७ ॥ 
+तस्मात् त्रिगुणवैषम्याद् महत्तत्त्वमजायत ॥ १७ ॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+knowledge is the supreme means. 24. Knowledge itself is the supreme God and eternally protects the living being. Knowledge has Vasudeva as its essence and is of the nature of the pure creation. 25.
+</details>
+
+<details><summary>मूलम्</summary>
+
 यत्तत्सत्त्वगुणं शान्तं स्वच्छं परात्मनः पदम् । व्यूहात्मवासुदेवेन धिष्ठितं 
-धिष्ठितं त्रिगुणात्मकम् ॥ १८ ॥ 
-सात्त्विकं राजसञ्चैव तामसञ्च त्रिधा महत् । समं प्रधानतत्त्वेन त्वचा बीजमिवावृतम् ॥ १९ ॥ 
-॥१९॥ 
-सात्त्विकं बुद्धिरित्युक्तं राजसं प्राण उच्यते । तामसं कालरूपेण सिद्धं शास्त्रविदो विदुः ॥२०॥ 
-बुद्धिरष्टविधा जाता सत्त्वमुख्या गुणात्मिका । धर्मो ज्ञानञ्च वैराग्यमैश्वर्यमिति तत्त्वतः॥२१॥ 
+धिष्ठितं त्रिगुणात्मकम् ॥ १८ ॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+As the Vyuhas and the Vibhavas, this auspicious truth grants liberation to those bound by action. It is to be worshiped and joyfully praised. 26. O self-controlled one, this knowledge, which has the form
+</details>
+
+<details><summary>मूलम्</summary>
+
+सात्त्विकं राजसञ्चैव तामसञ्च त्रिधा महत् । समं प्रधानतत्त्वेन त्वचा बीजमिवावृतम् ॥ १९ ॥
+</details>
+
+</details>
+
+॥१९॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+of mantra, should be recited day and night. The Supreme Brahman should be contemplated and understood through sound reasoning and knowledge. 27.
+</details>
+
+<details><summary>मूलम्</summary>
+
+सात्त्विकं बुद्धिरित्युक्तं राजसं प्राण उच्यते । तामसं कालरूपेण सिद्धं शास्त्रविदो विदुः ॥२०॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+One should approach a qualified teacher, pure and knowledgeable concerning both the pure and the other-than- pure, and, having understood what is lower, abandon it like the inedible part of a fruit separated from its juice.
+</details>
+
+<details><summary>मूलम्</summary>
+
+बुद्धिरष्टविधा जाता सत्त्वमुख्या गुणात्मिका । धर्मो ज्ञानञ्च वैराग्यमैश्वर्यमिति तत्त्वतः॥२१॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+28. People cast away what is without savor and accept the juice or essence. The Supreme Self is indeed the Rasa, the Essence, and His own nature is of the character of that Rasa. 29. That bliss is to be received, and the mind should embrace Him.
+</details>
+
+<details><summary>मूलम्</summary>
+
 ज्ञानरात्रे षष्ठोऽध्यायः 
 १. 
 विपरीतानि 
 चत्वारि त्वधर्माद्यमनुक्रमात् । 
-प्रद्युम्नो देवता तस्या जया देवीति संस्मृता ॥ २२ ॥ 
+प्रद्युम्नो देवता तस्या जया देवीति संस्मृता ॥ २२ ॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+This alone is proclaimed in scripture as the fruit of knowledge. 30. For practitioners of this kind, O twice-born one, the net of samsara that constitutes bondage immediately becomes loosened. There is no doubt about this. 31. Thus, O Brahman and treasure of austerity, I have explained in detail this knowledge in the form of the doctrine of creation, for the success of those who strive for final liberation. 32. Everything has been told at length. What else do you wish to hear? By the will of Vasudeva I shall tell it to you out of desire for your welfare. 33.
+</details>
+
+<details><summary>मूलम्</summary>
+
 । कद्रव्यस्फुरणकारिणी 
 हेतुरध्यवसायस्य 
-संशयोऽथ विपर्यासो निश्चयः स्मृतिरेव च ॥ २३ ॥ स्वाप इत्युच्यते बुद्धेर्लक्षणं वृत्तितो पृथक् । सात्त्विकाऽपि रजोवेगाद् राजसी तमसस्तथा ॥ २४ ॥ वेगात् तामसी विख्याता सुरासुरेषु वर्णनात् । प्राणो पञ्चविधो ज्ञेयः प्राणापानौ तु संश्रुतौ ॥ २५ ॥ 
+संशयोऽथ विपर्यासो निश्चयः स्मृतिरेव च ॥ २३ ॥ स्वाप इत्युच्यते बुद्धेर्लक्षणं वृत्तितो पृथक् । सात्त्विकाऽपि रजोवेगाद् राजसी तमसस्तथा ॥ २४ ॥ वेगात् तामसी विख्याता सुरासुरेषु वर्णनात् । प्राणो पञ्चविधो ज्ञेयः प्राणापानौ तु संश्रुतौ ॥ २५ ॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+You alone are a devotee of Hari who ranges throughout the three worlds, guiding people upon the path by means of Pancharatric knowledge. 34. This greatly fruitful knowledge has been given to a worthy recipient such as you. It will surely serve the welfare of all the worlds. 35.
+</details>
+
+<details><summary>मूलम्</summary>
+
 व्यष्टिसमष्टिभेदतः । 
 व्यानोदानसमानाख्या 
 समष्ट्याख्योऽनिरुद्धस्तु प्रधानस्तत्र 
-कथ्यते ॥ २६ ॥ 
+कथ्यते ॥ २६ ॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+Therefore ask, Narada, whatever should be told and even what is ordinarily not to be told.
+</details>
+
+<details><summary>मूलम्</summary>
+
 वर्णिता । 
 मायेति देवी विख्याता चातुर्व्यूहेषु 
-॥ 
-प्राणः प्रयतनाख्येन कार्येण परमात्मना ॥ २७ ॥ आदिष्टो विष्णुरूपोऽसौ देहेऽस्मिन् पञ्चधा स्थितः । हृदि प्राणो गुदेऽपानो व्यानः सर्वशरीरगः ॥ २८ ॥ 
+॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+I shall explain everything to you;
+</details>
+
+<details><summary>मूलम्</summary>
+
+प्राणः प्रयतनाख्येन कार्येण परमात्मना ॥ २७ ॥ आदिष्टो विष्णुरूपोऽसौ देहेऽस्मिन् पञ्चधा स्थितः । हृदि प्राणो गुदेऽपानो व्यानः सर्वशरीरगः ॥ २८ ॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+I am pleased, O best of knowers."
+</details>
+
+<details><summary>मूलम्</summary>
+
 उदानः कण्ठदेशस्थः समानो नाभिमण्डले । 
 शक्तिरूपा इमे प्राणाः परस्य 
-परमात्मनः ॥ २९ ॥ 
+परमात्मनः ॥ २९ ॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+Thus ends Chapter Eight, entitled "Description of Dissolution
+</details>
+
+<details><summary>मूलम्</summary>
+
 एभिरेवानिरुद्धाख्यः सृष्टिकार्येऽत्र 
 तिष्ठति । 
-परमेष्ठी पुमान् विश्वो निवृत्ति (त्ति: ?) परसंज्ञितः ॥ ३० ॥ 
+परमेष्ठी पुमान् विश्वो निवृत्ति (त्ति: ?) परसंज्ञितः ॥ ३० ॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+and the Concluding Teaching on the Greatness of Knowledge,"
+</details>
+
+<details><summary>मूलम्</summary>
+
 पञ्चनामभिराख्यातः 
 पञ्चोपनिषदाख्यया । 
-वागीश्वरी क्रिया कीर्तिर्लक्ष्मी (क्ष्मी: ?) सृष्टिश्च पञ्चमी ॥ ३१ ॥ 
+वागीश्वरी क्रिया कीर्तिर्लक्ष्मी (क्ष्मी: ?) सृष्टिश्च पञ्चमी ॥ ३१ ॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+in the Jnanaratra of the Sankarshana Samhita of the Shri Narada Pancharatra.
+</details>
+
+<details><summary>मूलम्</summary>
+
 निर्मला शक्तयस्तेषां देवीरूपा अनुक्रमात् । 
 इत्थं प्राणादिभिः ख्यातं निगमे राजसं 
-महत् ॥ ३२ ॥ 
-संहरति प्रजाः ॥३३॥ 
+महत् ॥ ३२ ॥
+</details>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+END OF THE COMPLETE TRANSLATION
+</details>
+
+<details><summary>मूलम्</summary>
+
+संहरति प्रजाः ॥३३॥
+</details>
+
+<details><summary>मूलम्</summary>
+
 तामसः काल इत्युक्तो वैविध्यं भजते प्रभुः । 
 कालः सृजति भूतानि कालः 
 ४५ 
@@ -2245,28 +5799,69 @@ EPHOT
 सङ्कर्षणसंहिता 
 कालः सर्वेषु जागर्ति कालो हि दुरतिक्रमः । कालो विभजते सर्वं पुरुषार्थं 
 भूतं भव्यं भविष्यच्च सर्वं कालात् 
-परापरम् ॥३४॥ 
+परापरम् ॥३४॥
+</details>
+
+<details><summary>मूलम्</summary>
+
 प्रवर्तते । 
-कालोऽयं परमाण्वादिः परार्धान्तो विभज्यते ॥ ३५ ॥ 
+कालोऽयं परमाण्वादिः परार्धान्तो विभज्यते ॥ ३५ ॥
+</details>
+
+<details><summary>मूलम्</summary>
+
 ग्रहनक्षत्रराशीनां 
 गतिरावृत्तिलक्षणः । 
-कालो बहुविधोऽनन्तो बहुधा सम्प्रवर्तते ॥३६ ॥ सङ्कर्षणाधिष्ठितः कालः कीर्तिशक्त्या समन्वितः । अयने ऋतवो मासाः पक्षाश्च तिथयस्तथा ॥ ३७ ॥ 
-सवनानि तथा यामा मुहूर्ता नाड्य एव च । कलाश्च विनाड्यश्च स्थूलोऽयं परिगण्यते ॥ ३८ ॥ ॥३८॥ 
-अण्वादिसूक्ष्मरूपोऽसौ तामसं तन्महत्स्मृतम् । महत्तत्त्वस्य विस्तार : सृष्टौ सम्यङ् मयेरितः ॥ ३९ ॥ द्वितीयं पर्व विख्यातं सर्गेऽस्मिन् मुनिपुङ्गव ! । महत्तत्त्वाद् विकुर्वाणादिच्छया परमात्मनः ॥ ४० ॥ 
+कालो बहुविधोऽनन्तो बहुधा सम्प्रवर्तते ॥३६ ॥ सङ्कर्षणाधिष्ठितः कालः कीर्तिशक्त्या समन्वितः । अयने ऋतवो मासाः पक्षाश्च तिथयस्तथा ॥ ३७ ॥
+</details>
+
+<details><summary>मूलम्</summary>
+
+सवनानि तथा यामा मुहूर्ता नाड्य एव च । कलाश्च विनाड्यश्च स्थूलोऽयं परिगण्यते ॥ ३८ ॥ ॥३८॥
+</details>
+
+<details><summary>मूलम्</summary>
+
+अण्वादिसूक्ष्मरूपोऽसौ तामसं तन्महत्स्मृतम् । महत्तत्त्वस्य विस्तार : सृष्टौ सम्यङ् मयेरितः ॥ ३९ ॥ द्वितीयं पर्व विख्यातं सर्गेऽस्मिन् मुनिपुङ्गव ! । महत्तत्त्वाद् विकुर्वाणादिच्छया परमात्मनः ॥ ४० ॥
+</details>
+
+<details><summary>मूलम्</summary>
+
 ESP 
-अहङ्कारस्त्रिधा जातः सात्त्विकादिविभेदतः । मनसश्चेन्द्रियाणाञ्च भूतानां खलु कारण: ( णम् ? ) ॥४१॥ 
+अहङ्कारस्त्रिधा जातः सात्त्विकादिविभेदतः । मनसश्चेन्द्रियाणाञ्च भूतानां खलु कारण: ( णम् ? ) ॥४१॥
+</details>
+
+<details><summary>मूलम्</summary>
+
 सहस्रशिरसः साक्षाद् यमनन्तं 
 प्रचक्षते । 
 । 
 सङ्कर्षणप्रधानोऽसौ 
-भूतेन्द्रियमनोमयः ॥४२ ॥ 
+भूतेन्द्रियमनोमयः ॥४२ ॥
+</details>
+
+<details><summary>मूलम्</summary>
+
 शान्तघोरविमूढात्मा जगत्सृष्टौ 
-नियामकः ॥ ४३ ॥ 
-॥ 
+नियामकः ॥ ४३ ॥
+</details>
+
+</details>
+
+॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
 अभून्मुने! । उ 
 कर्तृत्वं कारणत्वञ्च कार्यत्वञ्चेति लक्षणम् । । 
 वैकारिकाद् अहङ्कारान्मनस्तत्त्वम् 
-यत्सङ्कल्पविकल्पाभ्यां वर्तते कामनाप्रदम् ॥ ४४ ॥ 
+यत्सङ्कल्पविकल्पाभ्यां वर्तते कामनाप्रदम् ॥ ४४ ॥
+</details>
+
+<details><summary>मूलम्</summary>
+
 नमसश्चेन्द्रियाणाञ्च इति क । 
 १. 
 २. 
@@ -2274,24 +5869,52 @@ ESP
 ज्ञानरात्रे षष्ठोऽध्यायः 
 यद्विदुरनिरुद्धाख्यम् 
 इन्द्रियाणामधीश्वरम् । 
-शारदेन्दु (न्दी ? ) वरश्यामं योगिनां सिद्धिदं प्रभु ॥ ४५ ॥ मन एव मनुष्याणां कारणं जन्ममोक्षयोः । मनःसृष्टौ रता अज्ञा: मनोजालान्विताः जनाः ॥४६ ॥ मोहपाशेन बद्धत्वात् संसरन्ति मुहुर्मुहुः । मनोजयस्तु मोक्षो वै मनः सृष्टौ तु साधनम् ॥ ४७ ॥ इन्द्रियाणामधिदेवाः जाता वैकारिकात्तथा । तैजसात् खल्वहङ्कारादिन्द्रियाण्यभु (भ?) वन् खलु ॥ ४८ ॥ क्रियाज्ञानविभेदेन प्राणिनां साधनानि वै । प्राणस्य हि क्रियाशक्तिर्बुद्धेर्विज्ञानशक्तिता ॥ ४९ ॥ 
+शारदेन्दु (न्दी ? ) वरश्यामं योगिनां सिद्धिदं प्रभु ॥ ४५ ॥ मन एव मनुष्याणां कारणं जन्ममोक्षयोः । मनःसृष्टौ रता अज्ञा: मनोजालान्विताः जनाः ॥४६ ॥ मोहपाशेन बद्धत्वात् संसरन्ति मुहुर्मुहुः । मनोजयस्तु मोक्षो वै मनः सृष्टौ तु साधनम् ॥ ४७ ॥ इन्द्रियाणामधिदेवाः जाता वैकारिकात्तथा । तैजसात् खल्वहङ्कारादिन्द्रियाण्यभु (भ?) वन् खलु ॥ ४८ ॥ क्रियाज्ञानविभेदेन प्राणिनां साधनानि वै । प्राणस्य हि क्रियाशक्तिर्बुद्धेर्विज्ञानशक्तिता ॥ ४९ ॥
+</details>
+
+<details><summary>मूलम्</summary>
+
 कर्मेन्द्रियाण्यधिष्ठाय कर्तव्येषु प्रवर्तते । 
 बुद्धीन्द्रियाण्यधिष्ठाय 
 विषयेषु 
-प्रवर्तते ॥ ५० ॥ 
+प्रवर्तते ॥ ५० ॥
+</details>
+
+<details><summary>मूलम्</summary>
+
 श्रोत्रत्वग्रसनाघ्राणनेत्राणि 
 पञ्च 
 नारद! | 
-शृणु ॥ ५१ ॥ 
+शृणु ॥ ५१ ॥
+</details>
+
+<details><summary>मूलम्</summary>
+
 ज्ञानेन्द्रियाणि भेदेन कर्मेन्द्रियाण्यथ 
-वाक्पाणिपादरूपाणि पायूपस्थात्मकानि च। वायुवत् सूक्ष्मरूपाणि दुर्जेयानि विपश्चिताम् ॥५२॥ 
-तामसाच्च विकुर्वाणाद् भगवच्छक्तिचोदितात् । शब्दमात्रमभूत्तस्मान्नभो जातं तु शब्दगम् ॥५३॥ 
+वाक्पाणिपादरूपाणि पायूपस्थात्मकानि च। वायुवत् सूक्ष्मरूपाणि दुर्जेयानि विपश्चिताम् ॥५२॥
+</details>
+
+<details><summary>मूलम्</summary>
+
+तामसाच्च विकुर्वाणाद् भगवच्छक्तिचोदितात् । शब्दमात्रमभूत्तस्मान्नभो जातं तु शब्दगम् ॥५३॥
+</details>
+
+<details><summary>मूलम्</summary>
+
 नभसः स्पर्शतन्मात्रं तस्माद् वायुः समुद्भू (भू ? ) तः । 
 स्पर्शगुणश्च 
-त्वग्ग्राह्यस्तस्मात्परात्मनोदनात् ॥५४॥ 
+त्वग्ग्राह्यस्तस्मात्परात्मनोदनात् ॥५४॥
+</details>
+
+<details><summary>मूलम्</summary>
+
 रूपमात्रं 
 समुत्पन्नं रूपतन्मात्रतोऽनलः । 
-रूपी प्रतिष्ठितो नेत्रे तस्माद् देवेन प्रेरितम् ॥५५ ॥ 
+रूपी प्रतिष्ठितो नेत्रे तस्माद् देवेन प्रेरितम् ॥५५ ॥
+</details>
+
+<details><summary>मूलम्</summary>
+
 १. 
 मनोजालान्तिाः इति क । 
 २. 
@@ -2301,49 +5924,117 @@ ESP
 सङ्कर्षणसंहिता 
 रसतन्मात्रमुत्पन्नं 
 जलं रसनाग्राहकम्। 
-तस्माच्चैव विकुर्वाणाद्' वासुदेवेच्छयाऽ (प्य?) भूत् ॥ ५६ ॥ 
+तस्माच्चैव विकुर्वाणाद्' वासुदेवेच्छयाऽ (प्य?) भूत् ॥ ५६ ॥
+</details>
+
+<details><summary>मूलम्</summary>
+
 गन्धं बहुविधं ब्रह्मन् तस्माद् भूमिस्त्वजायत । 
 THE 
-घ्राणग्राह्या मनुष्याणां मोक्षैकफलदा मता ॥ ५७ ॥ 
+घ्राणग्राह्या मनुष्याणां मोक्षैकफलदा मता ॥ ५७ ॥
+</details>
+
+<details><summary>मूलम्</summary>
+
 आहङ्कारिकवर्गोऽयं 
 सङ्कर्षणप्रधानकः । 
-तृतीयं पर्व इत्युक्तं सर्गे प्राधानिके मुने ॥ ५८ ॥ 
+तृतीयं पर्व इत्युक्तं सर्गे प्राधानिके मुने ॥ ५८ ॥
+</details>
+
+<details><summary>मूलम्</summary>
+
 मनसेन्द्रियभूतैश्च 
 देवताप्राणबुद्धिभिः । 
 भगवत्प्रेरणां 
-प्राप्तैरण्डमुत्पादितं महत् ॥५९ ॥ 
+प्राप्तैरण्डमुत्पादितं महत् ॥५९ ॥
+</details>
+
+<details><summary>मूलम्</summary>
+
 १. 
 200 
 २. 
-बृंहणत्वात् तु ब्रह्माख्यं ब्रह्माण्डाभिधया मतम् । वर्षाणां तु सहस्रान्ते तदण्डमुदकेशयम् ॥६०॥ सङ्कर्षणोऽभिनत् सद्यो वासुदेवेन प्रेरितः । अनिरुद्धात्मना देवः निर्भिद्याण्डं विनिर्गतः ॥ ६१ ॥ 
-तज्जले शयनं चक्रेऽनिरुद्धो रमया सह । शेषार्णवशयो देवः प्रसिद्धो जगति ( ती ?) तले ॥६२॥ 
-सहस्रशीर्षः सहस्राक्षः सहस्रपाणिपात्प्रभुः । यस्येहावयवैर्लोकान् कल्पयन्ति विपश्चितः ॥ ६३ ॥ कट्यादिभिरधः सप्त सप्तोर्ध्वं जघनादिभिः । पुरुषस्याननं ब्रह्म बाहू क्षत्रं परात्मनः ॥६४॥ वैश्य ऊर्वोर्वासुदेवात् पद्भ्यां शूद्रोऽभ्यजायत । भूर्लोकः स्वीकृत: पद्भ्यां भुवर्लोकोऽस्य नाभितः ॥ ६५ ॥ 
-स्वर्लोकस्तु हृदा ज्ञेय उरसाऽजायत महः । ग्रीवायां जनलोकश्च स्तनद्वयात् तपस्तथा ॥ ६६ ॥ 
+बृंहणत्वात् तु ब्रह्माख्यं ब्रह्माण्डाभिधया मतम् । वर्षाणां तु सहस्रान्ते तदण्डमुदकेशयम् ॥६०॥ सङ्कर्षणोऽभिनत् सद्यो वासुदेवेन प्रेरितः । अनिरुद्धात्मना देवः निर्भिद्याण्डं विनिर्गतः ॥ ६१ ॥
+</details>
+
+<details><summary>मूलम्</summary>
+
+तज्जले शयनं चक्रेऽनिरुद्धो रमया सह । शेषार्णवशयो देवः प्रसिद्धो जगति ( ती ?) तले ॥६२॥
+</details>
+
+<details><summary>मूलम्</summary>
+
+सहस्रशीर्षः सहस्राक्षः सहस्रपाणिपात्प्रभुः । यस्येहावयवैर्लोकान् कल्पयन्ति विपश्चितः ॥ ६३ ॥ कट्यादिभिरधः सप्त सप्तोर्ध्वं जघनादिभिः । पुरुषस्याननं ब्रह्म बाहू क्षत्रं परात्मनः ॥६४॥ वैश्य ऊर्वोर्वासुदेवात् पद्भ्यां शूद्रोऽभ्यजायत । भूर्लोकः स्वीकृत: पद्भ्यां भुवर्लोकोऽस्य नाभितः ॥ ६५ ॥
+</details>
+
+<details><summary>मूलम्</summary>
+
+स्वर्लोकस्तु हृदा ज्ञेय उरसाऽजायत महः । ग्रीवायां जनलोकश्च स्तनद्वयात् तपस्तथा ॥ ६६ ॥
+</details>
+
+<details><summary>मूलम्</summary>
+
 विर्कुवाणाद् इति क । 
 अधोरेखायुक्तोभागः ख-मातृकायामेवोपलभ्यते । 
 ज्ञानरात्रे षष्ठोऽध्यायः 
 मूर्ध्ना सत्याख्यलोकोऽयं ब्रह्मलोकः सनातनः । कट्यामतलमुत्पन्नमूरुभ्यां 
-वितलं प्रभोः ॥६७॥ 
-जानुभ्यां सुतलं विद्धि जङ्घाभ्यां तु तलातलम् । महातलं तु गुल्फाभ्यां प्रपदाभ्यां रसातलम् ॥६८॥ 
-पादतले तु पातालं कल्पितं शास्त्रवेदिभिः । अग्न्यादयश्च सञ्जाता ब्रह्माण्डस्थितिकारकाः॥६९॥ 
+वितलं प्रभोः ॥६७॥
+</details>
+
+<details><summary>मूलम्</summary>
+
+जानुभ्यां सुतलं विद्धि जङ्घाभ्यां तु तलातलम् । महातलं तु गुल्फाभ्यां प्रपदाभ्यां रसातलम् ॥६८॥
+</details>
+
+<details><summary>मूलम्</summary>
+
+पादतले तु पातालं कल्पितं शास्त्रवेदिभिः । अग्न्यादयश्च सञ्जाता ब्रह्माण्डस्थितिकारकाः॥६९॥
+</details>
+
+<details><summary>मूलम्</summary>
+
 अग्निश्च मुखतो जातः पादतोऽजायत मही । 
 ४९ 
 वायुर्निःश्वासतो ब्रह्मन् ! 
-हृदयादन्तरीक्षकम् ॥७० ॥ 
+हृदयादन्तरीक्षकम् ॥७० ॥
+</details>
+
+<details><summary>मूलम्</summary>
+
 चक्षुर्भ्यां रविरुत्पन्नश्चन्द्रमाः मनसस्तथा । 
-यत्किञ्चिद् दृश्यते भूम्यां स्थावरं जङ्गमं तथा ॥ ७१ ॥ 
+यत्किञ्चिद् दृश्यते भूम्यां स्थावरं जङ्गमं तथा ॥ ७१ ॥
+</details>
+
+<details><summary>मूलम्</summary>
+
 सर्वं तस्मात् समुत्पन्नं पुरुषान्नाऽत्र 
 अधिभूतमधिदैवमध्यात्ममिति 
 संशयः । 
-नारद ! ॥ ७२ ॥ 
+नारद ! ॥ ७२ ॥
+</details>
+
+<details><summary>मूलम्</summary>
+
 एतदेवानुजानीहि देवस्य परमात्मनः। 
-चरित्रं कीर्तितव्यं तत् श्रोतव्यञ्च पुनः पुनः ॥ ७३ ॥ 
+चरित्रं कीर्तितव्यं तत् श्रोतव्यञ्च पुनः पुनः ॥ ७३ ॥
+</details>
+
+<details><summary>मूलम्</summary>
+
 चतुर्थं पर्व इत्युक्तं 
 क्षीरशायि 
 तपोनिधे ! 
 ! 
-सर्गः शुद्धेतरः ख्यातो जडः प्राधानिको मया ॥ ७४ ॥ 
-वासुदेवेच्छया विप्र ! किं भूयः श्रोतुमिच्छसि । श्रोतारमुपसङ्गम्य त्वादृशं गोप्यमत्र किम् ॥ ७५ ॥ 
+सर्गः शुद्धेतरः ख्यातो जडः प्राधानिको मया ॥ ७४ ॥
+</details>
+
+<details><summary>मूलम्</summary>
+
+वासुदेवेच्छया विप्र ! किं भूयः श्रोतुमिच्छसि । श्रोतारमुपसङ्गम्य त्वादृशं गोप्यमत्र किम् ॥ ७५ ॥
+</details>
+
+<details><summary>मूलम्</summary>
+
 इति श्रीनारदपञ्चरात्रे सङ्कर्षणसंहितायां ज्ञानरात्रे शुद्धेतरसृष्टिवर्णननामा 
 पर्वमित्युक्तं इति क । 
 षष्ठोऽध्यायः । 
@@ -2351,79 +6042,179 @@ THE
 تهم نه 
 २. 
 १. 
-॥ 
+॥
+</details>
+
+<details><summary>मूलम्</summary>
+
 सङ्कर्षणसंहिता 
 नारदः 
 ज्ञानरात्रे सप्तमोऽध्यायः 
-नमस्ते ज्ञानरूपाय हलिने शास्त्ररूपिणे । सृष्टिसर्गं विदित्वैतत् तृप्तिर्मे नास्ति लाङ्गलिन् ! ॥ १ ॥ ज्ञानं मोक्षप्रदं दिव्यं वासुदेवात्मकं श्रुतम् । सर्गात्मके चरित्रेऽस्मिन् आशङ्कां त्वमपाकुरु । सन्तोषय जिज्ञासां प्रार्थयामि पुनः पुनः ॥ २ ॥ शुद्धे शुद्धेतरे सर्गे को भेदस्तन्निरूपय । अचित्सर्गो यथा ज्ञातः चित्सर्गञ्च निशामय ॥ ३ ॥ अध्यात्मादित्रयञ्चैव विशेषेण निबोध मे। त्वं हि शास्त्रार्थद्रष्टा नः' शङ्काछेत्तासि साम्प्रतम् ॥ ४॥ 
+नमस्ते ज्ञानरूपाय हलिने शास्त्ररूपिणे । सृष्टिसर्गं विदित्वैतत् तृप्तिर्मे नास्ति लाङ्गलिन् ! ॥ १ ॥ ज्ञानं मोक्षप्रदं दिव्यं वासुदेवात्मकं श्रुतम् । सर्गात्मके चरित्रेऽस्मिन् आशङ्कां त्वमपाकुरु । सन्तोषय जिज्ञासां प्रार्थयामि पुनः पुनः ॥ २ ॥ शुद्धे शुद्धेतरे सर्गे को भेदस्तन्निरूपय । अचित्सर्गो यथा ज्ञातः चित्सर्गञ्च निशामय ॥ ३ ॥ अध्यात्मादित्रयञ्चैव विशेषेण निबोध मे। त्वं हि शास्त्रार्थद्रष्टा नः' शङ्काछेत्तासि साम्प्रतम् ॥ ४॥
+</details>
+
+<details><summary>मूलम्</summary>
+
 सङ्कर्षण: कॉफि 
 वासुदेवात्मके शुद्धे वर्णनादीश्वरस्यात्र 
 व्यूहवैभववर्णने । 
 दिव्यं 
-तत्खलु नारद ! ॥ ५ ॥ 
+तत्खलु नारद ! ॥ ५ ॥
+</details>
+
+<details><summary>मूलम्</summary>
+
 वासुदेवप्रवेशेन निर्गुणं वा 
 प्रपठ्यते । 
-नास्ति सर्गेऽत्र मालिन्यं शुद्धसत्त्वं निगद्यते ॥ ६ ॥ 
+नास्ति सर्गेऽत्र मालिन्यं शुद्धसत्त्वं निगद्यते ॥ ६ ॥
+</details>
+
+<details><summary>मूलम्</summary>
+
 शुद्धसृष्टिस्वरूपेण वेद्यं तत् तपसांनिधे ! | 
-तद्भिन्ना प्राकृतिकी सृष्टिः यत्र ब्रह्माण्डसर्जनम् ॥ ७ ॥ 
+तद्भिन्ना प्राकृतिकी सृष्टिः यत्र ब्रह्माण्डसर्जनम् ॥ ७ ॥
+</details>
+
+<details><summary>मूलम्</summary>
+
 १. 
 शास्त्रार्थदृश्वानः इति क ख । 
 २. 
 वर्णदीश्वरस्यात्र इति क । 
 ३. 
 निरूप्यते इति ख ।ज्ञानरात्रे सप्तमोऽध्यायः 
-त्रैगुण्यात् प्राकृतिकत्वात् शुद्धेतरत्वेन गम्यते । किंवा देवाप्सर: सिद्धचारणकिन्नरात्मनाम् ॥ ८ ॥ पिशाचोरग- गन्धर्व-यक्ष- मानुष- रक्षसाम् । सृष्टि: चिदन्वयात् ख्याता चित्सृष्टिरपि नारद ! ॥ ९ ॥ अविद्यावेष्टितत्वाच्च देवादीनां महात्मनाम् । शुद्धेतरत्वेन विज्ञेयाऽन्तः सत्त्वेऽपि परात्मनः ॥ १० ॥ 
+त्रैगुण्यात् प्राकृतिकत्वात् शुद्धेतरत्वेन गम्यते । किंवा देवाप्सर: सिद्धचारणकिन्नरात्मनाम् ॥ ८ ॥ पिशाचोरग- गन्धर्व-यक्ष- मानुष- रक्षसाम् । सृष्टि: चिदन्वयात् ख्याता चित्सृष्टिरपि नारद ! ॥ ९ ॥ अविद्यावेष्टितत्वाच्च देवादीनां महात्मनाम् । शुद्धेतरत्वेन विज्ञेयाऽन्तः सत्त्वेऽपि परात्मनः ॥ १० ॥
+</details>
+
+<details><summary>मूलम्</summary>
+
 चिदचित्सृष्टिजिज्ञासां विशेषाच्छामयामि ते । 
 प्रकृतिपुंस 
-आरभ्यानिरुद्धात्मरूपान्मुने! ॥११॥ 
+आरभ्यानिरुद्धात्मरूपान्मुने! ॥११॥
+</details>
+
+<details><summary>मूलम्</summary>
+
 नारायणो यः क्षीराब्धौ शेते तद्विदितं त्वया । ब्रह्माण्डसर्जने युक्तो ब्रह्माण्डाधिपतिः पुमान् ॥१२ ॥ तावत्पर्यन्त आख्यातः 
-आख्यातः सर्गः पर्वचतुष्टये । चिदन्वयेऽपि सर्गेऽस्मिन् प्राकृताख्ये विदांवर ! ॥ १३ ॥ 
+आख्यातः सर्गः पर्वचतुष्टये । चिदन्वयेऽपि सर्गेऽस्मिन् प्राकृताख्ये विदांवर ! ॥ १३ ॥
+</details>
+
+<details><summary>मूलम्</summary>
+
 जडसर्जनमुख्यत्वादचित्सृष्टिस्तु 
 । । 
 भण्यते । 
-वक्ष्ये चित्सृष्टिरूपं त्वामधुना मुनिसत्तम ! ॥ १४ ॥ 
-साहङ्कारेन्द्रिय-प्राण- भूत- बुद्धि- मनोयुतः । वैराजपुरुषः सृष्टः प्रथमो विश्वधृक् प्रभुः ॥१५ ॥ 
+वक्ष्ये चित्सृष्टिरूपं त्वामधुना मुनिसत्तम ! ॥ १४ ॥
+</details>
+
+<details><summary>मूलम्</summary>
+
+साहङ्कारेन्द्रिय-प्राण- भूत- बुद्धि- मनोयुतः । वैराजपुरुषः सृष्टः प्रथमो विश्वधृक् प्रभुः ॥१५ ॥
+</details>
+
+<details><summary>मूलम्</summary>
+
 ५१ 
 नाभिरन्ध्रात्मके क्षेत्रे तस्य 
 विष्णुसमीहया । 
 सहस्रार्कप्रतीकाशः 
-सहस्रचन्द्रकेसरः ॥१६॥ 
+सहस्रचन्द्रकेसरः ॥१६॥
+</details>
+
+<details><summary>मूलम्</summary>
+
 सहस्रानलगर्भश्च 
 हेमनालो 
 महाप्रभः । 
 पद्मकोशो महान् जात: कालेन 
 तेजसा सलिलं स्वेन द्योतयन् 
 संसाराङ्कुरपद्मेऽस्मिन् प्रविवेश 
-प्रतिबोधितः ॥१७॥ 
+प्रतिबोधितः ॥१७॥
+</details>
+
+<details><summary>मूलम्</summary>
+
 यादसांपतेः । 
-परात्परः ॥ १८ ॥ 
+परात्परः ॥ १८ ॥
+</details>
+
+<details><summary>मूलम्</summary>
+
 ५२ 
 सङ्कर्षणसंहिता 
-स्वान्तर्यमनशक्त्या स तस्मिन् जज्ञे चतुर्मुखम् । जगतां प्रभवमाद्यं जनकं सर्वदेहिनाम् ॥१९॥ 
+स्वान्तर्यमनशक्त्या स तस्मिन् जज्ञे चतुर्मुखम् । जगतां प्रभवमाद्यं जनकं सर्वदेहिनाम् ॥१९॥
+</details>
+
+<details><summary>मूलम्</summary>
+
 कर्णिकायां स्थितो ब्रह्मा विरञ्चि: विश्वसृट् पुमान् । 
 नारद ! राजसो 
-धाताऽम्बुरोहदलासने ॥२०॥ 
-एकलो न सुखं लेभे द्यावाभूमी विलोकयन् । कोऽहं ?कस्मात् ? कदा जात: ? किंकार्यमिति चिन्तयन् ॥ २१ ॥ 
+धाताऽम्बुरोहदलासने ॥२०॥
+</details>
+
+<details><summary>मूलम्</summary>
+
+एकलो न सुखं लेभे द्यावाभूमी विलोकयन् । कोऽहं ?कस्मात् ? कदा जात: ? किंकार्यमिति चिन्तयन् ॥ २१ ॥
+</details>
+
+<details><summary>मूलम्</summary>
+
 । 
-अधस्तादासनस्यात्र भाव्यं किञ्चिद्विचारयन् । अब्जनाले चचालासौ शतं दिव्यं तु वत्सरम् ॥२२॥ 
+अधस्तादासनस्यात्र भाव्यं किञ्चिद्विचारयन् । अब्जनाले चचालासौ शतं दिव्यं तु वत्सरम् ॥२२॥
+</details>
+
+<details><summary>मूलम्</summary>
+
 नान्तं लेभे श्रमं प्राप्तः प्रार्थयामास कारणम् । 
 अन्तःस्थितं परात्मानं 
-सबाष्पगद्गदगिरा ॥ २३ ॥ 
+सबाष्पगद्गदगिरा ॥ २३ ॥
+</details>
+
+<details><summary>मूलम्</summary>
+
 कालेन महताऽश्रावीत् तप:शब्दः (दं ?) पुनः पुनः । 
-॥२३॥ 
-लोकस्रष्टा तपश्चक्रे दिव्यं वर्षशतं मुने ! ॥ २४ ॥ 
+॥२३॥
+</details>
+
+<details><summary>मूलम्</summary>
+
+लोकस्रष्टा तपश्चक्रे दिव्यं वर्षशतं मुने ! ॥ २४ ॥
+</details>
+
+<details><summary>मूलम्</summary>
+
 आत्मन्यात्मानमावेश्य हृदि परं व्यचिन्तयन्। 
 तपसा 
-ह्येधमानेन प्राप्तवीर्यश्चतुर्मुखः ॥ २५ ॥ 
+ह्येधमानेन प्राप्तवीर्यश्चतुर्मुखः ॥ २५ ॥
+</details>
+
+<details><summary>मूलम्</summary>
+
 पद्मकोशं तदाविश्य 
 भगवत्कर्मचोदितः । 
-अण्डं ददर्श लोकेशस्त्रिधा चैवं द्विसप्तधा ॥ २६ ॥ 
+अण्डं ददर्श लोकेशस्त्रिधा चैवं द्विसप्तधा ॥ २६ ॥
+</details>
+
+<details><summary>मूलम्</summary>
+
 विज्ञाय निजमाहात्म्यं यदा यातः सगर्वताम् । 
-अस्मीति प्रत्ययं लब्ध्वा रजसा कलुषीकृतः ॥ २७ ॥ 
+अस्मीति प्रत्ययं लब्ध्वा रजसा कलुषीकृतः ॥ २७ ॥
+</details>
+
+<details><summary>मूलम्</summary>
+
 जगत्सर्गार्थमुद्युक्तः 
 करोमीत्यभिमानयुक् । 
-ससर्ज प्रथमं पापं तमोमोहादिकं ह्यजः ॥ २८ ॥ 
-दृष्ट्वा पापीयसीं योनिं सखेदं प्रार्थयत् प्रभुम् । प्रणष्टसत्त्वधर्मोऽहं न मेऽस्ति गतिरच्युत ! ॥ २९ ॥ 
+ससर्ज प्रथमं पापं तमोमोहादिकं ह्यजः ॥ २८ ॥
+</details>
+
+<details><summary>मूलम्</summary>
+
+दृष्ट्वा पापीयसीं योनिं सखेदं प्रार्थयत् प्रभुम् । प्रणष्टसत्त्वधर्मोऽहं न मेऽस्ति गतिरच्युत ! ॥ २९ ॥
+</details>
+
+<details><summary>मूलम्</summary>
+
 अधोरेखायुक्त एकोनविंशतिविंशतिश्लोकस्थभागः ख-मातृकायामेवोपलभ्यते । पतश्चक्रे इति क । 
 تهم فيه 
 २. 
@@ -2431,21 +6222,49 @@ THE
 ज्ञानरात्रे सप्तमोऽध्यायः 
 १. 
 २. 
-पाहि पाहीत्यभीक्ष्णं स अत्यार्तश्च यदाऽभवत् । तदा शान्तरजो ब्रह्मा सत्त्वैकगतमानसः ॥३०॥ 
+पाहि पाहीत्यभीक्ष्णं स अत्यार्तश्च यदाऽभवत् । तदा शान्तरजो ब्रह्मा सत्त्वैकगतमानसः ॥३०॥
+</details>
+
+<details><summary>मूलम्</summary>
+
 । 
-धाता सर्गार्थमुद्युक्तो वासुदेवसमीरया । भगवद्ध्यानपूतेन मनसाऽन्यत् ततोऽसृजत् ॥३१॥ 
+धाता सर्गार्थमुद्युक्तो वासुदेवसमीरया । भगवद्ध्यानपूतेन मनसाऽन्यत् ततोऽसृजत् ॥३१॥
+</details>
+
+<details><summary>मूलम्</summary>
+
 सनकं च सनन्दञ्च 
 सनत्कुमारञ्च 
 मुनीन् 
 सनातनमथात्मभूः । 
-वासुदेवैकमानसान् ॥३२॥ 
-तान् जगाद स्वभूः पुत्रान् प्रजाः सृजत पुत्रकाः । तन्नैच्छन् मोक्षधर्माणो निष्क्रिया ऊर्ध्वरेतसः ॥ ३३ ॥ 
+वासुदेवैकमानसान् ॥३२॥
+</details>
+
+<details><summary>मूलम्</summary>
+
+तान् जगाद स्वभूः पुत्रान् प्रजाः सृजत पुत्रकाः । तन्नैच्छन् मोक्षधर्माणो निष्क्रिया ऊर्ध्वरेतसः ॥ ३३ ॥
+</details>
+
+<details><summary>मूलम्</summary>
+
 स्वसुतैरेवमाख्यातः 
 प्रत्याख्यातश्चतुर्मुखः । 
-क्रुद्धः पुत्रान् नियन्तुं स प्रायतत पितामहः ॥३४॥ 
-क्रोधात् तामसवेगात्मा ससर्ज नीललोहित: (तम् ? ) । कुमारो रुरुदे सद्यो देवतानां तु पूर्वजः ॥ ३५ ॥ माऽरोदीस्त्वं सुरश्रेष्ठ! रुद्राख्यो रोदनाद् भुवि । प्रथिष्ये व्याहरन् ब्रह्मा स्थानानि दत्तवान् प्रभुः ॥३६ ॥ 
+क्रुद्धः पुत्रान् नियन्तुं स प्रायतत पितामहः ॥३४॥
+</details>
+
+<details><summary>मूलम्</summary>
+
+क्रोधात् तामसवेगात्मा ससर्ज नीललोहित: (तम् ? ) । कुमारो रुरुदे सद्यो देवतानां तु पूर्वजः ॥ ३५ ॥ माऽरोदीस्त्वं सुरश्रेष्ठ! रुद्राख्यो रोदनाद् भुवि । प्रथिष्ये व्याहरन् ब्रह्मा स्थानानि दत्तवान् प्रभुः ॥३६ ॥
+</details>
+
+<details><summary>मूलम्</summary>
+
 नामानि शक्तियुक्तानि रुद्राय चाब्जसम्भवः । मन्युर्मनुर्महान् सोमो महान् शिव ऋतध्वजः ॥३७॥ उग्ररेता भवः कालो वामदेवो धृतव्रतः । 
-धीर्वृत्तिरुशनोमा च नियुत्सर्पिरिलाम्बिका ॥ ३८ ॥ इरावती सुधा दीक्षा रुद्राण्यो लोकमातरः । क्रोधात्मिका प्रजा तस्य जाता दुःखप्रदा भुवि ॥ ३९ ॥ विधाता तं तु संरुद्ध्यादिदेश तपसे तदा । तस्मादपि प्रजासृष्टिर्न जाता तु सुखावहा ॥ ४० ॥ 
+धीर्वृत्तिरुशनोमा च नियुत्सर्पिरिलाम्बिका ॥ ३८ ॥ इरावती सुधा दीक्षा रुद्राण्यो लोकमातरः । क्रोधात्मिका प्रजा तस्य जाता दुःखप्रदा भुवि ॥ ३९ ॥ विधाता तं तु संरुद्ध्यादिदेश तपसे तदा । तस्मादपि प्रजासृष्टिर्न जाता तु सुखावहा ॥ ४० ॥
+</details>
+
+<details><summary>मूलम्</summary>
+
 धीवृत्ति इति क । 
 सदा इति क । 
 ५३ 
@@ -2454,38 +6273,94 @@ THE
 ५४ 
 सङ्कर्षणसंहिता 
 पुनर्विचिन्तयन् ब्रह्मा लोकसन्तानहेतुकः । विधिरुत्पादयामास दशपुत्रान् 
-सुखावहान् ॥ ४१ ॥ 
+सुखावहान् ॥ ४१ ॥
+</details>
+
+<details><summary>मूलम्</summary>
+
 मरीचिरत्र्यङ्गिरसः पुलत्स्यः पुलहः 
 भृगुर्वशिष्ठो 
 दक्षश्च दशमस्त्वञ्च 
 क्रतुः । 
 1615 
-नारद ! ॥४२ ॥ 
-उत्सङ्गात् त्वां ससर्जासौ दक्षोऽङ्गुष्ठात् स्वयंभुवः । प्राणाद् वसिष्ठः सञ्जज्ञे भृगुस्त्वचि करात्क्रतुः ॥४३॥ 
+नारद ! ॥४२ ॥
+</details>
+
+<details><summary>मूलम्</summary>
+
+उत्सङ्गात् त्वां ससर्जासौ दक्षोऽङ्गुष्ठात् स्वयंभुवः । प्राणाद् वसिष्ठः सञ्जज्ञे भृगुस्त्वचि करात्क्रतुः ॥४३॥
+</details>
+
+<details><summary>मूलम्</summary>
+
 पुलहो नाभितो जात: पुलत्स्यः श्रोत्रयोर्ऋषिः अङ्गिरा मुखतोऽक्ष्णोऽत्रिर्मरीचिर्मनसोऽभवत् ॥ ४४ ॥ प्रजापतय एते हि सृष्टिसर्गस्य वर्धकाः । ऋषीणां भूरिवीर्याणामपि सृष्टिर्यथेच्छया ॥४५ ॥ नैव वृद्धिं गता तावत् चिन्तयामास नारद! | अहो अद्भुतमेतन्मे श्रमशीलस्य 
 न वर्धन्ते प्रजा नूनं दैवमत्र एवं विचारयतस्तस्य कस्य 
 यत्कायमिति प्रख्यातं ततो 
-नित्यदा ॥ ४६ ॥ 
+नित्यदा ॥ ४६ ॥
+</details>
+
+<details><summary>मूलम्</summary>
+
 विघातकम् 
 FIT 
-रूपमभूद् द्विधा ॥४७॥ 
+रूपमभूद् द्विधा ॥४७॥
+</details>
+
+<details><summary>मूलम्</summary>
+
 मिथुनमागतम् । 
-यस्तु तत्र पुमान् योऽभून्मनुः स्वायम्भुवः स्वराट् ॥ ४८ ॥ 
-स्त्री याssसीच्छतरूपाख्या महिष्यस्य महात्मनः । NE तदा मिथुनधर्मेण प्रजा ह्येधाम्बभूविरे ॥ ४९ ॥ चित्सृष्टिरेवमाख्याता तस्याः पारं न विद्यते । देवताः किन्नरा नागा दैत्याश्च दानव (वा ? ) स्तथा ॥ ५० ॥ 
-पशवः पक्षिणश्चैव लताः सरीसृपा द्रुमाः । मनुष्या ऋषयो जाता विवृद्धमभवद् जगत् ॥ ५१ ॥ 
+यस्तु तत्र पुमान् योऽभून्मनुः स्वायम्भुवः स्वराट् ॥ ४८ ॥
+</details>
+
+<details><summary>मूलम्</summary>
+
+स्त्री याssसीच्छतरूपाख्या महिष्यस्य महात्मनः । NE तदा मिथुनधर्मेण प्रजा ह्येधाम्बभूविरे ॥ ४९ ॥ चित्सृष्टिरेवमाख्याता तस्याः पारं न विद्यते । देवताः किन्नरा नागा दैत्याश्च दानव (वा ? ) स्तथा ॥ ५० ॥
+</details>
+
+<details><summary>मूलम्</summary>
+
+पशवः पक्षिणश्चैव लताः सरीसृपा द्रुमाः । मनुष्या ऋषयो जाता विवृद्धमभवद् जगत् ॥ ५१ ॥
+</details>
+
+<details><summary>मूलम्</summary>
+
 भृगुर्वसिष्ठो इति ख । 
 क:- ब्रह्मा, तस्येत्यर्थः । 
 ज्ञानरात्रे सप्तमोऽध्यायः 
 शुद्धा शुद्धेतरा सृष्टिराख्यातैवं हि नारद! | शुद्धेतराऽपि तत्रैवं चिदचिद्भेदतः 
-श्रुता ॥ ५२ ॥ 
+श्रुता ॥ ५२ ॥
+</details>
+
+<details><summary>मूलम्</summary>
+
 । 
-अध्यात्माऽधिभूतं विप्र तथाऽधिदैवमुच्यते । सृष्टिस्थानि हि तत्त्वानि विभज्यन्तेऽधिपूर्वके ॥५३ ॥ 
-अध्यात्मं परमं ब्रह्म विद्धि साधारणं सदा । ज्ञातव्यमधिदैवञ्च मूर्तिमान् ईश्वरो मुने ! ॥ ५४ ॥ स्वभावो जीवजन्तूनां स्थूलसूक्ष्मपरात्मकः । विज्ञेयो ह्यधिभूताख्य: सामान्यं सृष्टिमात्रग ( गम् ? ) ॥५५ ॥ 
+अध्यात्माऽधिभूतं विप्र तथाऽधिदैवमुच्यते । सृष्टिस्थानि हि तत्त्वानि विभज्यन्तेऽधिपूर्वके ॥५३ ॥
+</details>
+
+<details><summary>मूलम्</summary>
+
+अध्यात्मं परमं ब्रह्म विद्धि साधारणं सदा । ज्ञातव्यमधिदैवञ्च मूर्तिमान् ईश्वरो मुने ! ॥ ५४ ॥ स्वभावो जीवजन्तूनां स्थूलसूक्ष्मपरात्मकः । विज्ञेयो ह्यधिभूताख्य: सामान्यं सृष्टिमात्रग ( गम् ? ) ॥५५ ॥
+</details>
+
+<details><summary>मूलम्</summary>
+
 एतत् सर्वत्र विज्ञेयं तत्त्वाभ्यासार्थमिच्छुभिः । 
 सविशेषमथो वक्ष्ये 
-शृणुष्वैकाग्रमानसः ॥ ५६ ॥ 
-निस्तरङ्गं परं ब्रह्म शब्दब्रह्माक्षरं महत् । अध्यात्मं द्विज ! विज्ञेयं मन्त्रा ॐकारपूर्वकाः ॥ ५७ ॥ 
-अधिदैवत्यभावेन तस्मिन्नेव सदा स्थिताः । अधिभूतं तु बोद्धव्यं मातृका ः स्थूलदर्शनाः ॥ ५८ ॥ गुणषट्कयुतं दिव्यं शान्तमध्यात्मसंज्ञकम्। IFE ब्रह्म परं हि विज्ञेयं यत् परात्परतः स्थितम् ॥५९ ॥ उदितं चातुरात्म्यस्य मूलं तदधिदैवतम् । शक्तिव्यूहमसङ्ख्यं यन्निगमेषु वदन्ति तत् ॥ ६० ॥ 
+शृणुष्वैकाग्रमानसः ॥ ५६ ॥
+</details>
+
+<details><summary>मूलम्</summary>
+
+निस्तरङ्गं परं ब्रह्म शब्दब्रह्माक्षरं महत् । अध्यात्मं द्विज ! विज्ञेयं मन्त्रा ॐकारपूर्वकाः ॥ ५७ ॥
+</details>
+
+<details><summary>मूलम्</summary>
+
+अधिदैवत्यभावेन तस्मिन्नेव सदा स्थिताः । अधिभूतं तु बोद्धव्यं मातृका ः स्थूलदर्शनाः ॥ ५८ ॥ गुणषट्कयुतं दिव्यं शान्तमध्यात्मसंज्ञकम्। IFE ब्रह्म परं हि विज्ञेयं यत् परात्परतः स्थितम् ॥५९ ॥ उदितं चातुरात्म्यस्य मूलं तदधिदैवतम् । शक्तिव्यूहमसङ्ख्यं यन्निगमेषु वदन्ति तत् ॥ ६० ॥
+</details>
+
+<details><summary>मूलम्</summary>
+
 ५५ 
 २. 
 تم نه 
@@ -2493,29 +6368,65 @@ FIT
 तद्विशेषस्वरूपं तु 
 विज्ञेयमाधिभौतिकम् । 
 प्राणशक्तिस्तथाऽध्यात्मं 
-पुरुषश्चाधिदैवतः ॥ ६१ ॥ 
+पुरुषश्चाधिदैवतः ॥ ६१ ॥
+</details>
+
+<details><summary>मूलम्</summary>
+
 अधिभूतमपानाद्या अनला 
 विश्वधारकाः । 
-अध्यात्मं तु महत्तत्त्वं वासुदेवोऽधिदैवतः (तम् ? ) ॥६२ ॥ 
+अध्यात्मं तु महत्तत्त्वं वासुदेवोऽधिदैवतः (तम् ? ) ॥६२ ॥
+</details>
+
+<details><summary>मूलम्</summary>
+
 शान्तोदितवासुदेव: इति 
 अनिलाः इति ख। तदेवोचितम्, अपानादिप्राणानां निरूपणात् । 
 ५६ 
 सङ्कर्षणसंहिता 
-सत्त्वादित्रितयं ब्रह्मन् विषयमाधिभौतिकम् । इच्छाशक्तेः परत्वेन स्थितं ज्ञानबलद्वयम् ॥६३॥ 
+सत्त्वादित्रितयं ब्रह्मन् विषयमाधिभौतिकम् । इच्छाशक्तेः परत्वेन स्थितं ज्ञानबलद्वयम् ॥६३॥
+</details>
+
+<details><summary>मूलम्</summary>
+
 अध्यात्मं तु परिज्ञेयं परः सङ्कर्षणः प्रभुः । अधिदैवत्यरूपेण स्थितोऽनन्तः 
-सनातनः ॥ ६४ ॥ 
+सनातनः ॥ ६४ ॥
+</details>
+
+<details><summary>मूलम्</summary>
+
 त्रिविधोऽसावहङ्कारो ह्यधिभूतमवेहि तत् । द्वयमैश्वर्यवीर्याख्यमध्यात्मं विद्धि 
-विद्धि नारद ! ॥६५ ॥ क्रियाशक्तेस्तु दैवत्यं प्रद्युम्नः परमेश्वरः । अधिभूतं मतिर्ज्ञेयाऽष्टधा लोकोपकारिका ॥ ६६ ॥ पञ्चानामिन्द्रियाणां तु मनोऽध्यात्ममुदाहृतम् । कालात्मदैवतं विद्धि ह्यधिभूतं सुखादिकम् ॥६७॥ 
-पृथक्त्वेनेन्द्रियाण्याहु: स्वयमध्यात्मसञ्ज्ञया । दिगादिदेवतास्तेषां शब्दाद्या अधिदेवताः ॥६८॥ 
-अध्यात्मादित्रयं ज्ञात्वा विविच्य च पृथक् पृथक् । त्यक्त्वा भूतात्मसंबुद्धिमुपास्य दैवतं परम् ॥६९ ॥ आत्मन्येव यः सन्तुष्टस्तस्य कार्यं न विद्यते । देवर्षे ! संशयाः छिन्नास्तवात्र ब्रूहि साम्प्रतम् ॥७० ॥ 
+विद्धि नारद ! ॥६५ ॥ क्रियाशक्तेस्तु दैवत्यं प्रद्युम्नः परमेश्वरः । अधिभूतं मतिर्ज्ञेयाऽष्टधा लोकोपकारिका ॥ ६६ ॥ पञ्चानामिन्द्रियाणां तु मनोऽध्यात्ममुदाहृतम् । कालात्मदैवतं विद्धि ह्यधिभूतं सुखादिकम् ॥६७॥
+</details>
+
+<details><summary>मूलम्</summary>
+
+पृथक्त्वेनेन्द्रियाण्याहु: स्वयमध्यात्मसञ्ज्ञया । दिगादिदेवतास्तेषां शब्दाद्या अधिदेवताः ॥६८॥
+</details>
+
+<details><summary>मूलम्</summary>
+
+अध्यात्मादित्रयं ज्ञात्वा विविच्य च पृथक् पृथक् । त्यक्त्वा भूतात्मसंबुद्धिमुपास्य दैवतं परम् ॥६९ ॥ आत्मन्येव यः सन्तुष्टस्तस्य कार्यं न विद्यते । देवर्षे ! संशयाः छिन्नास्तवात्र ब्रूहि साम्प्रतम् ॥७० ॥
+</details>
+
+<details><summary>मूलम्</summary>
+
 नारदः 
 वैराजपुरुषे देहे 
 ख्याता 
 लोकाश्चतुर्दश । 
-तत्र के सन्ति देवेश ! शुद्धाः शुद्धेतरा नु किम् ( के ? ) ॥७१॥ 
+तत्र के सन्ति देवेश ! शुद्धाः शुद्धेतरा नु किम् ( के ? ) ॥७१॥
+</details>
+
+<details><summary>मूलम्</summary>
+
 नास्ति ते किञ्चिदज्ञातं तत्प्रदर्शय लाङ्गलिन् ! । 
 सङ्कर्षणः 
-भूर्लोको मृत्युलोकस्तु यत्र वसन्ति मानवाः ॥ ७२ ॥ 
+भूर्लोको मृत्युलोकस्तु यत्र वसन्ति मानवाः ॥ ७२ ॥
+</details>
+
+<details><summary>मूलम्</summary>
+
 १. 
 इत आरभ्य ७३ श्लोकपर्यन्तं ख-मातृकायामस्पष्टम् । 
 ज्ञानरात्रे सप्तमोऽध्यायः 
@@ -2524,88 +6435,225 @@ FIT
 राजसाः सन्ति देवास्तु चतुर्थे 
 पितरः संवसन्त्यत्र पञ्चमे 
 तपोनाम्नि तथा षष्ठे भृग्वादय 
-पाकशासनः ॥७३॥ 
+पाकशासनः ॥७३॥
+</details>
+
+<details><summary>मूलम्</summary>
+
 ह्यर्यमादयः । 
-जननामके ॥ ७४ ॥ 
+जननामके ॥ ७४ ॥
+</details>
+
+<details><summary>मूलम्</summary>
+
 ऋषिगणाः । 
-सप्तमे ब्रह्मलोके तु चतुर्मुखः सनातनः ॥७५॥ 
-मृत्युलोकादधस्तात् तु सप्तलोकास्तपोनिधे ! । अतले वितले चैव सुतले दितिपुत्रकाः ॥७६ ॥ 
+सप्तमे ब्रह्मलोके तु चतुर्मुखः सनातनः ॥७५॥
+</details>
+
+<details><summary>मूलम्</summary>
+
+मृत्युलोकादधस्तात् तु सप्तलोकास्तपोनिधे ! । अतले वितले चैव सुतले दितिपुत्रकाः ॥७६ ॥
+</details>
+
+<details><summary>मूलम्</summary>
+
 तलातले महातले रसातलेऽथ नारद ! | 
 निशाचरा वसन्त्यत्र 
-घोरा दुर्दर्शनास्तथा ॥ ७७ ॥ 
-अन्तिमे सप्तमे लोके सहस्रफणिमण्डितः । साक्षादनन्तरूपेण पातालशयन: प्रभुः ॥ ७८ ॥ 
+घोरा दुर्दर्शनास्तथा ॥ ७७ ॥
+</details>
+
+<details><summary>मूलम्</summary>
+
+अन्तिमे सप्तमे लोके सहस्रफणिमण्डितः । साक्षादनन्तरूपेण पातालशयन: प्रभुः ॥ ७८ ॥
+</details>
+
+<details><summary>मूलम्</summary>
+
 । 
-नागैः सह वसत्यत्र प्रभुः ब्रह्माण्डधारकः । एषां लोकनिवासिनामुत्पत्तिरपि नारद ! ॥७९॥ साक्षाच्चतुर्मुखाज्जाता पारम्पर्येण वा मुने! | इत्थं सृष्टिः समाख्याता ज्ञात्वा मुक्तिमवाप्स्यसि ॥८० ॥ 
+नागैः सह वसत्यत्र प्रभुः ब्रह्माण्डधारकः । एषां लोकनिवासिनामुत्पत्तिरपि नारद ! ॥७९॥ साक्षाच्चतुर्मुखाज्जाता पारम्पर्येण वा मुने! | इत्थं सृष्टिः समाख्याता ज्ञात्वा मुक्तिमवाप्स्यसि ॥८० ॥
+</details>
+
+<details><summary>मूलम्</summary>
+
 इति श्रीनारदपञ्चरात्रे सङ्कर्षणसंहितायां ज्ञानरात्रे शुद्धेतरसृष्टौ चित्सृष्टिनिरूपणनामा सप्तमोऽध्यायः । 
 ५७ 
 १. घोरादुर्दर्शनास्तथा इति क । 
 फ 
 सङ्कर्षणः 
 ज्ञानरात्रे ऽष्टमोऽध्यायः 
-सञ्चराद् विपरीतस्तु विज्ञेयः प्रतिसञ्चरः । नित्यो निमित्तीभूतश्च प्राकृताख्यो लयस्तथा ॥ १ ॥ आत्यन्तिकाभिधो ज्ञानाल्लयः प्रोक्तो मनीषिभिः । विकुर्वन्ति इमे देहा नित्यं यत्परिणामिनः ॥ २ ॥ यत्र क्रमेण दृश्यन्ते बाल्यतारुण्यपूर्वकम् । सूक्ष्मत्वान्नेक्ष्यते सद्यो गतिर्दीपार्चिषो यथा ॥ ३ ॥ पर्णवृद्धिर्यथा वृक्षे विलोक्यते न वित्तमैः । तल्लयो नित्यरूपेण शास्त्रज्ञैः समुदाहृतः ॥ ४ ॥ 
-निशानिमित्तमालम्ब्य विश्वस्रष्ट (ष्टु ? ) र्भवेन्मुने । नैमित्तिकः सः विज्ञेयो लयो दैनन्दिनस्तथा ॥ ५ ॥ 
+सञ्चराद् विपरीतस्तु विज्ञेयः प्रतिसञ्चरः । नित्यो निमित्तीभूतश्च प्राकृताख्यो लयस्तथा ॥ १ ॥ आत्यन्तिकाभिधो ज्ञानाल्लयः प्रोक्तो मनीषिभिः । विकुर्वन्ति इमे देहा नित्यं यत्परिणामिनः ॥ २ ॥ यत्र क्रमेण दृश्यन्ते बाल्यतारुण्यपूर्वकम् । सूक्ष्मत्वान्नेक्ष्यते सद्यो गतिर्दीपार्चिषो यथा ॥ ३ ॥ पर्णवृद्धिर्यथा वृक्षे विलोक्यते न वित्तमैः । तल्लयो नित्यरूपेण शास्त्रज्ञैः समुदाहृतः ॥ ४ ॥
+</details>
+
+<details><summary>मूलम्</summary>
+
+निशानिमित्तमालम्ब्य विश्वस्रष्ट (ष्टु ? ) र्भवेन्मुने । नैमित्तिकः सः विज्ञेयो लयो दैनन्दिनस्तथा ॥ ५ ॥
+</details>
+
+<details><summary>मूलम्</summary>
+
 वैराजस्यायुषः कालो द्विपरार्धावधिः सहस्रयुगपर्यन्तं दिनं रात्रिश्च 
 स्मृतः । 
 180 
-तावती ॥ ६ ॥ 
-तस्य यावद् दिनं तावत् त्रिलोक्या वर्तते स्थितिः । एकस्मिन्वासरे तस्य चतुर्दश चतुर्दश ॥ ७ ॥ इन्द्रा भवन्ति मनवो जगतः स्थितिकारकाः । त्रैलोक्यं नाशमायाति तद्रात्रौ प्रलयेऽखिलम् ॥ ८ ॥ 
+तावती ॥ ६ ॥
+</details>
+
+<details><summary>मूलम्</summary>
+
+तस्य यावद् दिनं तावत् त्रिलोक्या वर्तते स्थितिः । एकस्मिन्वासरे तस्य चतुर्दश चतुर्दश ॥ ७ ॥ इन्द्रा भवन्ति मनवो जगतः स्थितिकारकाः । त्रैलोक्यं नाशमायाति तद्रात्रौ प्रलयेऽखिलम् ॥ ८ ॥
+</details>
+
+<details><summary>मूलम्</summary>
+
 लयो नैमित्तिकः प्रोक्तो निमित्तान्निशदिनयोः । द्विपरार्धावसाने तु 
-विराड्लोकाश्चतुर्दश ॥ ९॥ 
+विराड्लोकाश्चतुर्दश ॥ ९॥
+</details>
+
+<details><summary>मूलम्</summary>
+
 ज्ञानरात्रे ऽष्टमोऽध्यायः 
 प्रलयं यान्ति तत्त्वानि महदादीन्यपि नारद! | 
 । 
-वासुदेवेच्छया ब्रह्मन् गुणाः यान्ति च साम्यताम् ॥१० ॥ प्राकृतप्रलयो ज्ञेयः प्रकृतौ लीनहेतुना । शरीरे आत्मबुद्धिर्या मनः प्राणेन्द्रियादिषु ॥ ११ ॥ 
-त्यक्त्वाऽऽत्मन्येव यत्स्थैर्यं लय आत्यन्तिको विदुः । परमात्मन्येव यो रक्तो विरक्तोऽपरमात्मनि ॥ १२ ॥ 
+वासुदेवेच्छया ब्रह्मन् गुणाः यान्ति च साम्यताम् ॥१० ॥ प्राकृतप्रलयो ज्ञेयः प्रकृतौ लीनहेतुना । शरीरे आत्मबुद्धिर्या मनः प्राणेन्द्रियादिषु ॥ ११ ॥
+</details>
+
+<details><summary>मूलम्</summary>
+
+त्यक्त्वाऽऽत्मन्येव यत्स्थैर्यं लय आत्यन्तिको विदुः । परमात्मन्येव यो रक्तो विरक्तोऽपरमात्मनि ॥ १२ ॥
+</details>
+
+<details><summary>मूलम्</summary>
+
 लय आत्यन्तिकः सिद्धस्तस्य सिद्धस्य नारद! ज्ञात्वैवं नश्वरं सर्वं शुद्धेतरं हि चिज्जडम् ॥१३॥ परिवर्तनशीलञ्च ततो 
-ततो वैराग्यमाप्नुयात् । कृत्वैकान्तिकः स्नेहः वासुदेवे परात्मनि ॥ १४ ॥ 
-श्रुत्वा पवित्रशास्त्राणि पञ्चरात्राभिधानि तु । माहात्म्यं श्रीहरेर्ज्ञात्वा स्नेहे वृद्धिमवाप्नुयात् ॥१५ ॥ 
+ततो वैराग्यमाप्नुयात् । कृत्वैकान्तिकः स्नेहः वासुदेवे परात्मनि ॥ १४ ॥
+</details>
+
+<details><summary>मूलम्</summary>
+
+श्रुत्वा पवित्रशास्त्राणि पञ्चरात्राभिधानि तु । माहात्म्यं श्रीहरेर्ज्ञात्वा स्नेहे वृद्धिमवाप्नुयात् ॥१५ ॥
+</details>
+
+<details><summary>मूलम्</summary>
+
 मोक्षैकनिरतानां तु नराणां लक्ष्यसिद्धये । नास्ति श्रेष्ठमितः किञ्चिद् 
-भगवद्यागमन्तरा ॥ १६ ॥ 
+भगवद्यागमन्तरा ॥ १६ ॥
+</details>
+
+<details><summary>मूलम्</summary>
+
 । 
-भोगक्षेत्रं तु लोकोऽयं विषयासक्तचेतसाम् । सुखदुःखगुणोपेतं मोहमायामयं दृढम् ॥ १७ ॥ 
+भोगक्षेत्रं तु लोकोऽयं विषयासक्तचेतसाम् । सुखदुःखगुणोपेतं मोहमायामयं दृढम् ॥ १७ ॥
+</details>
+
+<details><summary>मूलम्</summary>
+
 । 
 सत्त्वादित्रिगुणैर्युक्तं कर्मिणां कर्मबन्धकम् । त्रैगुण्याः विषयाः सर्वे खानि त्रैगुण्यवन्ति च ॥ १८ ॥ मनोबुद्धिरहङ्कारः प्रकृतेः परिवर्तनम् । 
 । 
-ग्राह्यं ग्राहकक्षेत्राणि क्रिया च ग्रहणात्मिका ॥ १९ ॥ 
-त्रिगुणाः दुःखरूपाश्च भृशं संसृतिकारकाः । अज्ञानात् तु तदासक्तिर्वर्धते हि क्षणं क्षणम् ॥ २० ॥ 
+ग्राह्यं ग्राहकक्षेत्राणि क्रिया च ग्रहणात्मिका ॥ १९ ॥
+</details>
+
+<details><summary>मूलम्</summary>
+
+त्रिगुणाः दुःखरूपाश्च भृशं संसृतिकारकाः । अज्ञानात् तु तदासक्तिर्वर्धते हि क्षणं क्षणम् ॥ २० ॥
+</details>
+
+<details><summary>मूलम्</summary>
+
 १. 
 श्रीपते इति ख । 
 ५९ 
 ६० 
 सङ्कर्षणसंहिता 
 चिदात्मैकस्तु तद्भिन्नो निस्त्रैगुण्यो महामुने ! | वासुदेवः प्रभुः शुद्धो मायातीतो (त: ? ) सनातनः ॥२१॥ सृष्टिसर्गादिदं ज्ञात्वा विमृश्य च पुनः पुनः । 
-साक्षात्काराल्लयं याति दुःखं प्राकृतिकं खलु ॥ २२ ॥ 
+साक्षात्काराल्लयं याति दुःखं प्राकृतिकं खलु ॥ २२ ॥
+</details>
+
+<details><summary>मूलम्</summary>
+
 हेयभावनया तस्मान्नित्यं चिन्त्यं 
 पुनः पुनः । 
 ज्ञानमेव परं तत्त्वं ज्ञानं 
-परमसाधनम् ॥ २३ ॥ 
-॥२३॥ 
+परमसाधनम् ॥ २३ ॥
+</details>
+
+</details>
+
+॥२३॥
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
 ज्ञानमेव परो देवो नित्यं रक्षति प्राणिनम् । 
 वासुदेवात्मकं ज्ञानं शुद्धसृष्ट्यात्मकं 
-तथा ॥ २४ ॥ 
+तथा ॥ २४ ॥
+</details>
+
+<details><summary>मूलम्</summary>
+
 व्यूहाख्यं विभवाख्यञ्च मोक्षदं कर्मिणां 
 शुभम् । 
 भजनीयमिदं तत्त्वं कीर्तितव्यं तथा 
-मुदा ॥ २५ ॥ 
-जपनीयमहोरात्रं ज्ञानं मन्त्रात्मकं वशिन् । चिन्तनीयं परंब्रह्म मन्तव्यञ्चोपपत्तिभिः ॥२६ ॥ 
-प्राप्याचार्यं गुणैर्युक्तं शुद्धं शुद्धेतरं विदा ज्ञात्वेतरं परित्यज्य रसभिन्नं फलं यथा ॥ २७ ॥ 
-परित्यजति लोकोऽयं स्वीकरोति रसादिकम् । रसो वै परमात्माख्यस्तत्स्वरूपं रसात्मकम् ॥ २८ ॥ 
-आनन्दं तत्परिग्राह्यं चित्तं तस्मिन् परिष्वजेत् । एतदेव हि ज्ञानस्य फलं शास्त्रे प्रकीर्तितम् ॥ २९ ॥ तादृशां कर्मिणां बन्धः सद्यः संसारजालकः । भवति शिथिलः विप्र ! तस्मिन् शङ्का न विद्यते ॥ ३० ॥ 
+मुदा ॥ २५ ॥
+</details>
+
+<details><summary>मूलम्</summary>
+
+जपनीयमहोरात्रं ज्ञानं मन्त्रात्मकं वशिन् । चिन्तनीयं परंब्रह्म मन्तव्यञ्चोपपत्तिभिः ॥२६ ॥
+</details>
+
+<details><summary>मूलम्</summary>
+
+प्राप्याचार्यं गुणैर्युक्तं शुद्धं शुद्धेतरं विदा ज्ञात्वेतरं परित्यज्य रसभिन्नं फलं यथा ॥ २७ ॥
+</details>
+
+<details><summary>मूलम्</summary>
+
+परित्यजति लोकोऽयं स्वीकरोति रसादिकम् । रसो वै परमात्माख्यस्तत्स्वरूपं रसात्मकम् ॥ २८ ॥
+</details>
+
+<details><summary>मूलम्</summary>
+
+आनन्दं तत्परिग्राह्यं चित्तं तस्मिन् परिष्वजेत् । एतदेव हि ज्ञानस्य फलं शास्त्रे प्रकीर्तितम् ॥ २९ ॥ तादृशां कर्मिणां बन्धः सद्यः संसारजालकः । भवति शिथिलः विप्र ! तस्मिन् शङ्का न विद्यते ॥ ३० ॥
+</details>
+
+<details><summary>मूलम्</summary>
+
 इत्थं ज्ञानं मया ब्रह्मन् सृष्टिरूपं तपोनिधे ! । सिद्ध्यर्थं 
-यत्नशीलानामात्यन्तिकविमुक्तये ॥३१ ॥ 
+यत्नशीलानामात्यन्तिकविमुक्तये ॥३१ ॥
+</details>
+
+<details><summary>मूलम्</summary>
+
 १. 
 फलाद्यथा इति क ।ज्ञानरात्रे ऽष्टमोऽध्यायः 
-कथितं विस्तरात् सर्वं किमन्यच्छ्रोतुमिच्छसि । वासुदेवेच्छया तुभ्यं वक्ष्यामि हितकाम्यया ॥३२ ॥ त्वमेवासि हरेर्भक्तः त्रिलोक्यां चरति (सि ? ) भृशम् । पाञ्चरात्रिकाज्ज्ञानाद् जनानां मार्गदर्शक: ॥३३ ॥ 
+कथितं विस्तरात् सर्वं किमन्यच्छ्रोतुमिच्छसि । वासुदेवेच्छया तुभ्यं वक्ष्यामि हितकाम्यया ॥३२ ॥ त्वमेवासि हरेर्भक्तः त्रिलोक्यां चरति (सि ? ) भृशम् । पाञ्चरात्रिकाज्ज्ञानाद् जनानां मार्गदर्शक: ॥३३ ॥
+</details>
+
+<details><summary>मूलम्</summary>
+
 त्वादृशाय सुपात्राय दत्तं ज्ञानं 
 सर्वलोकहितार्थाय भवति तद्धि 
 महाफलम् । 
-निश्चितम् ॥३४॥ 
+निश्चितम् ॥३४॥
+</details>
+
+<details><summary>मूलम्</summary>
+
 तस्मात् पृच्छ यदाख्येयमनाख्येयञ्च नारद! । 
-सर्वं त्वामभिधास्यामि प्रसन्नोऽस्मि विदांवर ! ॥ ३५ ॥ 
+सर्वं त्वामभिधास्यामि प्रसन्नोऽस्मि विदांवर ! ॥ ३५ ॥
+</details>
+
+<details><summary>मूलम्</summary>
+
 ६१ 
 इति श्रीनारदपञ्चरात्रे सङ्कर्षणसंहितायां ज्ञानरात्रे प्रलयवर्णन - ज्ञानमाहात्म्योपसंहारनामा 
 अष्टमोऽध्यायः । 
-॥१४॥ 
+॥१४॥
+</details>
+
+<details><summary>मूलम्</summary>
+
 इति ज्ञानरात्रं समाप्तम् । 
 000 
 spa 
@@ -2613,17 +6661,40 @@ spa
 मन्त्ररात्रम् प्रथमोऽध्यायः 
 श 
 क 
-भगवन् देवदेवेश ! नमोऽस्तु करुणानिधे ! | वर्णितं सृष्टिरूपं यद् वासुदेवात्मकं यशः ॥ १॥ 
-प्रोक्तं जप्यश्चिन्तनीयो भजनीयश्च लाङ्गलिन् ! | वासुदेव: परंब्रह्म मन्त्रेणेति पुनः पुनः ॥ २॥ त्वादृशेभ्यो महात्मभ्यः श्रुतं मन्त्रोऽस्ति मोक्षदः । सद्गुरुमुखतः प्राप्तो नाऽत्र कार्या विचारणा ॥ ३ ॥ को मन्त्रो जपनीयो मे कश्चिन्त्यश्च मुमुक्षुभिः । मन्त्रोत्पत्तिः कुतः स्वामिन्! केन जप्यो विदांवर! ॥ ४ ॥ 
-उपयोगश्च कस्तस्य फलं प्राप्यते कीदृशम् । कियत्काले फलप्राप्तिः तत्सर्वं वद विस्तरात् ॥ ५ ॥ 
-तृप्तिर्मे भगवन्नास्ति श्रोतुं कामयते मनः । विदितं त्वादृशाणां (नां ? ) मे दुर्लभस्तु समागमः ॥६॥ 
+भगवन् देवदेवेश ! नमोऽस्तु करुणानिधे ! | वर्णितं सृष्टिरूपं यद् वासुदेवात्मकं यशः ॥ १॥
+</details>
+
+<details><summary>मूलम्</summary>
+
+प्रोक्तं जप्यश्चिन्तनीयो भजनीयश्च लाङ्गलिन् ! | वासुदेव: परंब्रह्म मन्त्रेणेति पुनः पुनः ॥ २॥ त्वादृशेभ्यो महात्मभ्यः श्रुतं मन्त्रोऽस्ति मोक्षदः । सद्गुरुमुखतः प्राप्तो नाऽत्र कार्या विचारणा ॥ ३ ॥ को मन्त्रो जपनीयो मे कश्चिन्त्यश्च मुमुक्षुभिः । मन्त्रोत्पत्तिः कुतः स्वामिन्! केन जप्यो विदांवर! ॥ ४ ॥
+</details>
+
+<details><summary>मूलम्</summary>
+
+उपयोगश्च कस्तस्य फलं प्राप्यते कीदृशम् । कियत्काले फलप्राप्तिः तत्सर्वं वद विस्तरात् ॥ ५ ॥
+</details>
+
+<details><summary>मूलम्</summary>
+
+तृप्तिर्मे भगवन्नास्ति श्रोतुं कामयते मनः । विदितं त्वादृशाणां (नां ? ) मे दुर्लभस्तु समागमः ॥६॥
+</details>
+
+<details><summary>मूलम्</summary>
+
 सङ्कर्षण उवाच 
 मननात् त्रायते सद्य इति वै मन्त्रलक्षणम् । ज्ञानानां परमं ज्ञानं 
 परमं ज्ञानं मन्त्रज्ञानं 
-प्रचक्षते ॥ ७ ॥ 
+प्रचक्षते ॥ ७ ॥
+</details>
+
+<details><summary>मूलम्</summary>
+
 १. 
 इत आरभ्य विंशतिश्लोकपर्यन्तो भाग: ख-मातृकायां नास्ति । 
-१. 
+१.
+</details>
+
+</details>
 मन्त्ररात्रे प्रथमोऽध्यायः 
 संसारान्मोचयन्ति ये योजयन्ति परे पदे । गुप्तार्थान् बोधयन्त्येवं मन्त्रा वै परदेवताः ॥ ८ ॥ सहस्रौघं तु विघ्नानां परेण प्रेरितं भृशम् । प्रहरन्त्यनिशं मन्त्रा मान्त्रिकाणां भयावहम् ॥ ९ ॥ 
 विघ्नजालानि सर्वेषां भस्मीकुर्वन्ति नारद! | यथाग्नेर्दाहकत्वं तु वारिणा शाम्यते मुने ! ॥१० ॥ तपोहोमसमाध्यादि-साधनानां शतं शतम् । कदाऽपि मन्त्रजापस्य कलां नार्हति षोडशीम् ॥ ११ ॥ 
