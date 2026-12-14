@@ -3,7 +3,7 @@ title = "०५ शुद्ध-सृष्टि-वर्णनम्"
 
 +++
 शुद्धसृष्टिवर्णनं नाम पञ्चमोऽध्यायः  
-  
+
 अहिर्बुधन्यः---  
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -30,9 +30,7 @@ Ahirbudhnya said: 'I have described the dissolution of the aggregate of causes a
 
 </details>
 
-  
 ## प्रलयावस्थ-ब्रह्म-स्वरूपम्  
-  
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -61,7 +59,6 @@ Ahirbudhnya said: 'I have described the dissolution of the aggregate of causes a
 
 </details>
 
-  
 ## शक्ति-रूपाया लक्ष्म्याः क्वचिद् उन्मेषः  
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -119,7 +116,6 @@ Ahirbudhnya said: 'I have described the dissolution of the aggregate of causes a
 
 </details>
 
-  
 ## शक्तेर् विविध-भाव-व्यञ्जकत्वम्  
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -146,7 +142,6 @@ Ahirbudhnya said: 'I have described the dissolution of the aggregate of causes a
 
 </details>
 
-
 [^1]: वक्ष्याम्यहं B C E F J.  
 
 [^2]: नारायणमयं D.नारायणपरं J.  
@@ -154,7 +149,6 @@ Ahirbudhnya said: 'I have described the dissolution of the aggregate of causes a
 [^3]: अनागतम् D.  
 
 [^4]: स्वभक्तिगान् D; स्वमूर्तिकान् E.J. स्वमूर्तिगान् F.  
-
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -180,9 +174,6 @@ Ahirbudhnya said: 'I have described the dissolution of the aggregate of causes a
 
 </details>
 
-
-
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 [^5]व्यज्यन्ते ये च ते भावाः  
@@ -206,7 +197,6 @@ Ahirbudhnya said: 'I have described the dissolution of the aggregate of causes a
 </details>
 
 </details>
-
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -232,7 +222,6 @@ Ahirbudhnya said: 'I have described the dissolution of the aggregate of causes a
 
 </details>
 
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 [^7]काल्य-काल-विभेदेन  
@@ -256,7 +245,6 @@ Ahirbudhnya said: 'I have described the dissolution of the aggregate of causes a
 </details>
 
 </details>
-
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -282,7 +270,6 @@ Ahirbudhnya said: 'I have described the dissolution of the aggregate of causes a
 
 </details>
 
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 एवं प्रकार-भेदेन[^9]  
@@ -307,7 +294,6 @@ Ahirbudhnya said: 'I have described the dissolution of the aggregate of causes a
 
 </details>
 
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 समीर्यते यथा वह्निर्  
@@ -331,7 +317,6 @@ Ahirbudhnya said: 'I have described the dissolution of the aggregate of causes a
 </details>
 
 </details>
-
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -373,8 +358,6 @@ Ahirbudhnya said: 'I have described the dissolution of the aggregate of causes a
 
 [^9]: भेदस्य A B C E F J.  
 
- 
-  
 ## शुद्ध-सृष्टि-प्रपञ्चनम्  
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -405,9 +388,7 @@ Ahirbudhnya said: 'I have described the dissolution of the aggregate of causes a
 
 </details>
 
-  
 ## गुण-युग्म-त्रयात् व्यूह-त्रयाविर्भावः  
-  
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -457,7 +438,6 @@ Ahirbudhnya said: 'I have described the dissolution of the aggregate of causes a
 
 </details>
 
-  
 ## व्यूह-त्रयेऽपि षाड्गुण्यानुवृत्तिः  
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -519,7 +499,6 @@ Ahirbudhnya said: 'I have described the dissolution of the aggregate of causes a
 
 </details>
 
-
 [^10]: तदा E.F  
 
 [^11]: वदतः A B C E F J  
@@ -533,7 +512,7 @@ Ahirbudhnya said: 'I have described the dissolution of the aggregate of causes a
 [^15]: मूर्तिकार इति All MSS.  
 
 [^16]: क्रिया A B C D.  
-  
+
 ## संकर्षणस्य कृत्यम्  
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -559,7 +538,6 @@ Ahirbudhnya said: 'I have described the dissolution of the aggregate of causes a
 
 </details>
 
-  
 ## प्रद्युम्नस्य कृत्यम्  
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -586,7 +564,6 @@ Pradyumna, the Supreme Person characterized by sovereignty and potency,
 
 </details>
 
-  
 ## अनिरुद्धस्य कृत्यम्  
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -640,7 +617,6 @@ Pradyumna, the Supreme Person characterized by sovereignty and potency,
 
 </details>
 
-
 ## पर-वासुदेवेन सह व्यूहस्य चातुरात्म्यम्
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -666,10 +642,8 @@ Pradyumna, the Supreme Person characterized by sovereignty and potency,
 </details>
 
 </details>
- 
-  
+
 ## गुणोन्मेष-स्वरूप-प्रदर्शनम्  
-  
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -697,7 +671,6 @@ Pradyumna, the Supreme Person characterized by sovereignty and potency,
 </details>
 
 </details>
-  
 
 [^17]: बलः D  
 
@@ -740,7 +713,6 @@ Pradyumna, the Supreme Person characterized by sovereignty and potency,
 
 </details>
 
-  
 ## सिसृक्षोर् वासुदेवात् संकर्षणाविर्भावः  
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -767,7 +739,6 @@ Pradyumna, the Supreme Person characterized by sovereignty and potency,
 
 </details>
 
-  
 ### तत्र दृष्टान्तः  
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -793,8 +764,7 @@ Pradyumna, the Supreme Person characterized by sovereignty and potency,
 </details>
 
 </details>
-  
-  
+
 ### तस्य षोडश-शत-वर्ष-प्रतीक्षणम्  
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -864,7 +834,6 @@ Pradyumna, the Supreme Person characterized by sovereignty and potency,
 </details>
 
 </details>
-  
 
 [^23]: व्यापिनि A B C E F J  
 
@@ -875,7 +844,7 @@ Pradyumna, the Supreme Person characterized by sovereignty and potency,
 [^26]: अव्यावृता D  
 
 [^27]: वारिधेः B C  
-  
+
 ## प्रद्युम्नाविर्भावः  
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -915,8 +884,7 @@ Pradyumna, the Supreme Person characterized by sovereignty and potency,
 </details>
 
 </details>
-  
-  
+
 ## अनिरुद्धाविर्भावः  
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -946,8 +914,6 @@ Pradyumna, the Supreme Person characterized by sovereignty and potency,
 
 </details>
 
-
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अंशांशेनोदिता शक्तिर्  
@@ -971,7 +937,6 @@ Pradyumna, the Supreme Person characterized by sovereignty and potency,
 </details>
 
 </details>
-
 
 ## व्यूहस्य षोडश-शत-वर्षानन्तरं सृष्टौ व्यापृतिः
 
@@ -1026,8 +991,6 @@ Pradyumna, the Supreme Person characterized by sovereignty and potency,
 
 </details>
 
-  
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अनन्तमक्षरं [^32]चैतच्  
@@ -1051,7 +1014,6 @@ Pradyumna, the Supreme Person characterized by sovereignty and potency,
 </details>
 
 </details>
-
 
 [^28]: A Omits line  
 
@@ -1087,7 +1049,6 @@ Pradyumna, the Supreme Person characterized by sovereignty and potency,
 
 </details>
 
-  
 ## चातुरात्म्यस्य मनआलम्बनार्थत्वम्  
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1114,7 +1075,6 @@ Pradyumna, the Supreme Person characterized by sovereignty and potency,
 
 </details>
 
-  
 ## व्यूहात् व्यूहान्तराविर्भाव  
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1141,10 +1101,7 @@ Pradyumna, the Supreme Person characterized by sovereignty and potency,
 
 </details>
 
-
-
 ## द्वादश व्यूहान्तराणि  
-  
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -1165,7 +1122,6 @@ Pradyumna, the Supreme Person characterized by sovereignty and potency,
 </details>
 
 </details>
-
 
 ### वासुदेवात् केशवादित्रयम्  
 
@@ -1189,7 +1145,6 @@ From Vāsudeva arises the triad beginning with Keśava.
 </details>
 
 </details>
-  
 
 ### संकर्षणात् गोविन्दादित्रयाविर्भावः  
 
@@ -1212,7 +1167,6 @@ From Vāsudeva arises the triad beginning with Keśava.
 </details>
 
 </details>
-  
 
 ### प्रद्युम्नात् त्रिविक्रमादित्रयाविर्भावः  
 
@@ -1236,7 +1190,6 @@ From Pradyumna, sage, comes the triad beginning with Trivikrama.
 </details>
 
 </details>
-  
 
 ### अनिरुद्धात् हृषीकेशादित्रयाविर्भावः  
 
@@ -1259,7 +1212,6 @@ From Pradyumna, sage, comes the triad beginning with Trivikrama.
 </details>
 
 </details>
-  
 
 [^33]: ततः स्थूलदशायां ते मूर्तिभावमुपागताः D  
 
@@ -1287,7 +1239,6 @@ In their higher form they abide within their respective causes; in subtle form t
 </details>
 
 </details>
-  
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -1312,7 +1263,6 @@ In their higher form they abide within their respective causes; in subtle form t
 </details>
 
 </details>
-  
 
 ## विभवा एकोनचत्वारिंशत्  
 
@@ -1340,8 +1290,6 @@ In their higher form they abide within their respective causes; in subtle form t
 
 </details>
 
-
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 विद्याधिदेवः, कपिलो,  
@@ -1365,7 +1313,6 @@ In their higher form they abide within their respective causes; in subtle form t
 </details>
 
 </details>
-
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -1391,7 +1338,6 @@ In their higher form they abide within their respective causes; in subtle form t
 
 </details>
 
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 श्रीपतिर् भगवान्, देवः  
@@ -1415,7 +1361,6 @@ In their higher form they abide within their respective causes; in subtle form t
 </details>
 
 </details>
-
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -1441,7 +1386,6 @@ In their higher form they abide within their respective causes; in subtle form t
 
 </details>
 
-
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 देवो वामन-देहस् तु  
@@ -1465,7 +1409,6 @@ In their higher form they abide within their respective causes; in subtle form t
 </details>
 
 </details>
-
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -1500,7 +1443,6 @@ In their higher form they abide within their respective causes; in subtle form t
 [^38]: रामश्चान्यश्चतुर्गतिः D E F G J  
 
 [^39]: प्रभुः D E F J  
-  
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -1521,7 +1463,7 @@ In their higher form they abide within their respective causes; in subtle form t
 </details>
 
 </details>
-  
+
 ### तेषाम् उत्पत्त्यादिकं सात्त्वतादौ ज्ञेयम्
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1544,8 +1486,6 @@ The origins of these forms, their activities and their weapons,
 </details>
 
 </details>
-
-
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -1570,7 +1510,6 @@ The origins of these forms, their activities and their weapons,
 </details>
 
 </details>
-
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -1624,13 +1563,211 @@ The origins of these forms, their activities and their weapons,
 </details>
 
 </details>
-  
+
 इति श्रीपाञ्चरात्रे तन्त्ररहस्ये अहिर्बुध्न्यसंहितायां शुद्धसृष्टिवर्णनं नाम पञ्चमोऽध्यायः  
 आदितः श्लोकाः 330  
-  
 
 [^40]: या सा तत्कार्यगोचरा A B C D E F J  
 
 [^41]:  महामते E F  
 
 [^42]: शुद्धसंसृष्टिः A B C E F J
+
+## द्रमिड-व्याख्या
+
+<details><summary>द्रमिड-व्याख्या (GPT 5.6 Sol.)</summary>
+
+**[Tamil edition PDF p. 84; printed p. 36]**
+
+**Ahirbudhnya:** O sage! I have explained how all effects and their causes enter one another in dissolution. I shall now tell you how those entities arise again through the power of Sudarśana.
+
+**The nature of Brahman in the condition of dissolution**
+
+That Brahman remains with all actions and all differentiated kinds brought into a state of equality. It is Nārāyaṇa, the Supreme Brahman, like a sky in which there is no wind, with the six qualities entirely full yet perfectly still, and with everything at complete rest.
+
+**A slight emergence in the great Śakti abiding in Śakti's own form**
+
+The Śakti of that Nārāyaṇa remains as his inseparable Śakti, like a radiance hidden within him. By her own freedom, a slight *unmeṣa*—an opening or manifestation—appears within her. The supreme Śakti, who is the very Self-nature of Nārāyaṇa, flashes forth in ākāśa as lightning sometimes flashes in the sky. That shining Śakti is what is called Śakti.
+
+**Śakti manifests many entities**
+
+Śakti brings forth many things of both the pure and impure orders. Her own act of manifesting these is called her *svatantratā*, independence or freedom. That itself is Kriyā. That is the Lord's Vīrya, Tejas, and Bala. Whatever objects appear are transformations brought about upon her own ground. This manifestation is called Bhūti. Bhūti is a minute portion of Viṣṇu-Śakti.
+
+**[Tamil edition PDF p. 85; printed p. 37]**
+
+Bhūti is Bhagavān's power; it is his heroic potency (*vīrya*), his splendor (*tejas*), and his strength (*bala*). Whatever entities arise are transformed through Bhagavān's own side or ground. That is called *aiśvarya*, lordship. It is Viṣṇu's Śakti. Since Bhūti is one minute portion—a fraction as small as the edge or rim of a wheel—of Viṣṇu-Śakti, that Śakti is of boundless extent.
+
+Bhūti presents itself in many paired divisions. There is the division into the pure and the impure; into the individual self and inert matter; into Time and things that are subject to Time; into manifested and unmanifested; into that which reveals and that which is revealed; into word and the object denoted by the word; into enjoyer and object of enjoyment; into body and embodied self; and into many other such pairs. O divine sage! Whatever power serves as the root cause underlying these various differentiations is a minute portion of Sudarśana itself.
+
+Just as fire and cloud are driven by wind, so this *Vibhūti*, which is also spoken of as *aiśvarya*, is impelled by Sudarśana. In creation it is moved in the forward order (*anuloma*), and in dissolution in the reverse order (*pratiloma*), by the wind called Sudarśana. From the cause there is forward movement toward the effect; the withdrawal of all effects back into their respective causes is the reverse movement. I shall now tell you how that Śakti assumes the many states already spoken of.
+
+**Division of the pure creation**
+
+First learn the pure creation which forms Bhagavān's *aiśvarya*. Jñāna, aiśvarya, bala, tejas—
+
+**[Tamil edition PDF p. 86; printed p. 38]**
+
+—together with vīrya and śakti, are the six qualities. Pure creation takes place through three pairs formed from these six qualities.
+
+**The Vyūhas arise through the three pairs of qualities**
+
+Jñāna and Bala form the Saṅkarṣaṇa-form. Aiśvarya and Vīrya form the Pradyumna-form. Śakti and Tejas manifest the Aniruddha-form. These are said to be pairs of qualities, but the appearance of a given pair does not mean that the other four qualities are absent from that Vyūha. All six qualities remain fully present in every form; only two become especially manifest in each respective manifestation.
+
+**All six qualities continue in each of the three Vyūhas**
+
+These divine Persons possess all six qualities in full. In each distinct form the pair appropriate to that form becomes especially evident, while the remaining four qualities also continue to be present. Thus none of the Vyūhas is deficient in the Lord's six qualities.
+
+**The three states meant by *cāturātmya***
+
+There are three conditions: the qualities may remain unmanifest; they may become manifest as paired powers; and the Lord may become embodied in a distinct form. The transition in which Viṣṇu's qualities become manifest in these modes is called *cāturātmya*, the fourfold state.
+
+**The function of Saṅkarṣaṇa**
+
+Saṅkarṣaṇa, in whom Jñāna and Bala are especially manifest, reveals the direct path leading to Bhagavān. That path is subtle and exceptional, and is the way for those who seek the Supreme.
+
+**[Tamil edition PDF p. 87; printed p. 39]**
+
+**The function of Pradyumna**
+
+Pradyumna, in whom Vīrya and Aiśvarya are especially manifest, stands as the meaning of the śāstras that teach the way to the Supreme Person. He is the one who makes manifest the path taught by scripture.
+
+**The function of Aniruddha**
+
+Aniruddha confers the fruit taught by the śāstras upon those who have followed that path. In other words, he conducts the aspirant to the attainment of Bhagavān. Thus these Puruṣas, together with their corresponding functions, are the lotus-eyed Puruṣas who are forms of Mahāviṣṇu's Śakti. (The term *Puṇḍarīkākṣa* means “lotus-eyed.”)
+
+**These Vyūhas together with Paravāsudeva constitute the fourfold form**
+
+**Vyūha:** The word means “that which is set apart in divisions or arrangements.”
+
+O sage Nārada! Bhagavān Vāsudeva together with these three Vyūhas is the fourfold manifestation. Bhagavān is fourfold; Paravāsudeva and Vyūha-Vāsudeva are, in essential reality, one. The other three are the forms in which two qualities become prominently manifest, as has already been said.
+
+**Explanation of the manifestation of the qualities**
+
+Jñāna and the other six qualities, which are forms of Śakti, lie within their own Śakti-state. When their repose ceases and they open into manifestation, that opening, fashioned by the Supreme Person's resolve, is said to be the manifestation of the qualities. The radiant Śakti present in the six qualities is his Prakṛti. That Prakṛti—
+
+**[Tamil edition PDF p. 88; printed p. 40]**
+
+—is also called the Bhūti of the two divine Lords. The entity called Mūla-Prakṛti is the cause common to all the worlds. Because Bhagavān possesses both that great Śakti and the possessor-status in relation to that Śakti, he is called Vāsudeva.
+
+**The arising of Saṅkarṣaṇa from Vāsudeva in creation**
+
+Vāsudeva, who possesses every power, desiring to create, divides himself; and in that differentiation the form called Saṅkarṣaṇa arises.
+
+**An illustration**
+
+Just as the light of the sun becomes visible at the eastern mountain when the sun rises, Bhagavān's radiance becomes manifest in the form called Saṅkarṣaṇa.
+
+**He remains for 1,600 years**
+
+For sixteen hundred years this Saṅkarṣaṇa-form Śakti remains without entering into further activity. He is an ocean of Jñāna and Bala; he is Ananta. The other qualities remain in him as well. Viṣṇu is the one in whom the six qualities exist without defect. He has no deficiency. When all six qualities become manifest together in a state of perfect equality, that Lord is Vāsudeva. When Jñāna and Bala become especially manifest through his resolve, that same Lord is Saṅkarṣaṇa.
+
+**Appearance of Pradyumna**
+
+After the great imperishable Lord has remained for sixteen hundred years, that Lord, as one portion of his own potency, becomes the radiant Pradyumna-form—
+
+**[Tamil edition PDF p. 89; printed p. 41]**
+
+—known as Pradyumna. Bhagavān Pradyumna, who arises as one portion of the Lord's own fractions of power, remains without further activity for sixteen hundred years.
+
+**Appearance of Aniruddha**
+
+Afterward Bhagavān Pradyumna, impelled by his own resolve, manifests that same Lord as Aniruddha. The radiance that has thus emerged as one portion of his own fraction is called Aniruddha; he too remains inactive for sixteen hundred years.
+
+**After 1,600 years the Vyūhas engage together in creation**
+
+When those sixteen hundred years have passed, Aniruddha joins the two earlier Vyūhas in the work of creation. Thus these four are the Vyūha Puruṣas, persons with vast lotus-like eyes, who are the Supreme Puruṣas.
+
+**The Vyūha Puruṣas are divine Puruṣas free of all defects**
+
+O great sage! These four Vyūhas cannot be delimited by any defect, impurity, or deficiency. They are beginningless divine forms. They are constituted of Jñāna, of Śakti, and of the fully manifested qualities. In their common undifferentiated state they remain as Sat and Cit. The fourfold Vyūha manifestation is established so that they may render assistance to the worlds and provide a form upon which the mind can rest and meditate.
+
+**[Tamil edition PDF p. 90; printed p. 42]**
+
+**From each Vyūha arise three further manifestations**
+
+Those who know the secret tradition speak of further forms manifested from these four Vyūhas. Each Vyūha gives rise, through Bhagavān's own resolve, to three principal subsidiary forms.
+
+**The twelve Vyūhas**
+
+There are twelve such Vyūha forms beginning with Keśava.
+
+**The first three from Vāsudeva**
+
+From Vāsudeva arise the first three: **Keśava, Nārāyaṇa, and Mādhava**.
+
+**The next three from Saṅkarṣaṇa**
+
+From Saṅkarṣaṇa arise **Govinda, Viṣṇu, and Madhusūdana**.
+
+**The next three from Pradyumna**
+
+From Pradyumna arise **Trivikrama, Vāmana, and Śrīdhara**.
+
+**The remaining three from Aniruddha**
+
+From Aniruddha arise **Hṛṣīkeśa, Padmanābha, and Dāmodara**.
+
+These are all forms of the Supreme Puruṣa. In their causal and subtle condition they are two-armed; when they become grossly manifest for the worlds they are four-armed and bear the principal weapons. The detailed arrangement of the discus and other weapons is taught in the *Yantra-tantra*.
+
+**Thirty-nine Vibhava forms**
+
+*Note.* Śrī Nārāyaṇa, the Supreme Lord, is said in the Śrī Vaiṣṇava tradition to perform his saving work through five modes: **Para, Vyūha, Vibhava, Antaryāmin, and Arcā**. The text now enumerates the Vibhavas.
+
+**[Tamil edition PDF p. 91; printed p. 43]**
+
+**The thirty-nine Vibhava forms beginning with Padmanābha**
+
+1. Padmanābha  
+2. Dhruva  
+3. Ananta  
+4. Śaktyātmā  
+5. Madhusūdana  
+6. Vidyādhideva  
+7. Kapila  
+8. Viśvarūpa  
+9. Vihaṅgama  
+10. Kroḍātmā  
+11. Baḍabāvaktra  
+12. Dharma  
+13. Vāgīśvara  
+14. Ekāmbhonidhiśāyin  
+15. Bhagavān Kamaṭheśvara  
+16. Varāha  
+17. Narasiṃha  
+18. Pīyūṣaharaṇa, the remover or bearer of nectar  
+19. Śrīpati  
+20. Kāntātman, identified here as Amṛtadhāraka  
+21. Rāhujit  
+22. Kālanemighna  
+23. Pārijātahara  
+24. Lokanātha  
+25. Śāntātman  
+26. Dattātreya, the Great Lord  
+27. Nyagrodhaśāyin  
+28. Ekaśṛṅgatanu  
+29. Vāmana  
+30. Trivikrama, the all-pervading one  
+31. Nara  
+32. Nārāyaṇa  
+33. Hari  
+34. Kṛṣṇa  
+35. Jvalat-Paraśu-Rāma, Rāma bearing the blazing axe  
+36. Rāma, the bow-bearing Rāma  
+37. Vedavid  
+38. Kalkin  
+39. Pātālaśayana.
+
+These are the thirty-nine forms that have been named. From whom each of them arises, what work each performs, what form each possesses, what weapon belongs to each, where each resides, what ornaments and garments each wears, and the powers and functions of the external and internal organs associated with them—these matters, O great sage, are explained in detail in the *Sāttvata Saṃhitā*.
+
+**[Tamil edition PDF p. 92; printed p. 44]**
+
+The Śakti associated with Viṣṇu's resolve and with the respective activity of every one of these forms is also treated there. This entire group belongs to the **pure creation**. The text has spoken of it only as a very small portion within Bhagavān's Vibhūti. Now, O sage, I shall speak to you of the other creation.
+
+*Note.* There are two divisions, **śuddha-sṛṣṭi**, pure creation, and **śuddhetara-sṛṣṭi**, creation other than the pure. Since Prakṛti is fundamentally of the nature of Mūla-Prakṛti, the creation involving sattva and the remaining guṇas and the differentiated material universe is called *śuddhetara-sṛṣṭi*. The next chapter teaches that creation.
+
+Thus ends the **Fifth Adhyāya**, called “The Description of Pure Creation,” in the *Ahirbudhnya Saṃhitā*, the secret Tantra of the holy Pāñcarātra.
+
+---
+
+---
+</details>
