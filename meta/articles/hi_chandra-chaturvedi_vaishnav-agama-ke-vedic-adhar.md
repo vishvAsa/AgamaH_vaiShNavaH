@@ -5,12 +5,16 @@ unicode_script = "devanagari"
 
 > **Source**: `vv-pdfs:AgamaH/vaiShNavaH/Vaishnav_Agama_Ke_Vedic_Aadhar_-_Dr__Chandra_Chaturvedi.pdf`
 
-> **TODO: Pending details** — paid-LLM proofreading pending (do not treat as fully proofread).
->
-> - Done: Google Drive OCR + deterministic cleanup only (unhyphenated; no proofreader stamp).
-> - Pending (paid/human): contextual proofread; Sanskrit quotes hyphenated only, Hindi prose kept unhyphenated.
-> - Pending: chapter headings/TOC structure.
-> Remove this block only when the pending pass is completed.
+<details><summary>TODO: Pending</summary>
+
+Paid-LLM proofreading pending (do not treat as fully proofread).
+
+- Done: Google Drive OCR + deterministic cleanup only (unhyphenated; no proofreader stamp).
+- Pending (paid/human): contextual proofread; Sanskrit quotes hyphenated only, Hindi prose kept unhyphenated.
+- Pending: chapter headings/TOC structure.
+
+Remove this block only when the pending pass is completed.
+</details>
 
 महर्षि सान्दीपनि राष्ट्रीय वेदविद्या प्रतिष्ठान उज्जैन के द्वारा प्रायोजित ग्रन्थमाला
 

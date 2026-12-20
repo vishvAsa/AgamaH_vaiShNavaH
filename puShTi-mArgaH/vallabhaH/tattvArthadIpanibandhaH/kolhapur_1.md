@@ -5,11 +5,15 @@ unicode_script = "devanagari"
 
 > **Source**: `vv-pdfs:AgamaH/vaiShNavaH/vallabhAdi/vallabhAchAryaH/tattvArtha-dIpa-nibandhaH/1.pdf`
 
-> **TODO: Pending details** — paid-LLM proofreading pending (do not treat as fully proofread).
->
-> - Done: Google Drive OCR + deterministic cleanup only (unhyphenated; no proofreader stamp).
-> - Pending (paid/human): Sanskrit proofread, hyphenation, commentary separation, and kārikā/prakaraṇa headings.
-> Remove this block only when the pending pass is completed.
+<details><summary>TODO: Pending</summary>
+
+Paid-LLM proofreading pending (do not treat as fully proofread).
+
+- Done: Google Drive OCR + deterministic cleanup only (unhyphenated; no proofreader stamp).
+- Pending (paid/human): Sanskrit proofread, hyphenation, commentary separation, and kārikā/prakaraṇa headings.
+
+Remove this block only when the pending pass is completed.
+</details>
 
 0
 

@@ -5,12 +5,16 @@ unicode_script = "telugu"
 
 > **Source**: `vv-pdfs:AgamaH/vaiShNavaH/vaikhAnasaH/vaikhAnasa-patrikA_1997_04.pdf`
 
-> **TODO: Pending details** — paid-LLM proofreading pending (do not treat as fully proofread).
->
-> - Done: Google Drive OCR + deterministic cleanup only (unhyphenated; no proofreader stamp).
-> - Pending (paid/human): contextual proofread (telugu); hyphenate only Sanskrit quotes/ślokas, keep vernacular/English prose unhyphenated.
-> - Pending: section/article headings structure.
-> Remove this block only when the pending pass is completed.
+<details><summary>TODO: Pending</summary>
+
+Paid-LLM proofreading pending (do not treat as fully proofread).
+
+- Done: Google Drive OCR + deterministic cleanup only (unhyphenated; no proofreader stamp).
+- Pending (paid/human): contextual proofread (telugu); hyphenate only Sanskrit quotes/ślokas, keep vernacular/English prose unhyphenated.
+- Pending: section/article headings structure.
+
+Remove this block only when the pending pass is completed.
+</details>
 
 శ్రీ వైఖానస పత్రిక
 

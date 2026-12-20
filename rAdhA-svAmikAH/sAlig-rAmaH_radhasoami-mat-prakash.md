@@ -5,11 +5,15 @@ unicode_script = "latin"
 
 > **Source**: `vv-pdfs:AgamaH/vaiShNavaH/rAdhAsvAmi/sAlig-rAmaH_radhasoami-mat-prakash.pdf`
 
-> **TODO: Pending details** — paid-LLM proofreading pending (do not treat as fully proofread).
->
-> - Done: Google Drive OCR + deterministic cleanup only (unhyphenated; no proofreader stamp).
-> - Pending (paid/human): English proofread and Q&A headings.
-> Remove this block only when the pending pass is completed.
+<details><summary>TODO: Pending</summary>
+
+Paid-LLM proofreading pending (do not treat as fully proofread).
+
+- Done: Google Drive OCR + deterministic cleanup only (unhyphenated; no proofreader stamp).
+- Pending (paid/human): English proofread and Q&A headings.
+
+Remove this block only when the pending pass is completed.
+</details>
 
 11
 RADHASOAMI DAYAL KI DAŸA.

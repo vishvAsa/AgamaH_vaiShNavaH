@@ -5,12 +5,16 @@ unicode_script = "devanagari"
 
 > **Source**: `vv-pdfs:AgamaH/vaiShNavaH/shrIvaiShNavaH/Vaishnava_Tantra_Siddhant_Aur_Sadhana_Interpreted_By_Shyama_Kant.pdf`
 
-> **TODO: Pending details** — paid-LLM proofreading pending (do not treat as fully proofread).
->
-> - Done: Google Drive OCR + deterministic cleanup only (unhyphenated; no proofreader stamp).
-> - Pending (paid/human): contextual proofread; Sanskrit quotes hyphenated only, Hindi prose kept unhyphenated.
-> - Pending: chapter headings/TOC structure.
-> Remove this block only when the pending pass is completed.
+<details><summary>TODO: Pending</summary>
+
+Paid-LLM proofreading pending (do not treat as fully proofread).
+
+- Done: Google Drive OCR + deterministic cleanup only (unhyphenated; no proofreader stamp).
+- Pending (paid/human): contextual proofread; Sanskrit quotes hyphenated only, Hindi prose kept unhyphenated.
+- Pending: chapter headings/TOC structure.
+
+Remove this block only when the pending pass is completed.
+</details>
 
 वैष्णव तन्त्र
 

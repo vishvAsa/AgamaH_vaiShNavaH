@@ -3,6 +3,11 @@ title = "+तेलीवाला-संस्करणम् (भाष्य�
 unicode_script = "devanagari"
 +++
 
-> **TODO: Pending details** — paid-LLM proofreading pending for:
-> - `01_adhyAya-1.md`..`04_adhyAya-4.md` — paid/human Sanskrit+English proofread, commentary separation & adhikaraṇa splitting pending; see each file top.
-> Remove when the pending pass is completed; details in each file.
+<details><summary>TODO: Pending</summary>
+
+Paid-LLM proofreading pending for:
+
+- `01_adhyAya-1.md`..`04_adhyAya-4.md` — paid/human Sanskrit+English proofread, commentary separation & adhikaraṇa splitting pending; see each file top.
+
+Remove when the pending pass is completed; details in each file.
+</details>

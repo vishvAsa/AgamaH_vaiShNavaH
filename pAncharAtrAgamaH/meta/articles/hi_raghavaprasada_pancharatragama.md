@@ -5,12 +5,16 @@ unicode_script = "devanagari"
 
 > **Source**: `vv-pdfs:AgamaH/vaiShNavaH/pAncharAtram/Pancharatra_Agama_Raghavaprasada.pdf`
 
-> **TODO: Pending details** — paid-LLM proofreading pending (do not treat as fully proofread).
->
-> - Done: Google Drive OCR + deterministic cleanup only (unhyphenated; no proofreader stamp).
-> - Pending (paid/human): contextual proofread; Sanskrit quotes hyphenated only, Hindi prose kept unhyphenated.
-> - Pending: chapter headings/TOC structure and table/diagram OCR cleanup.
-> Remove this block only when the pending pass is completed.
+<details><summary>TODO: Pending</summary>
+
+Paid-LLM proofreading pending (do not treat as fully proofread).
+
+- Done: Google Drive OCR + deterministic cleanup only (unhyphenated; no proofreader stamp).
+- Pending (paid/human): contextual proofread; Sanskrit quotes hyphenated only, Hindi prose kept unhyphenated.
+- Pending: chapter headings/TOC structure and table/diagram OCR cleanup.
+
+Remove this block only when the pending pass is completed.
+</details>
 
 RY
 RY

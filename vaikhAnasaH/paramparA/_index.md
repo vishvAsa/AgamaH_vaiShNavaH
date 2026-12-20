@@ -23,6 +23,11 @@ In east Godavari district ( called Chinna tirupati among telugu people).
 4. akulamannadu ( some vaikhanasa scholars live there)
 
 
-> **TODO: Pending details** — paid-LLM proofreading pending for:
-> - `shrInivAsa-dIxita-charitramu_te.md` — paid Telugu+Sanskrit proofread pending; see file top.
-> Remove when the pending pass is completed; details in each file.
+<details><summary>TODO: Pending</summary>
+
+Paid-LLM proofreading pending for:
+
+- `shrInivAsa-dIxita-charitramu_te.md` — paid Telugu+Sanskrit proofread pending; see file top.
+
+Remove when the pending pass is completed; details in each file.
+</details>

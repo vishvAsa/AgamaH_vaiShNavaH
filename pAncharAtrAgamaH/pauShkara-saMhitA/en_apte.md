@@ -5,11 +5,15 @@ unicode_script = "devanagari"
 
 > **Source**: `vv-pdfs:AgamaH/vaiShNavaH/shrIvaiShNavaH/Apte_pauShkara-samhitA_en.pdf`
 
-> **TODO: Pending details** — paid-LLM proofreading pending (do not treat as fully proofread).
->
-> - Done: Google Drive OCR + deterministic cleanup only (unhyphenated; no proofreader stamp).
-> - Pending (paid/human): Devanāgarī+English proofread, Sanskrit hyphenation, and adhyāya alignment/interleaving into pauShkara-saMhitA/01..43.
-> Remove this block only when the pending pass is completed.
+<details><summary>TODO: Pending</summary>
+
+Paid-LLM proofreading pending (do not treat as fully proofread).
+
+- Done: Google Drive OCR + deterministic cleanup only (unhyphenated; no proofreader stamp).
+- Pending (paid/human): Devanāgarī+English proofread, Sanskrit hyphenation, and adhyāya alignment/interleaving into pauShkara-saMhitA/01..43.
+
+Remove this block only when the pending pass is completed.
+</details>
 
 तिरुपति - राष्ट्रियसंस्कृत विद्यापीठप्रन्थमाला-संख्या. ५४
 

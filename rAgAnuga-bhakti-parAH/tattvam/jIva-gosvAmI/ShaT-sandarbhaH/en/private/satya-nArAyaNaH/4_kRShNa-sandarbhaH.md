@@ -5,11 +5,15 @@ unicode_script = "latin"
 
 > **Source**: `vv-pdfs:AgamaH/vaiShNavaH/gauDIyam/sandarbhAH/satyanArAyaNa/4_kRShNa-sandarbhaH.pdf`
 
-> **TODO: Pending details** — paid-LLM proofreading pending (do not treat as fully proofread).
->
-> - Done: OCR + deterministic cleanup only (unhyphenated; no proofreader stamp).
-> - Pending (paid/human): English/IAST proofread, Sanskrit verse diacritics, and anuccheda splitting/headings.
-> Remove this block only when the pending pass is completed.
+<details><summary>TODO: Pending</summary>
+
+Paid-LLM proofreading pending (do not treat as fully proofread).
+
+- Done: OCR + deterministic cleanup only (unhyphenated; no proofreader stamp).
+- Pending (paid/human): English/IAST proofread, Sanskrit verse diacritics, and anuccheda splitting/headings.
+
+Remove this block only when the pending pass is completed.
+</details>
 
 Śrīla Jiva Gosvāmī
 ŚRĪ

@@ -5,12 +5,16 @@ unicode_script = "devanagari"
 
 > **Source**: `vv-pdfs:AgamaH/vaiShNavaH/svAmi-nArAyaNa-sampradAyaH/shatAnanda-muniH_hari-vAkya-sudhA-sindhuH/2.pdf`
 
-> **TODO: Pending details** — paid-LLM proofreading pending (do not treat as fully proofread).
->
-> - Done: Google Drive OCR + deterministic cleanup only (no proofreader stamp).
-> - Pending (paid/human): full Sanskrit proofread, [[OLD|NEW]] fixes, and Sanskrit hyphenation.
-> - Pending: taraṅga headings.
-> Remove this block only when the pending pass is completed.
+<details><summary>TODO: Pending</summary>
+
+Paid-LLM proofreading pending (do not treat as fully proofread).
+
+- Done: Google Drive OCR + deterministic cleanup only (no proofreader stamp).
+- Pending (paid/human): full Sanskrit proofread, [[OLD|NEW]] fixes, and Sanskrit hyphenation.
+- Pending: taraṅga headings.
+
+Remove this block only when the pending pass is completed.
+</details>
 
 संवत् २०५१
 滋滋滋滋滋

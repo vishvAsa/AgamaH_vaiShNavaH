@@ -6,11 +6,15 @@ unicode_script = "devanagari"
 
 > **Source**: `vv-pdfs:AgamaH/vaiShNavaH/vallabhAdi/vallabhAchAryaH/aNu-bhAShyam_sa-TIkam.pdf`
 
-> **TODO: Pending details** — paid-LLM proofreading pending (do not treat as fully proofread).
->
-> - Done: Google Drive OCR + deterministic cleanup only (unhyphenated; no proofreader stamp).
-> - Pending (paid/human): Sanskrit+English intro proofread, Sanskrit hyphenation, commentary separation (अणुभाष्य/भाष्यप्रकाश/रश्मि), and pāda/adhikaraṇa splitting.
-> Remove this block only when the pending pass is completed.
+<details><summary>TODO: Pending</summary>
+
+Paid-LLM proofreading pending (do not treat as fully proofread).
+
+- Done: Google Drive OCR + deterministic cleanup only (unhyphenated; no proofreader stamp).
+- Pending (paid/human): Sanskrit+English intro proofread, Sanskrit hyphenation, commentary separation (अणुभाष्य/भाष्यप्रकाश/रश्मि), and pāda/adhikaraṇa splitting.
+
+Remove this block only when the pending pass is completed.
+</details>
 
 ww
 
