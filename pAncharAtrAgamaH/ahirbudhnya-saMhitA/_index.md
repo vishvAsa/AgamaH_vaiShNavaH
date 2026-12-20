@@ -1878,3 +1878,6 @@ The Tamil edition next prints Madhurakavi Āḻvār’s **Kaṇṇinuṇ Ciṟut
 </details>
 
 </details>
+
+- अन्यत्र -
+  - [रामानुज-नित्य-ग्रन्थेन तुलना (Marion Rastelli, 2005)](https://vishvasa.github.io/rAmAnujIyam/kriyA/rAmAnujaH/nitya-granthaH/Rastelli_2005/) (तथा [नित्य-ग्रन्थ-सर्व-प्रस्तुतिः](https://vishvasa.github.io/rAmAnujIyam/kriyA/rAmAnujaH/nitya-granthaH/sarva-prastutiH/) यत्र २८-अध्याय-श्लोकाः सन्निवेशिताः) ।
